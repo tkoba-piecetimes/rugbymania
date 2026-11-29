@@ -393,9 +393,9 @@
   "home_slug": "nihon",
   "away_slug": "senshu",
   "venue": "AGF",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 63,
+  "away_score": 14,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2903/"
  },

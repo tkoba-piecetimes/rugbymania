@@ -31,16 +31,16 @@
   {
    "team": "日本大",
    "slug": "nihon",
-   "points": 10,
-   "games": 6,
-   "wins": 3,
+   "points": 13,
+   "games": 7,
+   "wins": 4,
    "draws": 1,
    "losses": 2,
-   "gf": 185,
-   "ga": 209,
+   "gf": 248,
+   "ga": 223,
    "rank": 3,
-   "goal_diff": "-24",
-   "goals_for": 185
+   "goal_diff": "+25",
+   "goals_for": 248
   },
   {
    "team": "流通経済大",
@@ -88,15 +88,15 @@
    "team": "専修大",
    "slug": "senshu",
    "points": 4,
-   "games": 6,
+   "games": 7,
    "wins": 1,
    "draws": 1,
-   "losses": 4,
-   "gf": 119,
-   "ga": 284,
+   "losses": 5,
+   "gf": 133,
+   "ga": 347,
    "rank": 7,
-   "goal_diff": "-165",
-   "goals_for": 119
+   "goal_diff": "-214",
+   "goals_for": 133
   },
   {
    "team": "法政大",
