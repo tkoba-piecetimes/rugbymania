@@ -409,9 +409,9 @@
   "home_slug": "kantogakuin",
   "away_slug": "ryutsu-keizai",
   "venue": "秩父宮",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 5,
+  "away_score": 41,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2903/"
  },
@@ -425,9 +425,9 @@
   "home_slug": "tokai",
   "away_slug": "toyo",
   "venue": "秩父宮",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 33,
+  "away_score": 36,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2903/"
  },
@@ -441,9 +441,9 @@
   "home_slug": "hosei",
   "away_slug": "rissho",
   "venue": "AGF",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 10,
+  "away_score": 14,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2903/"
  }

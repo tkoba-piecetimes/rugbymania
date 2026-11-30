@@ -1,32 +1,32 @@
 {
  "総合": [
   {
+   "team": "東洋大",
+   "slug": "toyo",
+   "points": 18,
+   "games": 7,
+   "wins": 6,
+   "draws": 0,
+   "losses": 1,
+   "gf": 364,
+   "ga": 144,
+   "rank": 1,
+   "goal_diff": "+220",
+   "goals_for": 364
+  },
+  {
    "team": "東海大",
    "slug": "tokai",
    "points": 18,
-   "games": 6,
+   "games": 7,
    "wins": 6,
    "draws": 0,
-   "losses": 0,
-   "gf": 331,
-   "ga": 132,
-   "rank": 1,
-   "goal_diff": "+199",
-   "goals_for": 331
-  },
-  {
-   "team": "東洋大",
-   "slug": "toyo",
-   "points": 15,
-   "games": 6,
-   "wins": 5,
-   "draws": 0,
    "losses": 1,
-   "gf": 328,
-   "ga": 111,
+   "gf": 364,
+   "ga": 168,
    "rank": 2,
-   "goal_diff": "+217",
-   "goals_for": 328
+   "goal_diff": "+196",
+   "goals_for": 364
   },
   {
    "team": "日本大",
@@ -45,44 +45,44 @@
   {
    "team": "流通経済大",
    "slug": "ryutsu-keizai",
-   "points": 9,
-   "games": 6,
-   "wins": 3,
+   "points": 12,
+   "games": 7,
+   "wins": 4,
    "draws": 0,
    "losses": 3,
-   "gf": 204,
-   "ga": 161,
+   "gf": 245,
+   "ga": 166,
    "rank": 4,
-   "goal_diff": "+43",
-   "goals_for": 204
+   "goal_diff": "+79",
+   "goals_for": 245
+  },
+  {
+   "team": "立正大",
+   "slug": "rissho",
+   "points": 7,
+   "games": 7,
+   "wins": 2,
+   "draws": 1,
+   "losses": 4,
+   "gf": 135,
+   "ga": 181,
+   "rank": 5,
+   "goal_diff": "-46",
+   "goals_for": 135
   },
   {
    "team": "関東学院大",
    "slug": "kantogakuin",
    "points": 7,
-   "games": 6,
+   "games": 7,
    "wins": 2,
    "draws": 1,
-   "losses": 3,
-   "gf": 135,
-   "ga": 194,
-   "rank": 5,
-   "goal_diff": "-59",
-   "goals_for": 135
-  },
-  {
-   "team": "立正大",
-   "slug": "rissho",
-   "points": 4,
-   "games": 6,
-   "wins": 1,
-   "draws": 1,
    "losses": 4,
-   "gf": 121,
-   "ga": 171,
+   "gf": 140,
+   "ga": 235,
    "rank": 6,
-   "goal_diff": "-50",
-   "goals_for": 121
+   "goal_diff": "-95",
+   "goals_for": 140
   },
   {
    "team": "専修大",
@@ -102,15 +102,15 @@
    "team": "法政大",
    "slug": "hosei",
    "points": 3,
-   "games": 6,
+   "games": 7,
    "wins": 1,
    "draws": 0,
-   "losses": 5,
-   "gf": 135,
-   "ga": 296,
+   "losses": 6,
+   "gf": 145,
+   "ga": 310,
    "rank": 8,
-   "goal_diff": "-161",
-   "goals_for": 135
+   "goal_diff": "-165",
+   "goals_for": 145
   }
  ]
 }
