@@ -38,5 +38,15 @@
   "team": "大阪産業大学",
   "slug": "osaka-sangyo",
   "block": "総合"
+ },
+ "摂南大学": {
+  "team": "摂南大学",
+  "slug": "setsunan",
+  "block": "総合"
+ },
+ "関西学院大学": {
+  "team": "関西学院大学",
+  "slug": "kwansei-gakuin",
+  "block": "総合"
  }
 }
