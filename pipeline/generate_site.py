@@ -12,13 +12,14 @@ URL構造:
 import json
 import re
 import shutil
-from datetime import date
+from datetime import date, datetime
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
 import postprocess
 import related
+import tournament
 from common import is_relegation, league_matches
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -285,6 +286,88 @@ def date_jp(iso, with_year=False):
     d = date.fromisoformat(iso)
     wd = WEEKDAYS_JP[d.weekday()]
     return (f"{d.year}年" if with_year else "") + f"{d.month}月{d.day}日（{wd}）"
+
+
+# ---------------------------------------------------------------- 全国大会（組み合わせ・日程・結果）
+# data/tournaments/<id>.json があれば /<id>/ にページを作り、トップ・関係するリーグトップから案内する。
+# conf に nav を指定した大会はグローバルナビにも入れる（ナビが混み合うサイトは指定しない）。
+TOURNAMENTS = [
+    {"id": "university-championship-2026", "short": "大学選手権2026",
+     "leagues": ["kanto-taiko-a", "kanto-league-1", "kansai-a", "kyushu-a"],
+     "title": "第63回全国大学ラグビーフットボール選手権大会（2026年度・2027年1月決勝）組み合わせ・日程・結果・出場校",
+     "h1": "第63回全国大学ラグビーフットボール選手権大会（大学選手権）2026年度（2027年1月決勝）組み合わせ・日程・結果"},
+]
+_tournaments = []   # 読み込めた大会（main() で設定）。要素: {"conf":..., "data":...}
+_team_pages = {}    # チーム名（正規化）→ チームページの相対パス（<リーグ>/clubs/<slug>/）
+
+
+def _team_key(name):
+    """「同志社大学」と「同志社大」のような表記の違いを同じ学校として扱う。"""
+    return re.sub(r"大学$", "大", name.strip())
+
+
+def load_tournaments(leagues):
+    _tournaments.clear()
+    _team_pages.clear()
+    for lg in leagues:   # LEAGUE_ORDER 順。同じ学校は最初のリーグのページ
+        if lg["meta"].get("archive_only"):
+            continue
+        for t in lg["teams"].values():
+            _team_pages.setdefault(_team_key(t["team"]), f'{lg["code"]}/clubs/{t["slug"]}/index.html')
+    for conf in TOURNAMENTS:
+        base = DATA / "tournaments"
+        data = tournament.load(base / f'{conf["id"]}.json', base / f'{conf["id"]}-overrides.json')
+        if data:
+            _tournaments.append({"conf": conf, "data": data})
+    for t in _tournaments:
+        if t["conf"].get("nav"):
+            NAV_ITEMS.insert(-1, (f'{t["conf"]["id"]}/index.html', t["conf"]["nav"]))
+
+
+def tournament_note(R, code=None, wrap=None):
+    """トップ・関係するリーグトップから全国大会ページへの案内。比較中のページ（holdout）のリーグトップには出さない。"""
+    if code and f"/{code}/" in related.holdout():
+        return ""
+    items = [t for t in _tournaments if not code or code in t["conf"].get("leagues", [code])]
+    if not items:
+        return ""
+    links = "、".join(f'<a href="{R}{t["conf"]["id"]}/index.html">{escape(t["conf"]["short"])}の組み合わせ・日程・結果</a>'
+                      for t in items)
+    text = f"全国大会の最新情報は{links}で確認できます。"
+    return wrap.format(text) if wrap else f'<p class="note">{text}</p>'
+
+
+def build_tournaments(articles, meta):
+    R = "../"
+    for t in _tournaments:
+        conf, data = t["conf"], t["data"]
+        now = datetime.now(tournament.JST)
+        canonical = f'{SITE_BASE}{conf["id"]}/'
+
+        def link(name):
+            key = _team_key(name)
+            return R + _team_pages[key] if key in _team_pages else None
+
+        final = tournament._final(data)
+        fin_txt = ""
+        if final and final.get("date"):
+            fin_txt = (f'決勝は{tournament.date_jp(final["date"])}{final.get("time") or ""}'
+                       + (f'、会場は{final["venue"]}' if final.get("venue") else "") + "。")
+        desc = (f'{data["edition"]}{data["name"]}（大学選手権）{data["year"]}年度の組み合わせ・日程・結果・出場校を、'
+                f'日本ラグビーフットボール協会の発表で確かめて更新。{fin_txt}')
+        body = (f'<p class="breadcrumb"><a href="{R}index.html">トップ</a> › {escape(data["nickname"])}{data["year"]}</p>')
+        body += f'<h1>{escape(conf["h1"])}</h1>'
+        body += (f'<p class="lead">{escape(data["full_name"])}。協会の公式発表を確かめた内容を、'
+                 f'{escape(tournament.as_of_jp(data["as_of"]))}時点で掲載しています。</p>')
+        body += tournament.render_sections(data, now, link)
+        body += gakuchika_data_band("tournament")
+        body += tournament.sources_html(data)
+        body += contact_cta(R, "tournament")
+        tmeta = dict(meta, sources=data["sources"], fetched_at=data["as_of"])
+        write_page(conf["id"],
+                   page(R, f'{conf["title"]} | ラグビーマニア', body, tmeta, path=f'{conf["id"]}/', desc=desc,
+                        extra_head=tournament.jsonld(data, SITE_BASE, canonical, team_label=club_label) + "\n",
+                        page_type="tournament"))
 
 
 def score_str(m):
@@ -1132,6 +1215,7 @@ def build_league(lg, articles):
     o_title, o_desc, o_intro = override_for(f"{code}/", L, R, articles)
     if o_intro:
         body = body.replace('</p>', '</p>' + o_intro, 1)
+    body += tournament_note(R, code)
     body += gakuchika_data_band("league")
     body += related_block("league", league_name, articles, R, lg, body)
     write_page(code, page(R, o_title or f'{league_name} 試合結果・日程・順位表 | ラグビーマニア', body, meta,
@@ -1780,6 +1864,13 @@ td.score { font-weight:700; color:var(--navy); }
 td.venue { color:var(--sub); font-size:.78rem; max-width:16em; overflow:hidden;
   text-overflow:ellipsis; }
 td.rank { font-weight:700; text-align:center; }
+/* 全国大会ページの表: 日付・対戦・スコアをスマホの最初の画面に収める（対戦は折り返す） */
+.tour th, .tour td { padding:.5em .45em; }
+.tour td.when { white-space:nowrap; line-height:1.4; }
+.tour td.vs { white-space:normal; min-width:9em; }
+.tour td.score { white-space:normal; min-width:4.2em; }
+.tour td.stage { white-space:normal; min-width:8em; }
+.tour-st td:nth-child(2) { white-space:normal; min-width:7em; }
 .cat { background:var(--accent-soft); color:var(--navy-2); font-size:.72rem; font-weight:700;
   padding:.15em .5em; border-radius:999px; }
 table.detail th { background:#eef2f6; color:var(--ink); width:9em; white-space:normal; }
@@ -1941,11 +2032,13 @@ def main():
                 shutil.copy(f, SITE / "assets" / f.name)
 
     import clubhouse, sys
+    load_tournaments(leagues)
     clubhouse.build(sys.modules[__name__], leagues, articles, global_meta)
     for lg in leagues:
         if not lg["meta"].get("archive_only"):
             build_league(lg, articles)
     build_legacy_team_pages(leagues)
+    build_tournaments(articles, global_meta)
     build_articles(articles, global_meta)
     build_videos(global_meta)
     build_glossary(global_meta)

@@ -22,6 +22,7 @@ def build(g, leagues, articles, meta):
     body = f'''<div class="edition">COLLEGE RUGBY / {max(years)} <span>関東・関西・九州 / 収録 {len(active)}カテゴリ</span></div>
 <section class="rugby-hero"><img src="assets/hero.jpg" alt="大学ラグビーのフィールド" width="1440" height="810"><div class="hero-copy"><p>JAPAN COLLEGE RUGBY JOURNAL</p><h1>その一戦が、<br>僕らをつなぐ。</h1><p>仲間の勝利も、ライバルの次戦も。<br>大学ラグビーに夢中な、すべての人へ。</p><a class="primary" href="#match-center">試合をチェック ↗</a></div><div class="hero-count"><b>{count}</b> TEAMS <span>{len(active)} CATEGORIES</span></div></section>
 <section id="match-center" class="rugby-section"><p class="eyebrow">01 / MATCH CENTER</p><h2>試合の熱を、追いかけよう。</h2><p>収録データ更新：{e(meta['fetched_at'][:10])}。ライブ速報ではありません。大会ごとの更新日はリーグ一覧に記載。</p>{controls(active, years, False)}<div id="match-results" aria-live="polite"><p>検索データを読み込み中です。リーグ別の日程・順位表もご利用いただけます。</p></div><noscript><p>絞り込みにはJavaScriptが必要です。リーグ別ページから記録をご覧ください。</p></noscript><p><a href="archive/index.html">過去の試合・順位表を調べる →</a></p></section>
+{g.tournament_note("", wrap='<section class="rugby-section"><p>{}</p></section>')}
 {g.gakuchika_data_band("home")}
 <section class="rugby-section" id="leagues"><p class="eyebrow">02 / THE LEAGUES</p><h2>あなたのリーグは、ここに。</h2><p>掲載対象：関東対抗戦A・B／リーグ戦1・2部、関西A・B、九州A〜D。その他の大会は未収録です。</p><div class="league-grid">'''
     for lg in active:

@@ -11,6 +11,7 @@ import traceback
 import fetch_kansai
 import fetch_kyushu
 import fetch_rugby
+import fetch_univ_championship
 
 
 def main() -> None:
@@ -31,6 +32,9 @@ def main() -> None:
             print(f"::warning::{name} の取得に失敗したため前回データで続行: {exc}")
     if len(failed) == len(regions):
         sys.exit("全地区の取得に失敗しました")
+    # 全国大会（大学選手権）。失敗しても前回の内容を残して続行する（地区の取得失敗とは別に扱う）
+    print("=== 全国大学選手権（rugby-japan.jp） ===")
+    fetch_univ_championship.main()
 
 
 if __name__ == "__main__":

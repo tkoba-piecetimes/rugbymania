@@ -1,0 +1,440 @@
+{
+ "id": "university-championship-2026",
+ "name": "全国大学ラグビーフットボール選手権大会",
+ "nickname": "大学選手権",
+ "full_name": "第63回全国大学ラグビーフットボール選手権大会",
+ "edition": "第63回",
+ "year": 2026,
+ "sport": "Rugby",
+ "organizer": "日本ラグビーフットボール協会",
+ "as_of": "2026-12-04T02:48:30+09:00",
+ "sources": [
+  {
+   "label": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会（試合・結果）",
+   "url": "https://www.rugby-japan.jp/tournament/8959"
+  },
+  {
+   "label": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会 大会概要及び試合日程について",
+   "url": "https://www.rugby-japan.jp/news/54283"
+  },
+  {
+   "label": "関東ラグビーフットボール協会 関東大学対抗戦Aグループ 日程・結果",
+   "url": "https://www.rugby.or.jp/univ/result/2904/"
+  }
+ ],
+ "rounds": [
+  {
+   "id": "r1",
+   "name": "1回戦",
+   "note": "無料試合。",
+   "groups": [],
+   "knockout": [
+    {
+     "no": 1,
+     "stage": null,
+     "group": null,
+     "date": "2026-11-22",
+     "time": "13:00",
+     "venue": "新日本ガス球技メドウ（岐阜県）",
+     "home": "IPU環太平洋大学",
+     "home_label": null,
+     "away": "八戸学院大学",
+     "away_label": null,
+     "home_score": 76,
+     "away_score": 0,
+     "extra_time": false,
+     "pk": null,
+     "match_url": "https://www.rugby-japan.jp/match/31335"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "name": "2回戦",
+   "note": "無料試合。",
+   "groups": [],
+   "knockout": [
+    {
+     "no": 2,
+     "stage": null,
+     "group": null,
+     "date": "2026-11-29",
+     "time": "13:00",
+     "venue": "久留米総合スポーツセンター陸上競技場（福岡県）",
+     "home": "福岡工業大学",
+     "home_label": null,
+     "away": "IPU環太平洋大学",
+     "away_label": null,
+     "home_score": 24,
+     "away_score": 43,
+     "extra_time": false,
+     "pk": null,
+     "match_url": "https://www.rugby-japan.jp/match/31336"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "name": "3回戦",
+   "note": "有料試合。2会場で各2試合。対戦が決まっていない試合は「未定」と表示している。",
+   "groups": [],
+   "knockout": [
+    {
+     "no": 3,
+     "stage": null,
+     "group": null,
+     "date": "2026-12-13",
+     "time": "11:30",
+     "venue": "ホンダヒート・グリーンスタジアム（栃木県）",
+     "home": null,
+     "home_label": "未定",
+     "away": null,
+     "away_label": "未定",
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null
+    },
+    {
+     "no": 5,
+     "stage": null,
+     "group": null,
+     "date": "2026-12-13",
+     "time": "11:30",
+     "venue": "東大阪市花園ラグビー場（大阪府）",
+     "home": "同志社大学",
+     "home_label": null,
+     "away": "IPU環太平洋大学",
+     "away_label": null,
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null,
+     "match_url": "https://www.rugby-japan.jp/match/31339"
+    },
+    {
+     "no": 4,
+     "stage": null,
+     "group": null,
+     "date": "2026-12-13",
+     "time": "14:00",
+     "venue": "ホンダヒート・グリーンスタジアム（栃木県）",
+     "home": null,
+     "home_label": "未定",
+     "away": null,
+     "away_label": "未定",
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null
+    },
+    {
+     "no": 6,
+     "stage": null,
+     "group": null,
+     "date": "2026-12-13",
+     "time": "14:00",
+     "venue": "東大阪市花園ラグビー場（大阪府）",
+     "home": null,
+     "home_label": "未定",
+     "away": null,
+     "away_label": "未定",
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "name": "準々決勝",
+   "note": "有料試合。シード枠の4校がここから登場する。",
+   "groups": [],
+   "knockout": [
+    {
+     "no": 7,
+     "stage": null,
+     "group": null,
+     "date": "2026-12-19",
+     "time": "11:30",
+     "venue": "熊谷ラグビー場（埼玉県）",
+     "home": null,
+     "home_label": "未定",
+     "away": null,
+     "away_label": "未定",
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null
+    },
+    {
+     "no": 8,
+     "stage": null,
+     "group": null,
+     "date": "2026-12-19",
+     "time": "14:05",
+     "venue": "熊谷ラグビー場（埼玉県）",
+     "home": null,
+     "home_label": "未定",
+     "away": null,
+     "away_label": "未定",
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null
+    },
+    {
+     "no": 9,
+     "stage": null,
+     "group": null,
+     "date": "2026-12-20",
+     "time": "12:00",
+     "venue": "ヤンマースタジアム長居（大阪府）",
+     "home": null,
+     "home_label": "未定",
+     "away": null,
+     "away_label": "未定",
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null
+    },
+    {
+     "no": 10,
+     "stage": null,
+     "group": null,
+     "date": "2026-12-20",
+     "time": "14:30",
+     "venue": "ヤンマースタジアム長居（大阪府）",
+     "home": null,
+     "home_label": "未定",
+     "away": null,
+     "away_label": "未定",
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "name": "準決勝",
+   "note": "有料試合。",
+   "groups": [],
+   "knockout": [
+    {
+     "no": 11,
+     "stage": null,
+     "group": null,
+     "date": "2027-01-02",
+     "time": "12:22",
+     "venue": "MUFGスタジアム（国立競技場・東京都）",
+     "home": null,
+     "home_label": "準々決勝の勝者",
+     "away": null,
+     "away_label": "準々決勝の勝者",
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null
+    },
+    {
+     "no": 12,
+     "stage": null,
+     "group": null,
+     "date": "2027-01-02",
+     "time": "14:42",
+     "venue": "MUFGスタジアム（国立競技場・東京都）",
+     "home": null,
+     "home_label": "準々決勝の勝者",
+     "away": null,
+     "away_label": "準々決勝の勝者",
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "name": "決勝",
+   "note": "有料試合。同点の場合は、トライ数・ゴール数にかかわらず両チーム優勝。",
+   "groups": [],
+   "knockout": [
+    {
+     "no": 13,
+     "stage": null,
+     "group": null,
+     "date": "2027-01-10",
+     "time": "13:16",
+     "venue": "MUFGスタジアム（国立競技場・東京都）",
+     "home": null,
+     "home_label": "準決勝の勝者",
+     "away": null,
+     "away_label": "準決勝の勝者",
+     "home_score": null,
+     "away_score": null,
+     "extra_time": false,
+     "pk": null
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "team": null,
+   "region": "関東",
+   "slot": "関東大学対抗戦Aグループ",
+   "qualification": "関東大学対抗戦Aグループ",
+   "start_round": "準々決勝または3回戦",
+   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる"
+  },
+  {
+   "team": null,
+   "region": "関東",
+   "slot": "関東大学対抗戦Aグループ",
+   "qualification": "関東大学対抗戦Aグループ",
+   "start_round": "準々決勝または3回戦",
+   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる"
+  },
+  {
+   "team": null,
+   "region": "関東",
+   "slot": "関東大学対抗戦Aグループ",
+   "qualification": "関東大学対抗戦Aグループ",
+   "start_round": "準々決勝または3回戦",
+   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる"
+  },
+  {
+   "team": null,
+   "region": "関東",
+   "slot": "関東大学対抗戦Aグループ",
+   "qualification": "関東大学対抗戦Aグループ",
+   "start_round": "準々決勝または3回戦",
+   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる"
+  },
+  {
+   "team": null,
+   "region": "関東",
+   "slot": "関東大学対抗戦Aグループ",
+   "qualification": "関東大学対抗戦Aグループ",
+   "start_round": "準々決勝または3回戦",
+   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる"
+  },
+  {
+   "team": "東海大学",
+   "region": "関東",
+   "slot": "関東大学リーグ戦1部",
+   "qualification": "関東大学リーグ戦1部",
+   "start_round": "準々決勝または3回戦",
+   "pending": null
+  },
+  {
+   "team": "東洋大学",
+   "region": "関東",
+   "slot": "関東大学リーグ戦1部",
+   "qualification": "関東大学リーグ戦1部",
+   "start_round": "準々決勝または3回戦",
+   "pending": null
+  },
+  {
+   "team": "流通経済大学",
+   "region": "関東",
+   "slot": "関東大学リーグ戦1部",
+   "qualification": "関東大学リーグ戦1部",
+   "start_round": "準々決勝または3回戦",
+   "pending": null
+  },
+  {
+   "team": "八戸学院大学",
+   "region": "関東",
+   "slot": "北海道・東北地区代表",
+   "qualification": "北海道・東北地区代表",
+   "start_round": "1回戦",
+   "pending": null
+  },
+  {
+   "team": "天理大学",
+   "region": "関西",
+   "slot": "関西大学Aリーグ",
+   "qualification": "関西大学Aリーグ",
+   "start_round": "準々決勝または3回戦",
+   "pending": null
+  },
+  {
+   "team": "京都産業大学",
+   "region": "関西",
+   "slot": "関西大学Aリーグ",
+   "qualification": "関西大学Aリーグ",
+   "start_round": "準々決勝または3回戦",
+   "pending": null
+  },
+  {
+   "team": "同志社大学",
+   "region": "関西",
+   "slot": "関西大学Aリーグ",
+   "qualification": "関西大学Aリーグ",
+   "start_round": "3回戦",
+   "pending": null
+  },
+  {
+   "team": "IPU環太平洋大学",
+   "region": "関西",
+   "slot": "東海・北陸・中国・四国地区代表",
+   "qualification": "東海・北陸・中国・四国地区代表",
+   "start_round": "1回戦",
+   "pending": null
+  },
+  {
+   "team": "福岡工業大学",
+   "region": "九州",
+   "slot": "九州学生ラグビーリーグ",
+   "qualification": "九州学生ラグビーリーグ",
+   "start_round": "2回戦",
+   "pending": null
+  }
+ ],
+ "byes": [
+  {
+   "team": "同志社大学",
+   "skips": "1回戦・2回戦",
+   "starts": "3回戦"
+  },
+  {
+   "team": "福岡工業大学",
+   "skips": "1回戦",
+   "starts": "2回戦"
+  }
+ ],
+ "rules": [
+  {
+   "title": "出場枠（全14チーム）",
+   "items": [
+    "関東ラグビーフットボール協会の管轄: 9チーム（関東大学対抗戦Aグループ5、関東大学リーグ戦1部3、北海道・東北地区代表1）",
+    "関西ラグビーフットボール協会の管轄: 4チーム（関西大学Aリーグ3、東海・北陸・中国・四国地区代表1）",
+    "九州ラグビーフットボール協会の管轄: 1チーム（九州学生ラグビーリーグ1位）",
+    "関東大学対抗戦Aグループは3枠に加え、前回大会の優勝校と準優勝校がともに所属するため、4位・5位の2枠が追加される。",
+    "北海道・東北地区代表は北日本大学ラグビーフットボール交流戦の1位、東海・北陸・中国・四国地区代表は東海・北陸地区代表と中国・四国地区代表の対戦の勝者。"
+   ]
+  },
+  {
+   "title": "登場ラウンド",
+   "items": [
+    "準々決勝から: 関東大学対抗戦A 1位・2位、関西大学Aリーグ 1位、関東大学リーグ戦1部 1位（シードA〜D）",
+    "3回戦から: 関東大学対抗戦A 3〜5位、関西大学Aリーグ 2位・3位、関東大学リーグ戦1部 2位・3位",
+    "地区代表（九州・北海道東北・東海北陸中国四国）のうち、前回大会の結果が最上位の地区の代表は2回戦から、残り2チームは1回戦から。"
+   ]
+  },
+  {
+   "title": "試合の方式",
+   "items": [
+    "トーナメント方式。試合時間は前後半40分ずつ。",
+    "同点で次戦進出校が決まらない場合は、トライ数、トライ後のゴール数、抽選の順で決める。"
+   ]
+  }
+ ],
+ "warnings": []
+}
