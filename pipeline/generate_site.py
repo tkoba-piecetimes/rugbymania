@@ -17,6 +17,9 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
+import postprocess
+import related
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 SITE = ROOT / "site"
@@ -135,7 +138,7 @@ PAGE_OVERRIDES = {
 # 出力パス -> [(記事slug, アンカー文言, 導入文)]。リーグのインデックス済みページから節レビュー記事へ1文リンクを張る。
 LANE_PAGE_LINKS = {
     "kanto-taiko-b/schedule/": [("review-kanto-taiko-b-20260913", "【関東大学対抗戦Bグループ】9月13日の結果まとめ", "開幕直後の節の結果は")],
-    "kanto-taiko-b/": [("review-kanto-taiko-b-20260913", "【関東大学対抗戦Bグループ】9月13日の結果まとめ", "秋の開幕戦の流れは")],
+    "kanto-taiko-b/": [("review-kanto-taiko-b-20260913", "【関東大学対抗戦Bグループ】9月13日の結果まとめ", "直近の節の結果は")],
     "kyushu-a/standings/": [("review-kyushu-a-20260919", "【九州学生リーグA】9月19日の結果まとめ", "9月中旬の節の結果と順位の動きは")],
     "kyushu-a/": [("review-kyushu-a-20260919", "【九州学生リーグA】9月19日の結果まとめ", "直近の節の結果は")],
     "kanto-league-2/": [("review-kanto-league-2-20260920", "【関東大学リーグ戦2部】9月20日の結果まとめ", "9月20日の節の試合結果は")],
@@ -149,22 +152,68 @@ LANE_PAGE_LINKS = {
 }
 
 
-def lane_page_html(path, R):
+def latest_review(code, articles):
+    """リーグ code の最新の結果まとめ記事（review-<code>-YYYYMMDD）。無ければ None。"""
+    rx = re.compile(rf"^review-{re.escape(code)}-\d{{8}}$")
+    hits = [a for a in articles if rx.match(a["slug"])]
+    return max(hits, key=lambda a: (a.get("date", ""), a["slug"]), default=None)
+
+
+_LEAD_DATE_RE = re.compile(r"\d{1,2}月(?:\d{1,2}日(?:～\d{1,2}日)?|[上中下]旬)")
+
+
+def lane_page_html(path, R, articles=None):
+    """リーグのページから結果まとめ記事への1文リンク。articles があれば、同じリーグの最新の結果まとめに差し替える
+    （比較中ページ pipeline/holdout.json のパスは until まで固定のリンクのまま）。"""
     out = ""
+    pinned_path = "/" + path in related.holdout()
     for slug, anchor, lead in LANE_PAGE_LINKS.get(path, []):
+        m = re.match(r"^review-(.+)-\d{8}$", slug)
+        latest = latest_review(m.group(1), articles) if (articles and m and not pinned_path) else None
+        if latest:
+            label = (re.search(r"\d{1,2}月\d{1,2}日(?:～\d{1,2}日)?", latest["title"])
+                     or re.search(r"(\d{4})-(\d{2})-(\d{2})", latest["date"]))
+            if label.re.groups:
+                label = f"{int(label.group(2))}月{int(label.group(3))}日"
+            else:
+                label = label.group(0)
+            slug, anchor, lead = latest["slug"], latest["title"], _LEAD_DATE_RE.sub(label, lead)
         out += (f'<p class="more"><!-- index-lane-link -->{escape(lead)}'
                 f'<a href="{R}articles/{slug}/index.html">{escape(anchor)}</a>で確認できます。</p>')
     return out
 
 
-def override_for(path, L, R):
+def override_for(path, L, R, articles=None):
     """PAGE_OVERRIDES から該当パスの (題名, 説明文, 導入文HTML) を返す。無ければ (None, None, "")。"""
     ov = PAGE_OVERRIDES.get(path)
-    lane = lane_page_html(path, R)
+    lane = lane_page_html(path, R, articles)
     if not ov:
         return None, None, lane
     intro = ov.get("intro", "").replace("{L}", L).replace("{R}", R) + lane
     return ov.get("title"), ov.get("desc"), intro
+
+
+# ---- 関連記事（pipeline/related.py）のサイト固有設定
+# 結果まとめ（日付つき速報記事）: review-<リーグ>-YYYYMMDD
+RELATED_NEWS_RE = r"^review-(?P<key>.+)-(?P<ymd>\d{8})$"
+# データページ種別ごとの定番ガイド。(slug, "MM-DD", "MM-DD") は期間内だけ先頭に出す季節もの。
+# 存在しないslug・比較中ページ（pipeline/holdout.json）・別地域のガイドは自動で無視される。
+RELATED_PINS = {
+    "league": ["university-rugby-first-watch-guide", "university-rugby-league-team-count-comparison",
+               "university-rugby-league-format-guide",
+               ("university-rugby-championship-schedule-guide", "12-01", "01-12")],
+    "standings": ["university-rugby-standings-bonus-point-guide", "kanto-university-rugby-irekaesen-guide",
+                  "university-rugby-league-format-guide"],
+    "schedule": ["university-rugby-ticket-how-to-buy-guide", "university-rugby-first-watch-guide",
+                 ("university-rugby-championship-schedule-guide", "12-01", "01-12"),
+                 ("waseda-meiji-soumeisen-schedule-guide", "11-20", "12-07")],
+    "match": ["university-rugby-first-watch-guide", "rugby-rule-kaisei-2026-guide",
+              "university-rugby-standings-bonus-point-guide"],
+    "team": ["university-rugby-beginner-entry-guide", "rugby-shukatsu-appeal",
+             "university-rugby-suisen-guide", "university-rugby-strong-universities-ranking"],
+}
+related.configure(news_re=RELATED_NEWS_RE, holdout_file=ROOT / "pipeline" / "holdout.json",
+                  pins=RELATED_PINS, skip_categories=("シーズン記録",))
 
 
 # ---------------------------------------------------------------- data loading
@@ -827,6 +876,29 @@ def support_section():
             f'<div class="digest">{card_html}</div></section>')
 
 
+def related_scope(lg):
+    """リーグのページに出す関連記事の絞り込み条件（別地域・別方式の記事を出さない）と加点語。"""
+    region, group = lg["meta"]["region"], lg["meta"].get("group", "")
+    scope = [(region, [r for r in REGION_ORDER if r != region])]
+    if group in ("対抗戦", "リーグ戦"):
+        scope.append((group, [x for x in ("対抗戦", "リーグ戦") if x != group]))
+    grade = re.search(r"\d部|[A-D]グループ|[A-D]リーグ|リーグ[A-D]", lg["meta"]["league"])
+    return scope, ([grade.group(0)] if grade else [])
+
+
+def related_block(kind, label, articles, R, lg, page_html):
+    """データページ末尾の「関連する読みもの」。ページにすでにある記事リンクは重複させない。"""
+    scope, terms = related_scope(lg)
+    picks = related.for_data_page(kind, label, articles, 4, news_key=lg["code"], scope=scope,
+                                  terms=terms, exclude=related.linked_slugs(page_html))
+    if not picks:
+        return ""
+    cards = "".join(article_card(a, R) for a in picks)
+    return ('<section class="related-reads"><h2>関連する読みもの</h2>'
+            f'<div class="digest">{cards}</div>'
+            f'<p class="more"><a href="{R}articles/index.html">読みもの一覧へ →</a></p></section>')
+
+
 def h2h_section(m, matches_by_year):
     pair = [(y, x) for y, x in h2h_list(m["home"], m["away"], matches_by_year)
             if x["id"] != m["id"]]
@@ -967,9 +1039,10 @@ def build_league(lg, articles):
     for block, entries in standings.items():
         if entries:
             body += '<section><h2>順位表</h2>' + standings_table(block, entries, L) + '</section>'
-    o_title, o_desc, o_intro = override_for(f"{code}/", L, R)
+    o_title, o_desc, o_intro = override_for(f"{code}/", L, R, articles)
     if o_intro:
         body = body.replace('</p>', '</p>' + o_intro, 1)
+    body += related_block("league", league_name, articles, R, lg, body)
     write_page(code, page(R, o_title or f'{league_name} 試合結果・日程・順位表 | ラグビーマニア', body, meta,
                           path=f"{code}/",
                           desc=o_desc or f'{league_name}の試合結果・日程・順位表・チーム戦績を毎日更新。',
@@ -978,7 +1051,7 @@ def build_league(lg, articles):
     # ---- schedule / standings / teams
     R, L = "../../", "../"
     sub = league_subnav(lg, L)
-    o_title, o_desc, o_intro = override_for(f"{code}/schedule/", L, R)
+    o_title, o_desc, o_intro = override_for(f"{code}/schedule/", L, R, articles)
     body = f'<h1>試合日程・結果</h1><p class="lead">{escape(league_name)}</p>' + o_intro
     upcoming_all = [m for m in scheduled if m["date"] and m["date"] >= today]
     if upcoming_all:
@@ -994,18 +1067,20 @@ def build_league(lg, articles):
         body += '<section><h2>日程未確定</h2>' + match_table("".join(match_row(m,L) for m in undated)) + '</section>'
     if announcements:
         body += '<section><h2>不戦・中止等の公式発表</h2>' + match_table("".join(match_row(m,L) for m in announcements)) + '</section>'
+    body += related_block("schedule", league_name, articles, R, lg, body)
     body += contact_cta(R, "schedule")
     write_page(f"{code}/schedule",
                page(R, o_title or f'試合日程・結果 | {league_name} | ラグビーマニア', body, meta,
                     path=f"{code}/schedule/", desc=o_desc or f'{league_name}の全試合日程と結果の一覧。',
                     subnav=sub))
 
-    o_title, o_desc, o_intro = override_for(f"{code}/standings/", L, R)
+    o_title, o_desc, o_intro = override_for(f"{code}/standings/", L, R, articles)
     body = f'<h1>順位表</h1><p class="lead">{escape(league_name)}</p>' + o_intro
     for block, entries in standings.items():
         if entries:
             body += standings_table(block, entries, L)
     body += '<p class="note">※順位・勝ち点は試合結果（勝ち点3・分け1）から編集部が算出した参考値です。公式のボーナスポイント制度とは異なる場合があります。</p>'
+    body += related_block("standings", league_name, articles, R, lg, body)
     body += contact_cta(R, "standings")
     write_page(f"{code}/standings",
                page(R, o_title or f'順位表 | {league_name} | ラグビーマニア', body, meta,
@@ -1078,12 +1153,7 @@ def build_league(lg, articles):
                 for a in lane)
             body += ('<!-- index-lane-link -->'
                      f'<section><h2>過去のシーズン記録</h2><ul>{lane_links}</ul></section>')
-        if articles:
-            art_links = "".join(
-                f'<li><a href="{R}articles/{a["slug"]}/index.html">{escape(a["title"])}</a></li>'
-                for a in articles[:3])
-            body += (f'<section><h2>読みもの</h2><ul>{art_links}</ul>'
-                     f'<p class="more"><a href="{R}articles/index.html">読みもの一覧へ →</a></p></section>')
+        body += related_block("team", team, articles, R, lg, body)
         body += contact_cta(R, "team")
         body += contact_feature_cta(R)
         body += sponsor_block()
@@ -1115,6 +1185,7 @@ def build_league(lg, articles):
         body += ('<p class="links">'
                  f'<a href="{L}clubs/{m["home_slug"]}/index.html">{escape(m["home"])}のページ</a> / '
                  f'<a href="{L}clubs/{m["away_slug"]}/index.html">{escape(m["away"])}のページ</a></p>')
+        body += related_block("match", [m["home"], m["away"]], articles, R, lg, body)
         body += contact_cta(R, "match")
         write_page(f"{code}/matches/{m['id']}",
                    page(R, match_headline(m) + f' | {lg["label"]} | ラグビーマニア', body, meta,
@@ -1240,8 +1311,8 @@ def build_articles(articles, meta):
     rel = "../../"
     glossary_terms = load_glossary_terms()
     for a in articles:
-        others = [x for x in articles if x["slug"] != a["slug"]][:3]
-        related = "".join(
+        others = related.pick(a, articles, n=6)
+        related_html = "".join(
             f'<li><a href="../{x["slug"]}/index.html">{escape(x["title"])}</a></li>'
             for x in others)
         body = (f'<p class="breadcrumb"><a href="{rel}index.html">トップ</a> › '
@@ -1257,11 +1328,14 @@ def build_articles(articles, meta):
         body += f'<div class="article">{art_html}</div>'
         body += article_cta_band(a)
         body += shukatsu_cta_band()
-        body += f'<section><h2>あわせて読む</h2><ul>{related}</ul></section>'
+        body += f'<section><h2>あわせて読む</h2><ul>{related_html}</ul></section>'
+        jsonld = postprocess.article_jsonld(
+            a, site_name="ラグビーマニア", site_url=SITE_BASE, canonical=f'{SITE_BASE}articles/{a["slug"]}/',
+            image=f"{SITE_BASE}assets/ogp.png" if (ASSETS / "ogp.png").exists() else None)
         write_page(f"articles/{a['slug']}",
                    page(rel, f'{a["title"]} | ラグビーマニア', body, meta,
                         path=f'articles/{a["slug"]}/', desc=a["description"], og_type="article",
-                        sticky=sticky_bar()))
+                        extra_head=jsonld + "\n", sticky=sticky_bar()))
 
 
 def _glossary_entries():
@@ -1670,6 +1744,7 @@ table.detail td { white-space:normal; }
   background:var(--navy); border-radius:12px; padding:1.1rem 1.3rem; margin-top:1.6rem; }
 .shukatsu-cta-band-text { margin:0; font-size:.85rem; flex:1 1 220px; color:#fff; }
 .pr-tag-light { background:var(--accent); color:var(--navy); }
+.related-reads .digest-card h3 { font-size:.9rem; }
 
 .cat-line { font-size:.8rem; margin:.4rem 0; }
 .article { background:var(--surface); border:1px solid var(--line); border-radius:12px;
@@ -1775,6 +1850,9 @@ def main():
     build_contact(global_meta)
     build_dashboard([lg for lg in leagues if not lg["meta"].get("archive_only")], articles, global_meta)
     write_sitemap_and_robots()
+    postprocess.run(SITE, site_base=SITE_BASE)
+    if articles:
+        print(related.report(articles))
 
     print(f"OK: {len(_sitemap_paths)} pages ({len(leagues)} leagues) in {SITE}")
 

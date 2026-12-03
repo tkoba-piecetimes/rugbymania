@@ -11,7 +11,7 @@ def build(g, leagues, articles, meta):
             for m in matches:
                 season_source = next((h.get("source_url") for h in lg["hist"] if h["year"] == year), None) or lg["meta"]["source_url"]
                 records.append(dict(m, year=year, league=lg['code'], label=lg['label'], region=lg['meta']['region'],
-                                    url=f"{lg['code']}/matches/{m['id']}/index.html" if year == lg['meta']['season_year'] and not lg['meta'].get('archive_only') else '',
+                                    url=f"{lg['code']}/matches/{m['id']}/" if year == lg['meta']['season_year'] and not lg['meta'].get('archive_only') else '',
                                     source=m.get('source_url') or season_source))
         for year, standings in [(lg['meta']['season_year'], lg['standings'])] + [(h['year'],h['standings']) for h in lg['hist']]:
             seasons.append(dict(year=year, league=lg['code'], label=lg['label'], standings=standings, source=next((h.get('source_url') for h in lg['hist'] if h['year']==year),None) or lg['meta']['source_url']))

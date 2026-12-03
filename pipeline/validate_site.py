@@ -28,7 +28,7 @@ def main():
         ids.add(key)
         assert m['source'].startswith('https://'),('source',key)
         if m['date'] is None:assert '日程' in m['note'],('unexplained missing date',key)
-        if m['url']:assert (ROOT/m['url']).exists(),('missing detail',key)
+        if m['url']:assert (ROOT/m['url']/'index.html').exists(),('missing detail',key)
         if m['status']=='played':assert isinstance(m['home_score'],int) and isinstance(m['away_score'],int)
         else:assert m['home_score'] is None and m['away_score'] is None
         assert not m['home_slug'].startswith('team-') and not m['away_slug'].startswith('team-'),('unstable slug',key)

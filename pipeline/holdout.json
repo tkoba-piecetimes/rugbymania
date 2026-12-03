@@ -1,0 +1,22 @@
+{
+  "until": "2026-12-14",
+  "note": "リライト対照比較（処置・対照）の対象ページ。until より前の間、関連リンクのリンク先に選ばない",
+  "paths": [
+    "/articles/waseda-meiji-soumeisen-schedule-guide/",
+    "/articles/university-rugby-strong-universities-ranking/",
+    "/kanto-league-2/",
+    "/kansai-b/",
+    "/kansai-a/standings/",
+    "/kanto-league-1/standings/",
+    "/articles/waseda-meiji-game-schedule-guide/",
+    "/articles/university-rugby-league-format-guide/",
+    "/kanto-taiko-b/schedule/",
+    "/kansai-b/standings/",
+    "/articles/rugby-kicking-types-practice-guide/",
+    "/articles/university-rugby-championship-schedule-guide/",
+    "/articles/rugby-position-tekisei-taikaku-guide/",
+    "/articles/rugby-position-ichiran-yakuwari-guide/",
+    "/articles/rugby-breakdown-jackal-practice-guide/",
+    "/articles/rugby-referee-shikaku-torikata-guide/"
+  ]
+}
