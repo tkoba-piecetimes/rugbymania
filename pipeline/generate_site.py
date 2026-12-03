@@ -101,7 +101,7 @@ PAGE_OVERRIDES = {
             '各校が全7試合を行い、このページでは最新の試合結果と今後の日程、順位表をまとめて確認できます。</p>'
             '<p>公式の順位は、勝ち5・引分3・負け1の勝点に、7点差以内の負けと3トライ差以上の勝ちへのボーナス点（各1）を加えて決まります'
             f'（<a href="{OFFICIAL_SHEET_KANTO_L2}">関東ラグビーフットボール協会の星取表</a>）。'
-            '当サイトの順位表は試合結果から算出した参考値のため、確定の順位は協会の星取表で確認してください。'
+            '当サイトの順位表の順位と勝点には協会の星取表の値を使っています（取得できないときは試合結果からの参考値に切り替わり、表の下の注記に出どころを示します）。確定の順位は協会の星取表で確認してください。'
             '日程・結果は<a href="{L}schedule/index.html">日程・結果ページ</a>、順位は<a href="{L}standings/index.html">順位表ページ</a>、'
             '勝点の仕組みは<a href="{R}articles/university-rugby-standings-bonus-point-guide/index.html">大学ラグビーの順位の決まり方</a>で解説しています。</p>'
         ),
@@ -778,12 +778,21 @@ def standings_table(block, entries, L):
             f'<tbody>{rows}</tbody></table></div>')
 
 
+def standings_waiting_official(meta):
+    """公式の順位表の消化試合数が、取り込んだ試合結果より少ない（公式の更新待ち）か。"""
+    return (meta.get("standings_kind") == "official" and meta.get("standings_official_played") is not None
+            and meta["standings_official_played"] < meta.get("standings_result_played", 0))
+
+
 def standings_asof(lg):
     """順位表の上に出す、結果が入っている最新の試合日（入替戦は除く）。"""
     dates = [m["date"] for m in league_matches(lg["matches"]) if m["status"] == "played" and m["date"]]
     if not dates:
         return ""
     d = date.fromisoformat(max(dates))
+    if standings_waiting_official(lg["meta"]):
+        return (f'<p class="note">試合結果は{d.month}月{d.day}日の試合まで反映。'
+                '順位・勝点は公式の順位表の更新を待っている試合があります。</p>')
     return f'<p class="note">{d.month}月{d.day}日の試合まで反映</p>'
 
 
@@ -793,7 +802,9 @@ def standings_note(lg):
     if meta.get("standings_kind") == "official" and meta.get("standings_asof"):
         d = date.fromisoformat(meta["standings_asof"])
         return (f'<p class="note">※順位・勝ち点は{escape(meta["source"])}の公式発表（{d.month}月{d.day}日取得）の値です。'
-                f'得失は試合結果からの集計です。'
+                + ('関東の試合数・勝敗と得失は試合結果からの集計のため、公式の更新待ちの試合があるあいだは勝点と釣り合わないことがあります。'
+                   if standings_waiting_official(meta) and meta.get("region") == "関東" else
+                   '得失は試合結果からの集計です。') +
                 f'（出典：<a href="{escape(meta["standings_source_url"])}" rel="noopener" target="_blank">{escape(meta["source"])}の順位表</a>）</p>')
     return '<p class="note">※順位・勝ち点は試合結果（勝ち点3・分け1）から編集部が算出した参考値です。公式のボーナスポイント制度とは異なる場合があります。</p>'
 

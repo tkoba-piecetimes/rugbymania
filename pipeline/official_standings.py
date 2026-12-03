@@ -68,13 +68,13 @@ def apply_official(computed: dict, official: dict | None, slug_for, played_match
     """計算値の順位表に公式の順位・勝点を重ねる。使えないときは None。
 
     teams は当リーグの全チーム（build_teams の結果）。公式の校の集合がこれと一致し、
-    順位・勝点がすべて整数で、消化試合数が試合結果と一致するときだけ採用する。
+    順位・勝点がすべて整数のときに採用する。公式の消化試合数が試合結果より少ない
+    （公式の更新待ち）・多い（結果の取り込み待ち）ときも公式を使い、
+    戻り値の "official_played" と "result_played" で差を呼び出し側に伝える。
     """
     if not official or not official.get("rows"):
         return None
     rows = official["rows"]
-    if official.get("played") != played_matches:
-        return None
     if any(r["rank"] is None or r["points"] is None for r in rows):
         return None
     by_slug = {slug_for(r["team"]): r for r in rows}
@@ -90,4 +90,5 @@ def apply_official(computed: dict, official: dict | None, slug_for, played_match
             e["games"], e["wins"], e["draws"], e["losses"] = r["games"], r["wins"], r["draws"], r["losses"]
         entries.append(e)
     entries.sort(key=lambda e: (e["rank"], mine.get(e["slug"], {}).get("rank", 99)))
-    return {"総合": entries}
+    return {"総合": entries}, {"standings_official_played": official.get("played"),
+                              "standings_result_played": played_matches}

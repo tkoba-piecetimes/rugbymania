@@ -140,10 +140,10 @@ def parse_season(html: str, season_year: int) -> dict[str, dict]:
                     official = apply_official(computed, official_tables.get(table_kansai.LEAGUE_KEYS[code]),
                                               slug_for, played, teams)
                     if official:
-                        result[code].update(standings=official, standings_kind="official", standings_source_url=url,
-                                            standings_asof=datetime.now(JST).date().isoformat())
+                        result[code].update(standings=official[0], standings_kind="official", standings_source_url=url,
+                                            standings_asof=datetime.now(JST).date().isoformat(), **official[1])
                     else:
-                        print(f"[warn] {code}: 公式の順位表が取れない・試合結果と合わないため計算値を使用")
+                        print(f"[warn] {code}: 公式の順位表が取れない・校名や校数が合わないため計算値を使用")
         if set(result) != {"kansai-a", "kansai-b"}:
             raise ValueError(f"{season_year}: incomplete league import")
         return result

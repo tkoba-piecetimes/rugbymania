@@ -47,7 +47,7 @@ class OfficialStandings(unittest.TestCase):
         self.assertEqual(computed['総合'][0]['team'], '東洋大')
         sheet = parse_kanto_sheet(fixture('kanto-sheet-min.html'))
         sheet['rows'][0]['points'], sheet['rows'][1]['points'] = 40, 5  # 公式は別の勝点
-        result = apply_official(computed, sheet, slug_for, 3, teams)
+        result, info = apply_official(computed, sheet, slug_for, 3, teams)
         self.assertEqual([(e['rank'], e['team'], e['points']) for e in result['総合']],
                          [(1, '東洋大', 5), (2, '東海大', 40), (3, '法政大', 0)])
         self.assertEqual(result['総合'][0]['games'], 2)  # 試合数は試合結果の集計
@@ -56,13 +56,24 @@ class OfficialStandings(unittest.TestCase):
         computed, teams = standings_for(MATCHES)
         sheet = parse_kanto_sheet(fixture('kanto-sheet-min.html'))
         self.assertIsNone(apply_official(computed, None, slug_for, 3, teams))
-        self.assertIsNone(apply_official(computed, sheet, slug_for, 4, teams))  # 消化試合数が違う
         short = dict(sheet, rows=sheet['rows'][:2])
         self.assertIsNone(apply_official(computed, short, slug_for, 3, teams))  # 校数が違う
         renamed = dict(sheet, rows=[dict(sheet['rows'][0], team='別大')] + sheet['rows'][1:])
         self.assertIsNone(apply_official(computed, renamed, slug_for, 3, teams))  # 校名が対応しない
         blank = dict(sheet, rows=[dict(sheet['rows'][0], rank=None)] + sheet['rows'][1:])
         self.assertIsNone(apply_official(computed, blank, slug_for, 3, teams))
+
+    def test_official_is_kept_when_it_lags_or_leads_the_results(self):
+        computed, teams = standings_for(MATCHES)
+        sheet = parse_kanto_sheet(fixture('kanto-sheet-min.html'))
+        same = apply_official(computed, sheet, slug_for, 3, teams)[1]  # 一致
+        self.assertEqual((same['standings_official_played'], same['standings_result_played']), (3, 3))
+        late, info = apply_official(computed, sheet, slug_for, 4, teams)  # 公式の更新待ち
+        self.assertEqual((info['standings_official_played'], info['standings_result_played']), (3, 4))
+        self.assertEqual(late['総合'][0]['team'], '東洋大')
+        ahead, info = apply_official(computed, sheet, slug_for, 2, teams)  # 結果の取り込み待ち
+        self.assertEqual((info['standings_official_played'], info['standings_result_played']), (3, 2))
+        self.assertEqual(ahead['総合'][0]['rank'], 1)
 
     def test_fetch_failure_keeps_computed_standings(self):
         computed, teams = standings_for(MATCHES)
@@ -71,7 +82,7 @@ class OfficialStandings(unittest.TestCase):
             self.assertIsNone(fetch_rugby.official_standings(html, MATCHES, computed, teams))
         self.assertIsNone(fetch_rugby.official_standings('<p>星取表なし</p>', MATCHES, computed, teams))
         with patch.object(fetch_rugby, 'fetch', return_value=fixture('kanto-sheet-min.html')):
-            standings, url = fetch_rugby.official_standings(html, MATCHES, computed, teams)
+            standings, url, info = fetch_rugby.official_standings(html, MATCHES, computed, teams)
         self.assertEqual(url, 'https://www.rugby.or.jp/univ/sheet/2903/')
         self.assertEqual(standings['総合'][0]['team'], '東洋大')
 

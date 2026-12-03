@@ -20,8 +20,8 @@ def sync(fetch_season, years, current, region, source):
                 common={'source_url':d['source_url'],'fetched_at':stamp,'import_version':2,
                         'coverage_note':d.get('coverage_note','公式日程ページの掲載試合。入替戦は対象外。'),
                         'standings_kind':d.get('standings_kind','reference')}
-                for key in ('standings_source_url','standings_asof'):
-                    if d.get(key):common[key]=d[key]
+                for key in ('standings_source_url','standings_asof','standings_official_played','standings_result_played'):
+                    if d.get(key) is not None:common[key]=d[key]
                 if year==current:
                     meta=dict(common,code=code,region=region,gender='男子',group='対抗戦' if 'taiko' in code else 'リーグ戦',league=d['label'],season_year=year,source=source,source_updated_at=d.get('source_updated_at',stamp[:10]))
                     for name,value in [('matches',matches),('standings',d['standings']),('teams',d['teams']),('meta',meta)]:

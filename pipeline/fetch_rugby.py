@@ -133,11 +133,11 @@ def official_standings(html: str, matches: list[dict], computed: dict, teams: di
         print(f"[warn] 星取表の取得に失敗（計算値を使用）: {url} ({exc})", file=sys.stderr)
         return None
     played = sum(1 for m in league_matches(matches) if m["status"] == "played")
-    standings = apply_official(computed, sheet, slug_for, played, teams)
-    if standings is None:
-        print(f"[warn] 星取表が試合結果と合わない（計算値を使用）: {url}", file=sys.stderr)
+    applied = apply_official(computed, sheet, slug_for, played, teams)
+    if applied is None:
+        print(f"[warn] 星取表の校名・校数・順位が合わない（計算値を使用）: {url}", file=sys.stderr)
         return None
-    return standings, url
+    return applied[0], url, applied[1]
 
 
 def fetch_season(season_year: int) -> dict[str, dict]:
@@ -170,6 +170,7 @@ def fetch_season(season_year: int) -> dict[str, dict]:
             entry["standings_kind"] = "official"
             entry["standings_source_url"] = official[1]
             entry["standings_asof"] = datetime.now(JST).date().isoformat()
+            entry.update(official[2])
         result[code] = entry
     if len(result)!=len(TARGET_CATEGORIES):
         raise ValueError(f"{season_year}: incomplete league import")

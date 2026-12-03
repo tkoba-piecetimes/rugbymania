@@ -27,5 +27,25 @@ class CtaBand(unittest.TestCase):
         self.assertIn('data-position="cta_band_media"', html)
 
 
+class StandingsNotice(unittest.TestCase):
+    def lg(self, official, results):
+        return dict(matches=[dict(status='played', date='2026-11-29', stage='リーグ戦')],
+                    meta=dict(standings_kind='official', standings_official_played=official,
+                              standings_result_played=results, region='関東', source='協会',
+                              standings_asof='2026-12-04', standings_source_url='https://example.test/'))
+
+    def test_notice_when_official_lags(self):
+        lg = self.lg(27, 28)
+        self.assertIn('順位・勝点は公式の順位表の更新を待っている試合があります', gs.standings_asof(lg))
+        self.assertNotIn('の試合まで反映</p>', gs.standings_asof(lg))
+        self.assertIn('釣り合わない', gs.standings_note(lg))
+
+    def test_plain_notice_when_in_step_or_ahead(self):
+        for official in (28, 29):
+            lg = self.lg(official, 28)
+            self.assertEqual(gs.standings_asof(lg), '<p class="note">11月29日の試合まで反映</p>')
+            self.assertNotIn('釣り合わない', gs.standings_note(lg))
+
+
 if __name__ == '__main__':
     unittest.main()
