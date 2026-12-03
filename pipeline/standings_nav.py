@@ -231,3 +231,20 @@ def standings_blocks(blocks, *, today, schedule_url, leagues, entry_shukatsu, en
         "switch": league_switch_html(leagues),
         "entry": entry_html(teams, entry_shukatsu, entry_sponsor),
     }
+
+
+# サイト内リンクのクリック計測。data-position を持つ <a> のうち、onclick で個別に送信していないもの
+# （＝サイト内リンク）のクリックを GA4 の nav_click イベントとして送る。全ページ共通のスクリプトの直後に置く。
+NAV_CLICK_SCRIPT = """<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[data-position]') : null;
+    if (!a || a.hasAttribute('onclick')) { return; }
+    window.gtag && gtag('event', 'nav_click', {
+      position: a.dataset.position,
+      page_type: document.body.dataset.pageType,
+      link_url: a.getAttribute('href')
+    });
+  }, true);
+})();
+</script>"""

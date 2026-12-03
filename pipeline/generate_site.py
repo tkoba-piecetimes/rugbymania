@@ -829,6 +829,7 @@ def page(rel, title, body, meta, *, path="", desc="", extra_head="", og_type="we
 {sticky}
 <nav class="mobile-dock" aria-label="クイックメニュー"><a href="{rel}index.html#match-center">試合・結果</a><a href="{rel}archive/index.html">過去の記録</a><a href="{rel}index.html#my-team">マイチーム</a></nav>
 {CTA_VIEW_SCRIPT}
+{standings_nav.NAV_CLICK_SCRIPT}
 </body>
 </html>"""
 
