@@ -84,5 +84,21 @@ class OfficialStandings(unittest.TestCase):
         self.assertNotIn('龍谷大', build_teams(matches, slug_for))
 
 
+class KantoRelegation(unittest.TestCase):
+    def test_relegation_page_keeps_resolved_matches_only(self):
+        ms = fetch_rugby.parse_relegation(fixture('kanto-relegation-min.html'), '関東大学リーグ戦1部', 2026, 'https://example.test/')
+        self.assertEqual(len(ms), 1)  # 対戦校が未確定の枠は取り込まない
+        m = ms[0]
+        self.assertEqual((m['home'], m['away'], m['home_slug'], m['away_slug']), ('法政大', '山梨学院大', 'hosei', 'yamanashi-gakuin'))
+        self.assertEqual((m['home_tag'], m['away_tag'], m['stage'], m['date']), ('1部7位', '2部2位', '入替戦', '2026-12-13'))
+        self.assertTrue(is_relegation(m))
+        self.assertEqual(m['id'], '2026-12-13-hosei-vs-yamanashi-gakuin')
+
+    def test_relegation_is_left_out_of_standings_and_teams(self):
+        ms = fetch_rugby.parse_relegation(fixture('kanto-relegation-min.html'), '関東大学リーグ戦1部', 2026, 'u')
+        self.assertEqual(compute_standings(MATCHES + ms, slug_for), compute_standings(MATCHES, slug_for))
+        self.assertEqual(build_teams(MATCHES + ms, slug_for).keys(), build_teams(MATCHES, slug_for).keys())
+
+
 if __name__ == '__main__':
     unittest.main()

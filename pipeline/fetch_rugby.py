@@ -31,6 +31,14 @@ TARGET_CATEGORIES = {
     ("関東大学リーグ戦", "2部"): ("kanto-league-2", "関東大学リーグ戦2部"),
 }
 
+# 入替戦のページ -> 表示先の上位リーグ。順位・試合数・結果まとめには入れず、上位リーグの
+# 「入替戦」の枠に出す。対戦校が確定するまで（"対抗戦Aグループ 7位" 等の枠のまま）は取り込まない。
+RELEGATION_CATEGORIES = {
+    ("関東大学対抗戦", "A・Bグループ入替戦"): "kanto-taiko-a",
+    ("関東大学リーグ戦", "1部・2部入替戦"): "kanto-league-1",
+}
+RELEGATION_SUFFIX = ":relegation"
+
 CATEGORY_BLOCK_RE = re.compile(
     r"<li><span>([^<]+)</span>\s*<ul>(.*?)</ul>\s*</li>", re.DOTALL)
 SUBLINK_RE = re.compile(r'<a href="/univ/result/(\d+)/">([^<]+)</a>')
@@ -58,7 +66,18 @@ def discover_categories(season_year: int) -> dict[str, dict]:
             if key in TARGET_CATEGORIES:
                 code, label = TARGET_CATEGORIES[key]
                 found[code] = {"id": cat_id, "label": label}
+            elif key in RELEGATION_CATEGORIES:
+                found[RELEGATION_CATEGORIES[key] + RELEGATION_SUFFIX] = {"id": cat_id, "label": minor.strip()}
     return found
+
+
+TEAM_TAG_RE = re.compile(r'\s*[（(]([^）)]*位[^）)]*)[）)]')
+
+
+def split_team(raw: str) -> tuple[str, str]:
+    """"法政大 （1部7位）" -> ("法政大", "1部7位")。入替戦では校名の後ろに所属と順位が付く。"""
+    tag = TEAM_TAG_RE.search(raw)
+    return TEAM_TAG_RE.sub('', raw).strip(), tag.group(1).strip() if tag else ''
 
 
 def parse_matches(html: str, category_label: str, season_start_year: int) -> list[dict]:
@@ -69,7 +88,7 @@ def parse_matches(html: str, category_label: str, season_start_year: int) -> lis
         for item in re.findall(r'<li\b[^>]*>(.*?)</li>',block,re.S):
             teams=re.findall(r'<div class="team(?: win)?">(.*?)</div>',item,re.S)
             if len(teams)!=2:continue
-            home,away=map(text,teams)
+            (home,home_tag),(away,away_tag)=(split_team(text(t)) for t in teams)
             ko=re.search(r'<div class="kotime">(.*?)</div>',item,re.S)
             venue=re.search(r'<div class="stadium">(.*?)</div>',item,re.S)
             field=re.search(r'<div class="score">(.*?)</div>',item,re.S)
@@ -82,8 +101,20 @@ def parse_matches(html: str, category_label: str, season_start_year: int) -> lis
                 hs,as_,status,note=score(memo[1])
             matches.append(dict(id=f'{d}-{slug_for(home)}-vs-{slug_for(away)}',date=d,time=text(ko[1]) if ko else '未定',
                 category=category_label,home=home,away=away,home_slug=slug_for(home),away_slug=slug_for(away),
-                venue=text(venue[1]) if venue else '未定',status=status,home_score=hs,away_score=as_,note=note))
+                venue=text(venue[1]) if venue else '未定',status=status,home_score=hs,away_score=as_,note=note,
+                **({'home_tag':home_tag} if home_tag else {}),**({'away_tag':away_tag} if away_tag else {})))
     return matches
+
+
+def parse_relegation(html: str, upper_label: str, season_start_year: int, source_url: str) -> list[dict]:
+    """入替戦ページの試合。対戦校が確定した試合だけを、上位リーグの入替戦として返す。"""
+    out = []
+    for m in parse_matches(html, upper_label, season_start_year):
+        if not all(re.search(r'大(学)?$', name) for name in (m["home"], m["away"])):
+            continue  # "対抗戦Aグループ 7位" のように校名が未確定の枠
+        m.update(stage="入替戦", relegation=True, source_url=source_url)
+        out.append(m)
+    return out
 
 
 SHEET_LINK_RE = re.compile(r'href="/univ/sheet/(\d+)/"')
@@ -114,7 +145,10 @@ def fetch_season(season_year: int) -> dict[str, dict]:
     当シーズンは星取表の公式の順位・勝点を使い、取れないときは計算値にする。"""
     categories = discover_categories(season_year)
     result = {}
+    relegation = {c: i for c, i in categories.items() if c.endswith(RELEGATION_SUFFIX)}
     for code, info in categories.items():
+        if code in relegation:
+            continue
         html = fetch(f"{BASE}/univ/result/{info['id']}/")
         matches = parse_matches(html, info["label"], season_year)
         if not matches:
@@ -139,6 +173,16 @@ def fetch_season(season_year: int) -> dict[str, dict]:
         result[code] = entry
     if len(result)!=len(TARGET_CATEGORIES):
         raise ValueError(f"{season_year}: incomplete league import")
+    if season_year == CURRENT_SEASON:
+        for key, info in relegation.items():
+            upper = result[key[:-len(RELEGATION_SUFFIX)]]
+            url = f"{BASE}/univ/result/{info['id']}/"
+            try:
+                extra = parse_relegation(fetch(url), upper["label"], season_year, url)
+            except Exception as exc:  # 入替戦の取得失敗でリーグ本体の取り込みは止めない
+                print(f"[warn] 入替戦の取得に失敗: {url} ({exc})", file=sys.stderr)
+                continue
+            upper["matches"] = sorted(upper["matches"] + extra, key=lambda m: (m["date"] or "9999", m["time"]))
     return result
 
 

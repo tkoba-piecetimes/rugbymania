@@ -19,7 +19,7 @@ from urllib.parse import quote
 
 import postprocess
 import related
-from common import league_matches
+from common import is_relegation, league_matches
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -733,12 +733,27 @@ def write_page(path, html):
 
 # ---------------------------------------------------------------- components
 
+def team_with_tag(m, side):
+    """入替戦では校名の後ろに今季の所属・順位（"1部7位"）を補足として付ける。"""
+    tag = m.get(f"{side}_tag")
+    return escape(m[side]) + (f"（{escape(tag)}）" if tag else "")
+
+
+def relegation_section(matches, L):
+    """リーグの順位・試合数に含めない入替戦の枠。"""
+    rel = [m for m in matches if is_relegation(m)]
+    if not rel:
+        return ""
+    return ('<section><h2>入替戦</h2><p class="note">リーグ戦の順位・試合数には含みません。校名の括弧内は今季の所属と順位です。</p>'
+            + match_table("".join(match_row(m, L) for m in rel)) + '</section>')
+
+
 def match_row(m, L, league_label=None, league_code=None):
     link = f'{L}matches/{m["id"]}/index.html' if league_code is None else f'{league_code}/matches/{m["id"]}/index.html'
     lg_cell = f'<td><span class="cat">{escape(league_label)}</span></td>' if league_label else ""
     d = date_jp(m["date"]) if m["date"] else "未定"
     return (f'<tr><td>{d}</td>{lg_cell}<td>{escape(m["time"])}</td>'
-            f'<td><a href="{link}">{escape(m["home"])} vs {escape(m["away"])}</a></td>'
+            f'<td><a href="{link}">{team_with_tag(m, "home")} vs {team_with_tag(m, "away")}</a></td>'
             f'<td class="score">{score_str(m)}</td>'
             f'<td class="venue">{escape(m["venue"])}</td></tr>')
 
@@ -1061,6 +1076,7 @@ def build_league(lg, articles):
     # ---- league top
     R, L = "../", ""
     sub = league_subnav(lg, L)
+    all_matches, matches = matches, league_matches(matches)  # 入替戦は専用の枠に分ける
     played = [m for m in matches if m["status"] == "played"]
     scheduled = [m for m in matches if m["status"] == "scheduled"]
     announcements = [m for m in matches if m["status"] not in ("played", "scheduled")]
@@ -1081,6 +1097,7 @@ def build_league(lg, articles):
         body += ('<section><h2>結果反映待ちの試合</h2>'
                  '<p class="note">協会の公表データにまだスコアが入っていない日程（延期の可能性あり）。</p>'
                  + match_table("".join(match_row(m, L) for m in awaiting)) + '</section>')
+    body += relegation_section(all_matches, L)
     for block, entries in standings.items():
         if entries:
             body += '<section><h2>順位表</h2>' + standings_asof(lg) + standings_table(block, entries, L) + '</section>'
@@ -1108,6 +1125,7 @@ def build_league(lg, articles):
     if awaiting:
         body += ('<section><h2>結果反映待ちの試合</h2>'
                  + match_table("".join(match_row(m, L) for m in awaiting)) + "</section>")
+    body += relegation_section(all_matches, L)
     undated = [m for m in scheduled if not m["date"]]
     if undated:
         body += '<section><h2>日程未確定</h2>' + match_table("".join(match_row(m,L) for m in undated)) + '</section>'
@@ -1151,7 +1169,7 @@ def build_league(lg, articles):
     for team, info in lg["teams"].items():
         slug, block = info["slug"], info["block"]
         name = club_label(team)
-        my_matches = [m for m in matches if team in (m["home"], m["away"])]
+        my_matches = [m for m in all_matches if team in (m["home"], m["away"])]
         my_played = [m for m in my_matches if m["status"] == "played"]
         my_upcoming = [m for m in my_matches if m["status"] == "scheduled"]
         entry = next((e for e in standings.get(block, []) if e["team"] == team), None)
@@ -1213,7 +1231,7 @@ def build_league(lg, articles):
                         subnav=sub, sticky=sticky_bar(), page_type="team"))
 
     # ---- match pages
-    for m in matches:
+    for m in all_matches:
         report = match_report(m, standings, league_name)
         body = (f'<p class="breadcrumb"><a href="{R}index.html">トップ</a> › '
                 f'<a href="{L}index.html">{escape(lg["label"])}</a> › '
@@ -1221,7 +1239,7 @@ def build_league(lg, articles):
         body += f'<h1>{escape(match_headline(m))}</h1>'
         body += f'<p class="report">{escape(report)}</p>'
         if m["status"] == "scheduled":
-            body += preview_sections(m, matches, standings)
+            body += preview_sections(m, all_matches, standings)
         body += h2h_section(m, lg["matches_by_year"])
         d = date_jp(m["date"], with_year=True) if m["date"] else "未定"
         body += ('<div class="tbl"><table class="detail"><tbody>'
@@ -1229,6 +1247,8 @@ def build_league(lg, articles):
                  f'<tr><th>時間</th><td>{escape(m["time"])}</td></tr>'
                  f'<tr><th>会場</th><td>{escape(m["venue"])}</td></tr>'
                  f'<tr><th>スコア</th><td>{score_str(m)}</td></tr>'
+                 + ('<tr><th>区分</th><td>入替戦（' + team_with_tag(m, "home") + ' vs ' + team_with_tag(m, "away") + '）</td></tr>'
+                    if is_relegation(m) else '') +
                  '</tbody></table></div>')
         league_slugs = {t["slug"] for t in lg["teams"].values()}  # 入替戦の相手校など、他リーグの校のページは当リーグに無い
         club_links = [f'<a href="{L}clubs/{slug}/index.html">{escape(name)}のページ</a>'

@@ -42,6 +42,8 @@ import json
 from datetime import date
 from pathlib import Path
 
+from common import league_matches
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data" / "leagues"
 CONTENT_DIR = ROOT / "content" / "articles"
@@ -76,7 +78,7 @@ def load_league(code: str) -> dict:
             hist.append(json.loads(f.read_text(encoding="utf-8")))
     return {
         "code": code,
-        "matches": json.loads((d / "matches.json").read_text(encoding="utf-8")),
+        "matches": league_matches(json.loads((d / "matches.json").read_text(encoding="utf-8"))),  # 入替戦は結果まとめの対象外
         "standings": json.loads((d / "standings.json").read_text(encoding="utf-8")),
         "teams": json.loads((d / "teams.json").read_text(encoding="utf-8")),
         "meta": json.loads((d / "meta.json").read_text(encoding="utf-8")),
