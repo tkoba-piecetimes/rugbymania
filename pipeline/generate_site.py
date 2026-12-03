@@ -815,6 +815,16 @@ def cv_link(url, label, event, *, outline=False, position=None, observe=True):
             f'<span class="pr-tag">PR</span>{escape(label)} →</a>')
 
 
+# 計測の position は「設置場所_種類」。種類はクリックイベント（cv_<種類>_click）に対応する
+POSITION_KIND = {"cv_sponsor_click": "sponsor", "cv_gakuchika_click": "gakuchika", "cv_shukatsu_click": "shukatsu",
+                 "cv_guide_click": "guide", "cv_listing_click": "listing", "cv_media_pr_click": "media",
+                 "cv_career_click": "career"}
+
+
+def position_for(place, event):
+    return f"{place}_{POSITION_KIND[event]}"
+
+
 def sponsor_block():
     """チームページの応援ブロック（D2改訂版）。全チーム共通の汎用3導線を表示する。
 
@@ -823,13 +833,13 @@ def sponsor_block():
     管理不能になるため）。
     """
     primary = (
-        f'<p>この部活・競技を応援したい方へ：{cv_link(SPONSOR_SEARCH_URL, "ツナカレで協賛募集中の部活を探す", "cv_sponsor_click", position="sponsor_block")}</p>'
-        f'<p>この部の学生の方へ：{cv_link(GAKUCHIKA_URL, f"{SPORT_NAME}部のガクチカ、書き方テンプレ＆例文集（無料PDF）を受け取る", "cv_gakuchika_click", position="sponsor_block")}</p>'
-        f'<p>この部の学生の方へ：{cv_link(SHUKATSU_URL, "部活と両立できる就活相談（無料・メールで回答）", "cv_shukatsu_click", outline=True, position="sponsor_block")}</p>'
-        f'<p>体育会学生の採用を検討中の企業の方へ：{cv_link(BIZ_GUIDE_URL, "体育会学生採用ガイド2026（無料資料）", "cv_guide_click", outline=True, position="sponsor_block")}</p>'
-        f'<p>この部の関係者の方へ：{cv_link(LISTING_LP_URL, "協賛募集を無料で掲載", "cv_listing_click", outline=True, position="sponsor_block")}</p>'
+        f'<p>この部活・競技を応援したい方へ：{cv_link(SPONSOR_SEARCH_URL, "ツナカレで協賛募集中の部活を探す", "cv_sponsor_click", position=position_for("sponsor_block", "cv_sponsor_click"))}</p>'
+        f'<p>この部の学生の方へ：{cv_link(GAKUCHIKA_URL, f"{SPORT_NAME}部のガクチカ、書き方テンプレ＆例文集（無料PDF）を受け取る", "cv_gakuchika_click", position=position_for("sponsor_block", "cv_gakuchika_click"))}</p>'
+        f'<p>この部の学生の方へ：{cv_link(SHUKATSU_URL, "部活と両立できる就活相談（無料・メールで回答）", "cv_shukatsu_click", outline=True, position=position_for("sponsor_block", "cv_shukatsu_click"))}</p>'
+        f'<p>体育会学生の採用を検討中の企業の方へ：{cv_link(BIZ_GUIDE_URL, "体育会学生採用ガイド2026（無料資料）", "cv_guide_click", outline=True, position=position_for("sponsor_block", "cv_guide_click"))}</p>'
+        f'<p>この部の関係者の方へ：{cv_link(LISTING_LP_URL, "協賛募集を無料で掲載", "cv_listing_click", outline=True, position=position_for("sponsor_block", "cv_listing_click"))}</p>'
     )
-    media_pr = f'<p>{cv_link(MEDIA_CONTACT_URL, "取材してほしい部活を募集中", "cv_media_pr_click", outline=True, position="sponsor_block")}</p>'
+    media_pr = f'<p>{cv_link(MEDIA_CONTACT_URL, "取材してほしい部活を募集中", "cv_media_pr_click", outline=True, position=position_for("sponsor_block", "cv_media_pr_click"))}</p>'
     return f'<section class="sponsor"><h2>この部活を応援する</h2>{primary}{media_pr}</section>'
 
 
@@ -856,14 +866,16 @@ def article_cta_band(article):
     if not cfg:
         return ""
     headline, label, url, event = cfg
-    band = (f'<section class="article-cta" data-cta="{event}" data-position="cta_band">'
+    pos = position_for("cta_band", event)
+    band = (f'<section class="article-cta" data-cta="{event}" data-position="{pos}">'
             f'<p>{escape(headline)}</p>'
-            f'<p>{cv_link(url, label, event, position="cta_band", observe=False)}</p></section>')
+            f'<p>{cv_link(url, label, event, position=pos, observe=False)}</p></section>')
     if kind == "sponsor":
         s_headline, s_label, s_url, s_event = _MEDIA_PR_BAND
-        band += (f'<section class="article-cta cta-band-sub" data-cta="{s_event}" data-position="cta_band">'
+        s_pos = position_for("cta_band", s_event)
+        band += (f'<section class="article-cta cta-band-sub" data-cta="{s_event}" data-position="{s_pos}">'
                  f'<p>{escape(s_headline)}</p>'
-                 f'<p>{cv_link(s_url, s_label, s_event, outline=True, position="cta_band", observe=False)}</p></section>')
+                 f'<p>{cv_link(s_url, s_label, s_event, outline=True, position=s_pos, observe=False)}</p></section>')
     return band
 
 
