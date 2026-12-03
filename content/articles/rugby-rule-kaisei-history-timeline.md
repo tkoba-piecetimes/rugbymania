@@ -185,6 +185,8 @@ IRBは2013年5月に、スクラムの組み方「クラウチ・バインド・
 
 年表に出てきた用語で分からないものがあれば、[ラグビー用語辞典](https://rugbymania.jp/glossary/)と、[ラグビー用語集（初心者向け）](https://rugbymania.jp/articles/rugby-glossary-beginner-guide/)をあわせてご覧ください。
 
+競技規則を審判の側から学びたい場合は、[ラグビーのレフリー資格の取り方](https://rugbymania.jp/articles/rugby-referee-shikaku-torikata-guide/)もご覧ください。
+
 ## この記事で確認できていないこと
 
 - 交代選手（リプレイスメント）の導入年、ラインアウトでのリフティング容認の年、シンビン導入年などは、今回一次情報で年号を確認できなかったため、年表に入れていません。

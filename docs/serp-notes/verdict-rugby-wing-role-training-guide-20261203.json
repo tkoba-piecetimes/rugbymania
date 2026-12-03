@@ -1,0 +1,66 @@
+{
+  "candidateId": "cmx2ok2b1037djq08ljb1mp21",
+  "slug": "rugby-wing-role-training-guide",
+  "url": "https://rugbymania.jp/articles/rugby-wing-role-training-guide/",
+  "diagnosedAt": "2026-12-03",
+  "gsc": {"period": "2026-11-30週", "impressions": 458, "clicks": 21, "ctr": 0.046, "ctrBenchmark": 0.046, "position": 7.0},
+  "serpNote": "docs/serp-notes/rugby-wing-role-training-guide-rewrite-20261203.md",
+  "factors": [
+    {
+      "factor": "検索意図の一致",
+      "layer": "article",
+      "finding": "上位の型は『役割の解説』（dime.jp・RugbyPass・サンゴリアス選手解説）で、自記事も役割＋練習の解説型で一致。KWに『練習メニュー』を含むが、日本語上位には具体ドリルを書いたページがほぼなく（英語のsportplan・rugbytoolboxのみ）、そこが空白。",
+      "action": "意図は維持し、『練習メニュー』部分を具体化する。H2『練習メニューの組み立て方』の『優先順位の考え方』の後にH3『ウイング向けドリルの例』を追加し、5本程度を『目的・人数・配置（距離）・本数・できたかの基準』の形で書く（例: ハイボールの段階的キャッチ、斜めに寄るカバータックル（低強度から）、タッチライン際の1対1で外側を抜く、キック追走とオンサイドの確認、バックスリー3人のキック処理）。編集部の例である旨を明記し、本数・距離は断定せず目安とする。参考にする出典: World Rugby Passport（https://passport.world.rugby/coaching/functional-role-analysis/backs-scrum-half-half-back/wings/ ）、Rugby Toolbox（https://www.rugbytoolbox.co.nz/resources-education/learn-more/articles/snook-on-coaching/position-specific-wing ）、ウォームアップと安全は World Rugby『Rugby Ready』日本語版（https://iris.world.rugby/media/hxcaqakz/rugby_ready_book_2014_ja.pdf ）。"
+    },
+    {
+      "factor": "タイトル・スニペット(CTR)",
+      "layer": "article",
+      "finding": "CTR 4.6%で媒体平均と同水準、順位7.0。現題『ラグビーのウイングの役割と練習メニュー｜11番・14番の違いと週の組み立て方』は後半の『週の組み立て方』が伝わりにくい。descriptionが『World Rugby の機能的役割分析をもとに』から始まり、読者の得るものが後ろにある。",
+      "action": "title案『ラグビーのウイングの役割と練習メニュー｜11番・14番の違い・ドリル例・1週間の組み方』（ドリル例の追加とセットで変更）。description案『ウイング（11番・14番）の役割は、トライを取るだけでなく外側の守備とハイボール処理まで。11番と14番の違い、足の速さ以外に求められる力、キャッチ・タックル・ステップのドリル例と1週間の練習の組み方を、World Rugbyの資料をもとに整理します。』"
+    },
+    {
+      "factor": "網羅性・情報量",
+      "layer": "article",
+      "finding": "上位が扱う『14番は外側の守備を声で統率し内側のセンターと連携』『外側に切れる足で左右の適性が決まる』のうち、適性の観点（自分は11番・14番どちらが向くか）が弱い。FAQがなく、『足が遅くてもウイングはできるか』等の再検索クエリに未対応。",
+      "action": "(1) H2『11番と14番の違い』の末尾にH3『自分は11番・14番のどちらが向いているか』を追加し、『外に切るときに使いやすい足』『左右どちらへ抜けるのが得意か』で確かめる方法を、サントリーサンゴリアスのコラム（https://www.suntory.co.jp/culture-sports/sungoliath/smilecafe/2010c/186.html 、https://www.suntory.co.jp/culture-sports/sungoliath/smilecafe/2010c/184.html ）を出典に書く（記載内容を本文で確認してから引用）。(2) まとめの前にH2『よくある質問』を追加: Q『足が遅くてもウイングはできますか？』（RugbyPassの『身長は決め手ではない』・ステップや駆け引き・キャッチの重要性を根拠に）、Q『ウイングとフルバックの違いは？』（fullback記事へリンク）、Q『ウイングに向いている人の特徴は？』（rugby-position-tekisei-taikaku-guideへリンク）。"
+    },
+    {
+      "factor": "独自性(E-E-A-T)",
+      "layer": "article",
+      "finding": "World Rugby Passportの機能的役割分析を項目ごとに日本語で整理した点は上位にない。ただし部員の声・指導者の実例などの一次情報はなく、練習例は編集部作成と明記されている。docs/primary-sources は本リポに存在しない。",
+      "action": "記事側は出典の明記を維持し、追加するドリル例にも『編集部の例』の注記を付ける。体験談・指導者コメントは捏造せず、取材素材が得られるまで追加しない。"
+    },
+    {
+      "factor": "構成・読みやすさ",
+      "layer": "article",
+      "finding": "冒頭2段落が前置き（不安への共感・出典の説明）で、結論（ウイングの役割の要約）が最初のH2まで出てこない。",
+      "action": "冒頭第1段落を『ウイング（11番・14番）は、攻撃ではタッチライン際でトライを仕留め、守備では外側と後方を守ってハイボールを処理するポジションです。足の速さに加えて、キャッチ・タックル・立ち位置・フルバックとの連携が求められます。』の結論先出しに置き換え、出典の説明は2段落目に1〜2文で残す。"
+    },
+    {
+      "factor": "内部リンク・トピック構造",
+      "layer": "article",
+      "finding": "同クラスタの rugby-step-evasion-practice-guide・rugby-highball-catch-practice-guide・rugby-kicking-types-practice-guide・rugby-centre-role-training-guide・rugby-hamstring-strain-prevention-guide・rugby-position-tekisei-taikaku-guide は本記事へリンクしているが、本記事からこれらへのリンクが0本（content/articles/rugby-wing-role-training-guide.md をgrepで確認）。",
+      "action": "本記事から戻りリンクを張る: 練習の優先順位1（キャッチ）に rugby-highball-catch-practice-guide、3（ステップとスピード）に rugby-step-evasion-practice-guide、6（キック）に rugby-kicking-types-practice-guide、4（立ち位置）に rugby-centre-role-training-guide、H2『体づくりとケガの予防』に rugby-hamstring-strain-prevention-guide（全力疾走が多いポジションとして）、追加FAQに rugby-position-tekisei-taikaku-guide。H2『所属リーグ・対戦相手を確認して…』は練習意図から外れるため、リーグ順位表へのリンク列挙を1文に縮める。"
+    },
+    {
+      "factor": "ドメイン評価・被リンク",
+      "layer": "media",
+      "finding": "上位にトップチーム公式（サントリー）・Number・RugbyPassなど強いドメインが並ぶ。表示458と母数が小さく、順位7.0から上は記事品質だけでは届きにくい。",
+      "action": "媒体戦略で対応: ポジション別記事群（全15ポジション）をまとめた親ページの強化と、指導者・監修者（コーチ資格保有者など）の確保を検討。記事側の対応なし。"
+    },
+    {
+      "factor": "技術・表示",
+      "layer": "media",
+      "finding": "記事側に固有の技術課題は見当たらない。テンプレートにArticle/BreadcrumbListの構造化データがない点は媒体共通。",
+      "action": "媒体戦略で対応: テンプレートへの構造化データ追加。記事側の対応なし。"
+    },
+    {
+      "factor": "CV",
+      "layer": "media",
+      "finding": "cta: sponsor。読者は部員（経験者）でクリック21/週と母数が小さく、CVの評価は困難。GA4は本診断では未確認。",
+      "action": "媒体戦略で対応: ポジション別・練習系記事の部員向けCTA（部活向けの導線）の検討を他記事とまとめて判断。記事側の対応なし。"
+    }
+  ],
+  "intentChangeProposed": false,
+  "summary": "役割解説型で意図は一致しているが、『練習メニュー』を名乗りながら具体ドリルがなく、日本語SERPの空白（ドリル手順）を取り切れていない。ドリル例H3・11番/14番の適性H3・FAQを足し、同クラスタ6記事への戻りリンク（現在0本）を張り、冒頭を結論先出しにしてtitle/descriptionを読者の得るもの前出しに変えるのが記事側の対応。強いドメインが並ぶため、上位化は媒体側（ポジション親ページ・監修者）も必要。"
+}
