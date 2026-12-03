@@ -855,6 +855,10 @@ ARTICLE_CTA = {
 _MEDIA_PR_BAND = ("取材してほしい部活を募集中", "取材を希望する", MEDIA_CONTACT_URL, "cv_media_pr_click")
 
 
+# 部員（プレーヤー）が読む分類の記事は、応援者向けの帯の代わりにガクチカ資料の帯を出す
+PLAYER_CATEGORIES = {"技術", "怪我と予防", "ポジション別", "トレーニング", "栄養", "道具"}
+
+
 def article_cta_band(article):
     """記事CTA帯（D3）。frontmatterのcta値で出し分け。未指定/noneなら帯なし。
 
@@ -862,11 +866,12 @@ def article_cta_band(article):
     取材募集の副帯（outlineスタイル）を必ず追加する。
     """
     kind = article.get("cta", "none")
-    cfg = ARTICLE_CTA.get(kind)
+    player = kind == "sponsor" and article.get("category") in PLAYER_CATEGORIES
+    cfg = ARTICLE_CTA.get("shukatsu" if player else kind)
     if not cfg:
         return ""
     headline, label, url, event = cfg
-    pos = position_for("cta_band", event)
+    pos = position_for("cta_band", event) + ("_player" if player else "")
     band = (f'<section class="article-cta" data-cta="{event}" data-position="{pos}">'
             f'<p>{escape(headline)}</p>'
             f'<p>{cv_link(url, label, event, position=pos, observe=False)}</p></section>')
