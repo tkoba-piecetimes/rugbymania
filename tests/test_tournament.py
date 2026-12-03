@@ -301,6 +301,25 @@ class UnivChampionshipParser(unittest.TestCase):
         self.assertIn("未定（12月6日の対抗戦A最終日の結果で、1〜5位が決まる）", html)
         self.assertIn("14校中", tournament.overview_html(data))
 
+    def test_same_pending_slots_become_one_row_with_link(self):
+        data = self.build([])
+        html = tournament.entrants_html(data, None, link_base="../")
+        self.assertEqual(html.count("5枠・未定"), 1)
+        self.assertEqual(html.count("12月6日の対抗戦A最終日"), 1)
+        self.assertIn('<a href="../kanto-taiko-a/standings/index.html">対抗戦Aの順位表</a>', html)
+        held = tournament.entrants_html(data, None, link_base="../", skip_paths={"/kanto-taiko-a/standings/"})
+        self.assertNotIn("対抗戦Aの順位表", held)
+
+    def test_single_pending_slot_has_no_count(self):
+        data = {"entrants": [{"team": None, "region": "九州", "slot": "九州学生ラグビーリーグ", "pending": "x", "start_round": None}]}
+        self.assertNotIn("枠・未定", tournament.entrants_html(data, None))
+
+    def test_pending_link_is_not_a_holdout_page(self):
+        import json as _j
+        held = _j.loads((ROOT / "pipeline" / "holdout.json").read_text(encoding="utf-8"))["paths"]
+        for link in fetch_univ_championship.PENDING_LINKS.values():
+            self.assertNotIn("/" + link["path"].replace("index.html", ""), held)
+
 
 class FetchFailure(unittest.TestCase):
     def test_failure_keeps_previous_file(self):

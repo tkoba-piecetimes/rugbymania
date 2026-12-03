@@ -294,7 +294,7 @@ def date_jp(iso, with_year=False):
 TOURNAMENTS = [
     {"id": "university-championship-2026", "short": "大学選手権2026",
      "leagues": ["kanto-taiko-a", "kanto-league-1", "kansai-a", "kyushu-a"],
-     "title": "第63回全国大学ラグビーフットボール選手権大会（2026年度・2027年1月決勝）組み合わせ・日程・結果・出場校",
+     "title": "大学ラグビー選手権2026-27 組み合わせ・日程・結果・出場校（第63回全国大学選手権）",
      "h1": "第63回全国大学ラグビーフットボール選手権大会（大学選手権）2026年度（2027年1月決勝）組み合わせ・日程・結果"},
 ]
 _tournaments = []   # 読み込めた大会（main() で設定）。要素: {"conf":..., "data":...}
@@ -359,7 +359,7 @@ def build_tournaments(articles, meta):
         body += f'<h1>{escape(conf["h1"])}</h1>'
         body += (f'<p class="lead">{escape(data["full_name"])}。協会の公式発表を確かめた内容を、'
                  f'{escape(tournament.as_of_jp(data["as_of"]))}時点で掲載しています。</p>')
-        body += tournament.render_sections(data, now, link)
+        body += tournament.render_sections(data, now, link, link_base=R, skip_paths=related.holdout())
         body += gakuchika_data_band("tournament")
         body += tournament.sources_html(data)
         body += contact_cta(R, "tournament")

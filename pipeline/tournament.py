@@ -12,7 +12,7 @@
   rounds     [{id, name, note,
                groups:   [{id, name, matches:[試合], standings:[順位]}]   # グループ戦（総当たり）
                knockout: [試合]}]                                        # 勝ち抜き戦・1試合制
-  entrants   [{team|null, region, slot, qualification, start_round, pending}]
+  entrants   [{team|null, region, slot, qualification, start_round, pending, pending_link:{label,path}}]
              team が null の枠は未確定。pending に決まり方（「12月6日の最終日の順位で決まる」など）を書く
   rules      [{title, items:[文]}]   # 出場枠・シードなど公式の要項にある決まり方（任意。「出場枠と決まり方」に表示）
   byes       [{team, skips, starts}]   # 前のラウンドの免除（1回戦免除・シード）
@@ -274,14 +274,31 @@ def standings_html(r, team_link):
     return '<p class="note">順位・勝点は公式発表の値です（勝点は勝利3・引き分け1・敗戦0）。</p>' + "".join(parts)
 
 
-def entrants_html(data, team_link):
+def _group_pending(ents):
+    """同じ枠（地域・枠・決まり方・出場ラウンドが同じ）の未確定の行を、枠数つきの1行にまとめる。"""
+    out = []
+    for e in ents:
+        key = (e["region"], e["slot"], e.get("pending"), e.get("start_round"))
+        if not e.get("team") and out and out[-1][0] == key and not out[-1][1].get("team"):
+            out[-1][2] += 1
+        else:
+            out.append([key, e, 1])
+    return [(e, n) for _, e, n in out]
+
+
+def entrants_html(data, team_link, link_base="", skip_paths=()):
+    """link_base: pending_link（サイト内の相対パス）に付ける接頭辞。skip_paths に含まれるパス（"/x/"形式）へは張らない。"""
     ents = data.get("entrants", [])
     if not ents:
         return ""
     rows = ""
-    for e in ents:
+    for e, count in _group_pending(ents):
         if not e.get("team"):   # 未確定の枠は校名を入れず、決まり方を出す
-            name = f'<span class="note">未定（{escape(e.get("pending") or "確定後に掲載")}）</span>'
+            head = f"{count}枠・" if count > 1 else ""
+            name = f'<span class="note">{head}未定（{escape(e.get("pending") or "確定後に掲載")}）</span>'
+            pl = e.get("pending_link")
+            if pl and f'/{pl["path"].replace("index.html", "")}' not in skip_paths:
+                name += f' <a href="{escape(link_base + pl["path"])}">{escape(pl["label"])}</a>'
         else:
             href = team_link(e["team"]) if team_link else None
             name = f'<a href="{escape(href)}">{escape(e["team"])}</a>' if href else escape(e["team"])
@@ -352,8 +369,8 @@ def jsonld(data, site_url, canonical, team_label=lambda n: n):
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
 
 
-def render_sections(data, now, team_link=None):
+def render_sections(data, now, team_link=None, link_base="", skip_paths=()):
     """概要 → 次の試合 → 結果（ラウンド別。グループ順位は各ラウンドの試合表の下）→ 出場校 の本文
     （出典は sources_html を最後に付ける）。"""
     return (overview_html(data) + next_html(data, now, team_link) + results_html(data, now, team_link)
-            + entrants_html(data, team_link) + rules_html(data))
+            + entrants_html(data, team_link, link_base, skip_paths) + rules_html(data))

@@ -7,7 +7,7 @@
  "year": 2026,
  "sport": "Rugby",
  "organizer": "日本ラグビーフットボール協会",
- "as_of": "2026-12-04T02:48:30+09:00",
+ "as_of": "2026-12-04T02:53:21+09:00",
  "sources": [
   {
    "label": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会（試合・結果）",
@@ -290,7 +290,11 @@
    "slot": "関東大学対抗戦Aグループ",
    "qualification": "関東大学対抗戦Aグループ",
    "start_round": "準々決勝または3回戦",
-   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる"
+   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる",
+   "pending_link": {
+    "label": "対抗戦Aの順位表",
+    "path": "kanto-taiko-a/standings/index.html"
+   }
   },
   {
    "team": null,
@@ -298,7 +302,11 @@
    "slot": "関東大学対抗戦Aグループ",
    "qualification": "関東大学対抗戦Aグループ",
    "start_round": "準々決勝または3回戦",
-   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる"
+   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる",
+   "pending_link": {
+    "label": "対抗戦Aの順位表",
+    "path": "kanto-taiko-a/standings/index.html"
+   }
   },
   {
    "team": null,
@@ -306,7 +314,11 @@
    "slot": "関東大学対抗戦Aグループ",
    "qualification": "関東大学対抗戦Aグループ",
    "start_round": "準々決勝または3回戦",
-   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる"
+   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる",
+   "pending_link": {
+    "label": "対抗戦Aの順位表",
+    "path": "kanto-taiko-a/standings/index.html"
+   }
   },
   {
    "team": null,
@@ -314,7 +326,11 @@
    "slot": "関東大学対抗戦Aグループ",
    "qualification": "関東大学対抗戦Aグループ",
    "start_round": "準々決勝または3回戦",
-   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる"
+   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる",
+   "pending_link": {
+    "label": "対抗戦Aの順位表",
+    "path": "kanto-taiko-a/standings/index.html"
+   }
   },
   {
    "team": null,
@@ -322,7 +338,11 @@
    "slot": "関東大学対抗戦Aグループ",
    "qualification": "関東大学対抗戦Aグループ",
    "start_round": "準々決勝または3回戦",
-   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる"
+   "pending": "12月6日の対抗戦A最終日の結果で、1〜5位が決まる",
+   "pending_link": {
+    "label": "対抗戦Aの順位表",
+    "path": "kanto-taiko-a/standings/index.html"
+   }
   },
   {
    "team": "東海大学",

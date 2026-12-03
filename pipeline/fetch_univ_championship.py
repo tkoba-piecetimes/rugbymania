@@ -52,6 +52,8 @@ SLOTS = [
     ("関西", "東海・北陸・中国・四国地区代表", 1, "東海・北陸地区代表と中国・四国地区代表の対戦の勝者"),
     ("九州", "九州学生ラグビーリーグ", 1, "九州学生ラグビーリーグの1位チーム"),
 ]
+# 未確定の枠の説明に添える当サイトのページ（比較中のページは使わない）
+PENDING_LINKS = {"関東大学対抗戦Aグループ": {"label": "対抗戦Aの順位表", "path": "kanto-taiko-a/standings/index.html"}}
 SOURCES = [
     {"label": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会（試合・結果）", "url": TOURNAMENT_URL},
     {"label": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会 大会概要及び試合日程について",
@@ -251,8 +253,11 @@ def build_entrants(by_league, matches_by_round):
             start = first_round.get(team) if team else None
             if not start and league in RANKED_LEAGUES:
                 start = MAYBE_QF
-            rows.append({"team": team, "region": region, "slot": league, "qualification": league,
-                         "start_round": start, "pending": None if team else how})
+            row = {"team": team, "region": region, "slot": league, "qualification": league,
+                   "start_round": start, "pending": None if team else how}
+            if not team and league in PENDING_LINKS:
+                row["pending_link"] = PENDING_LINKS[league]
+            rows.append(row)
     return rows
 
 
