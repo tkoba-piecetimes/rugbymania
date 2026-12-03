@@ -9,10 +9,11 @@ data/leagues/<code>/ に正規化JSONとして保存する（当シーズン）�
 import json
 import re
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from common import fetch, match_date_iso, compute_standings, build_teams
+from common import fetch, match_date_iso, compute_standings, build_teams, league_matches
+from official_standings import parse_kanto_sheet, apply_official
 from team_slugs import slug_for
 
 BASE = "https://www.rugby.or.jp"
@@ -85,8 +86,32 @@ def parse_matches(html: str, category_label: str, season_start_year: int) -> lis
     return matches
 
 
+SHEET_LINK_RE = re.compile(r'href="/univ/sheet/(\d+)/"')
+JST = timezone(timedelta(hours=9))
+
+
+def official_standings(html: str, matches: list[dict], computed: dict, teams: dict):
+    """カテゴリページ内の星取表リンクをたどり、公式の順位・勝点を重ねる。取れなければ None。"""
+    link = SHEET_LINK_RE.search(html)
+    if not link:
+        return None
+    url = f"{BASE}/univ/sheet/{link.group(1)}/"
+    try:
+        sheet = parse_kanto_sheet(fetch(url))
+    except Exception as exc:  # 取得失敗は計算値に戻す
+        print(f"[warn] 星取表の取得に失敗（計算値を使用）: {url} ({exc})", file=sys.stderr)
+        return None
+    played = sum(1 for m in league_matches(matches) if m["status"] == "played")
+    standings = apply_official(computed, sheet, slug_for, played, teams)
+    if standings is None:
+        print(f"[warn] 星取表が試合結果と合わない（計算値を使用）: {url}", file=sys.stderr)
+        return None
+    return standings, url
+
+
 def fetch_season(season_year: int) -> dict[str, dict]:
-    """1シーズン分、全カテゴリの matches/standings/teams/meta をまとめて返す。"""
+    """1シーズン分、全カテゴリの matches/standings/teams/meta をまとめて返す。
+    当シーズンは星取表の公式の順位・勝点を使い、取れないときは計算値にする。"""
     categories = discover_categories(season_year)
     result = {}
     for code, info in categories.items():
@@ -96,13 +121,22 @@ def fetch_season(season_year: int) -> dict[str, dict]:
             continue
         for match in matches:
             match["source_url"] = f"{BASE}/univ/result/{info['id']}/"
-        result[code] = {
+        teams = build_teams(matches, slug_for)
+        standings = compute_standings(matches, slug_for)
+        entry = {
             "matches": matches,
-            "standings": compute_standings(matches, slug_for),
-            "teams": build_teams(matches, slug_for),
+            "standings": standings,
+            "teams": teams,
             "label": info["label"],
             "source_url": f"{BASE}/univ/result/{info['id']}/",
         }
+        official = official_standings(html, matches, standings, teams) if season_year == CURRENT_SEASON else None
+        if official:
+            entry["standings"] = official[0]
+            entry["standings_kind"] = "official"
+            entry["standings_source_url"] = official[1]
+            entry["standings_asof"] = datetime.now(JST).date().isoformat()
+        result[code] = entry
     if len(result)!=len(TARGET_CATEGORIES):
         raise ValueError(f"{season_year}: incomplete league import")
     return result

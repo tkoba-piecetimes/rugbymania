@@ -11,14 +11,16 @@
 """
 import json
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from common import fetch, match_date_iso, compute_standings, build_teams
+from common import fetch, match_date_iso, compute_standings, build_teams, league_matches
+from official_standings import parse_kansai_standings, apply_official
 from team_slugs import slug_for
 
 BASE = "https://rugby-kansai.or.jp"
 CURRENT_SEASON = 2026
+JST = timezone(timedelta(hours=9))
 # 2023年度以前はCSSグリッド（sche_cont7）ではなく旧<table>形式（列構成が別物）で
 # 配信されており本パーサーでは非対応のため、取得できる直近2シーズンのみとする。
 HISTORY_SEASONS = [2025, 2024, 2023, 2022, 2021]
@@ -123,13 +125,25 @@ def parse_season(html: str, season_year: int) -> dict[str, dict]:
         # 2026-09リニューアル後の構造（全年度ページ共通）
         url = season_url(season_year)
         grouped = table_kansai.parse_all(html, url)
+        official_tables = parse_kansai_standings(html)
         for code, (_, label) in zip(("kansai-a", "kansai-b"), LEAGUE_SUFFIXES.values()):
             matches = grouped.get(table_kansai.LEAGUE_KEYS[code], [])
             for m in matches:
                 m["category"] = label
             if matches:
-                result[code] = {"matches": matches, "standings": compute_standings(matches, slug_for),
-                                "teams": build_teams(matches, slug_for), "label": label, "source_url": url}
+                teams = build_teams(matches, slug_for)
+                computed = compute_standings(matches, slug_for)
+                result[code] = {"matches": matches, "standings": computed,
+                                "teams": teams, "label": label, "source_url": url}
+                if season_year == CURRENT_SEASON:
+                    played = sum(1 for m in league_matches(matches) if m["status"] == "played")
+                    official = apply_official(computed, official_tables.get(table_kansai.LEAGUE_KEYS[code]),
+                                              slug_for, played, teams)
+                    if official:
+                        result[code].update(standings=official, standings_kind="official", standings_source_url=url,
+                                            standings_asof=datetime.now(JST).date().isoformat())
+                    else:
+                        print(f"[warn] {code}: 公式の順位表が取れない・試合結果と合わないため計算値を使用")
         if set(result) != {"kansai-a", "kansai-b"}:
             raise ValueError(f"{season_year}: incomplete league import")
         return result

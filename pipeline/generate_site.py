@@ -19,6 +19,7 @@ from urllib.parse import quote
 
 import postprocess
 import related
+from common import league_matches
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -114,7 +115,7 @@ PAGE_OVERRIDES = {
             '<p>関西協会の規約では、勝ち点は勝ち4・引分2・負け0を基本に、3トライ差以上の勝利と7点差以内の敗戦に各1、全勝のチームに4のボーナス点が加わります。'
             '同点の場合は直接対決の勝敗などで順位が決まり、Aリーグの下位2校はBリーグの上位2校と入替戦を行います'
             f'（<a href="{OFFICIAL_RANKING_KANSAI}">関西協会の順位決定方式（PDF）</a>）。'
-            '下の表は試合結果から編集部が算出した参考値で、公式のボーナス点とは異なる場合があります。確定の順位は<a href="https://rugby-kansai.or.jp/gameuniversity/">関西協会の関西大学リーグのページ</a>で確認できます。'
+            '下の表の順位と勝点には、関西協会が公表している順位表の値を使っています（取得できないときは試合結果からの参考値に切り替わり、表の下の注記に出どころを示します）。確定の順位は<a href="https://rugby-kansai.or.jp/gameuniversity/">関西協会の関西大学リーグのページ</a>で確認できます。'
             '試合ごとの結果は<a href="{L}schedule/index.html">日程・結果ページ</a>、'
             '順位の読み方は<a href="{R}articles/kansai-university-rugby-a-league-standings-guide/index.html">関西大学ラグビーAリーグの順位の解説</a>をご覧ください。</p>'
         ),
@@ -762,6 +763,26 @@ def standings_table(block, entries, L):
             f'<tbody>{rows}</tbody></table></div>')
 
 
+def standings_asof(lg):
+    """順位表の上に出す、結果が入っている最新の試合日（入替戦は除く）。"""
+    dates = [m["date"] for m in league_matches(lg["matches"]) if m["status"] == "played" and m["date"]]
+    if not dates:
+        return ""
+    d = date.fromisoformat(max(dates))
+    return f'<p class="note">{d.month}月{d.day}日の試合まで反映</p>'
+
+
+def standings_note(lg):
+    """順位表の出どころの注記。公式の順位表を使っているときと、計算値のときで出し分ける。"""
+    meta = lg["meta"]
+    if meta.get("standings_kind") == "official" and meta.get("standings_asof"):
+        d = date.fromisoformat(meta["standings_asof"])
+        return (f'<p class="note">※順位・勝ち点は{escape(meta["source"])}の公式発表（{d.month}月{d.day}日取得）の値です。'
+                f'得失は試合結果からの集計です。'
+                f'（出典：<a href="{escape(meta["standings_source_url"])}" rel="noopener" target="_blank">{escape(meta["source"])}の順位表</a>）</p>')
+    return '<p class="note">※順位・勝ち点は試合結果（勝ち点3・分け1）から編集部が算出した参考値です。公式のボーナスポイント制度とは異なる場合があります。</p>'
+
+
 def article_card(a, rel):
     return (f'<div class="digest-card"><p class="cat-line"><span class="cat">{escape(a["category"])}</span>'
             f' <span class="note">{escape(a["date"])}</span></p>'
@@ -998,11 +1019,11 @@ def build_portal(leagues, articles, meta):
             for lg in region_leagues:
                 if lg["meta"]["group"] != group:
                     continue
-                played = sum(1 for m in lg["matches"] if m["status"] == "played")
+                played = sum(1 for m in league_matches(lg["matches"]) if m["status"] == "played")
                 cards += (f'<div class="digest-card"><h3><a href="{lg["code"]}/index.html">'
                           f'{escape(lg["label"])}</a></h3>'
                           f'<p class="cat-line"><span class="cat">チーム {len(lg["teams"])}</span> '
-                          f'<span class="cat">消化 {played}/{len(lg["matches"])}試合</span></p></div>')
+                          f'<span class="cat">消化 {played}/{len(league_matches(lg["matches"]))}試合</span></p></div>')
             if cards:
                 if len(groups) > 1:
                     body += f'<h3>{escape(group)}</h3>'
@@ -1048,7 +1069,7 @@ def build_league(lg, articles):
     recent = list(reversed([m for m in played if m["date"]]))[:8]
 
     body = f'<h1>{escape(league_name)}</h1>'
-    body += f'<p class="lead">試合結果・日程・順位表を毎日更新。チーム{len(lg["teams"])}・全{len(matches)}試合。</p>'
+    body += f'<p class="lead">試合結果・日程・順位表を毎日更新。チーム{len(lg["teams"])}・全{len(league_matches(matches))}試合。</p>'
     if recent:
         body += ('<section><h2>最新の試合結果</h2>'
                  + match_table("".join(match_row(m, L) for m in recent))
@@ -1062,7 +1083,7 @@ def build_league(lg, articles):
                  + match_table("".join(match_row(m, L) for m in awaiting)) + '</section>')
     for block, entries in standings.items():
         if entries:
-            body += '<section><h2>順位表</h2>' + standings_table(block, entries, L) + '</section>'
+            body += '<section><h2>順位表</h2>' + standings_asof(lg) + standings_table(block, entries, L) + '</section>'
     o_title, o_desc, o_intro = override_for(f"{code}/", L, R, articles)
     if o_intro:
         body = body.replace('</p>', '</p>' + o_intro, 1)
@@ -1104,8 +1125,8 @@ def build_league(lg, articles):
     body = f'<h1>順位表</h1><p class="lead">{escape(league_name)}</p>' + o_intro
     for block, entries in standings.items():
         if entries:
-            body += standings_table(block, entries, L)
-    body += '<p class="note">※順位・勝ち点は試合結果（勝ち点3・分け1）から編集部が算出した参考値です。公式のボーナスポイント制度とは異なる場合があります。</p>'
+            body += standings_asof(lg) + standings_table(block, entries, L)
+    body += standings_note(lg)
     body += gakuchika_data_band("standings")
     body += related_block("standings", league_name, articles, R, lg, body)
     body += contact_cta(R, "standings")
@@ -1209,9 +1230,11 @@ def build_league(lg, articles):
                  f'<tr><th>会場</th><td>{escape(m["venue"])}</td></tr>'
                  f'<tr><th>スコア</th><td>{score_str(m)}</td></tr>'
                  '</tbody></table></div>')
-        body += ('<p class="links">'
-                 f'<a href="{L}clubs/{m["home_slug"]}/index.html">{escape(m["home"])}のページ</a> / '
-                 f'<a href="{L}clubs/{m["away_slug"]}/index.html">{escape(m["away"])}のページ</a></p>')
+        league_slugs = {t["slug"] for t in lg["teams"].values()}  # 入替戦の相手校など、他リーグの校のページは当リーグに無い
+        club_links = [f'<a href="{L}clubs/{slug}/index.html">{escape(name)}のページ</a>'
+                      for name, slug in ((m["home"], m["home_slug"]), (m["away"], m["away_slug"])) if slug in league_slugs]
+        if club_links:
+            body += '<p class="links">' + ' / '.join(club_links) + '</p>'
         body += gakuchika_data_band("match")
         body += related_block("match", [m["home"], m["away"]], articles, R, lg, body)
         body += contact_cta(R, "match")
@@ -1563,8 +1586,8 @@ def build_dashboard(leagues, articles, meta):
     week_ago = (today - timedelta(days=7)).isoformat()
 
     total_teams = sum(len(lg["teams"]) for lg in leagues)
-    total_matches = sum(len(lg["matches"]) for lg in leagues)
-    total_played = sum(1 for lg in leagues for m in lg["matches"] if m["status"] == "played")
+    total_matches = sum(len(league_matches(lg["matches"])) for lg in leagues)
+    total_played = sum(1 for lg in leagues for m in league_matches(lg["matches"]) if m["status"] == "played")
     recent_results = sum(1 for lg in leagues for m in lg["matches"]
                          if m["status"] == "played" and m["date"] and m["date"] >= week_ago)
 
@@ -1598,8 +1621,8 @@ def build_dashboard(leagues, articles, meta):
 
     rows = ""
     for lg in leagues:
-        played = sum(1 for m in lg["matches"] if m["status"] == "played")
-        total = len(lg["matches"])
+        played = sum(1 for m in league_matches(lg["matches"]) if m["status"] == "played")
+        total = len(league_matches(lg["matches"]))
         pct = round(played / total * 100) if total else 0
         upd = lg["meta"]["source_updated_at"] or "—"
         rows += (f'<tr><td><a href="{rel}{lg["code"]}/index.html">{escape(lg["label"])}</a></td>'

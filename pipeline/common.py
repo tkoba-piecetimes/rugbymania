@@ -31,12 +31,22 @@ def match_date_iso(month: int, day: int, season_start_year: int) -> str | None:
         return None
 
 
+def is_relegation(m: dict) -> bool:
+    """入替戦（順位・試合数・チーム数の集計に含めない試合）かどうか。"""
+    return bool(m.get("relegation")) or "入替" in (m.get("stage") or "")
+
+
+def league_matches(matches: list[dict]) -> list[dict]:
+    """入替戦を除いた、リーグ戦そのものの試合。"""
+    return [m for m in matches if not is_relegation(m)]
+
+
 def compute_standings(matches: list[dict], slug_for) -> dict[str, list[dict]]:
-    """試合結果から勝ち点（勝3・分1）で順位表を算出する（公式のボーナスポイント制度
-    とは一致しないことがあるため、参考値として自前集計する）。"""
+    """試合結果から勝ち点（勝3・分1）で順位表を算出する。公式のボーナスポイント制度とは
+    一致しないため、公式の順位表が取れない場合の参考値として使う。入替戦は含めない。"""
     teams: dict[str, dict] = {}
     for m in matches:
-        if m["status"] != "played":
+        if m["status"] != "played" or is_relegation(m):
             continue
         for team, gf, ga in ((m["home"], m["home_score"], m["away_score"]),
                              (m["away"], m["away_score"], m["home_score"])):
@@ -66,7 +76,7 @@ def compute_standings(matches: list[dict], slug_for) -> dict[str, list[dict]]:
 
 def build_teams(matches: list[dict], slug_for) -> dict[str, dict]:
     teams = {}
-    for m in matches:
+    for m in league_matches(matches):
         for team in (m["home"], m["away"]):
             teams.setdefault(team, {"team": team, "slug": slug_for(team),
                                     "block": "総合"})
