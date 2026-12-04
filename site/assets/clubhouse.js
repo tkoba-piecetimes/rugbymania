@@ -39,7 +39,7 @@
   select.innerHTML+=[...teams].map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
   const show=()=>{const t=select.value;try{localStorage.setItem('rugbymania-team',t);}catch{}if(!t){$('favorite-result').innerHTML='';return;}
    const leagues=data.leagues.filter(l=>!l.archived&&l.teams[t]);
-   $('favorite-result').innerHTML=leagues.map(l=>`<p><a href="${esc(link(`${l.code}/clubs/${l.teams[t].slug}/index.html`))}">${esc(t)} / ${esc(l.label)} の日程・戦績を見る →</a></p>`).join('')+`<a href="${esc(link('archive/index.html'))}?team=${encodeURIComponent(t)}">過去の記録を調べる →</a>`;
+   $('favorite-result').innerHTML=leagues.map(l=>`<p><a href="${esc(link(`${l.code}/clubs/${l.teams[t].slug}/`))}">${esc(t)} / ${esc(l.label)} の日程・戦績を見る →</a></p>`).join('')+`<a href="${esc(link('archive/'))}?team=${encodeURIComponent(t)}">過去の記録を調べる →</a>`;
   };try{const stored=localStorage.getItem('rugbymania-team');if(teams.includes(stored))select.value=stored;}catch{}
   select.onchange=show;show();
  }
