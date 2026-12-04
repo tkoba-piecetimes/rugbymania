@@ -220,8 +220,13 @@ def merge_matches(slots, official, term_year):
             raise ValueError(f"想定外のラウンド名: {o['round']}")
         iso = f"{_year_for(o['month'], term_year):04d}-{o['month']:02d}-{o['day']:02d}"
         free = [m for m in by_round[o["round"]] if m["home"] is None and m["date"] == iso]
-        pick = ([m for m in free if m["time"] == o["time"] and venue_key(m["venue"]) == venue_key(o["venue"])]
-                or [m for m in free if m["time"] == o["time"]][:1])
+        same_venue = [m for m in free if venue_key(m["venue"]) == venue_key(o["venue"])]
+        pick = ([m for m in same_venue if m["time"] == o["time"]]
+                or [m for m in free if m["time"] == o["time"]][:1]
+                # 時刻が概要と違う場合の予備: 同じラウンド・同じ日・同じ会場の空き枠を時刻の早い順に、
+                # それも無ければ同じラウンド・同じ日の空き枠が1つだけのときそれを使う
+                or sorted(same_venue, key=lambda m: m["time"])[:1]
+                or (free if len(free) == 1 else []))
         if pick:
             m = pick[0]
         else:   # 要項の枠にない試合（日程変更など）。公式のとおり追加する

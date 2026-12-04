@@ -295,6 +295,33 @@ class UnivChampionshipParser(unittest.TestCase):
         self.assertEqual(len(data["rounds"][2]["knockout"]), 5)
         self.assertTrue(data["warnings"])
 
+    def count(self, data):
+        return sum(len(r["knockout"]) for r in data["rounds"])
+
+    def test_time_shift_same_venue_keeps_match_count(self):
+        data = self.build([card("1.2", "12:27", "準決勝", "A大学", "", "", "B大学", "MUFGスタジアム（国立競技場）（東京都）")])
+        self.assertEqual(self.count(data), 10)
+        self.assertEqual(data["warnings"], [])
+        sf = data["rounds"][4]["knockout"] if data["rounds"][4]["name"] == "準決勝" else next(r for r in data["rounds"] if r["name"] == "準決勝")["knockout"]
+        self.assertEqual([(m["home"], m["time"]) for m in sf], [("A大学", "12:27")])
+
+    def test_time_shift_picks_slot_by_venue_on_same_day(self):
+        data = self.build([card("12.13", "14:05", "3回戦", "A大学", "", "", "B大学", "東大阪市花園ラグビー場（大阪府）")])
+        self.assertEqual(self.count(data), 10)
+        self.assertEqual(data["warnings"], [])
+        r3 = next(r for r in data["rounds"] if r["name"] == "3回戦")["knockout"]
+        decided = [m for m in r3 if m["home"]]
+        self.assertEqual(len(decided), 1)
+        self.assertIn("花園", decided[0]["venue"])
+        self.assertEqual(decided[0]["time"], "14:05")
+        # 花園の早い時刻の枠（11:30）に当たり、14:00 の枠は空きのまま
+        self.assertEqual(sorted(m["time"] for m in r3 if not m["home"] and "花園" in m["venue"]), ["14:00"])
+
+    def test_time_shift_single_free_slot_of_day_ignores_venue(self):
+        data = self.build([card("1.2", "12:30", "準決勝", "A大学", "", "", "B大学", "別の競技場（東京都）")])
+        self.assertEqual(self.count(data), 10)
+        self.assertEqual(data["warnings"], [])
+
     def test_pending_slots_render_without_names(self):
         data = self.build([])
         html = tournament.entrants_html(data, None)
