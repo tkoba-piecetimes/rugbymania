@@ -1,9 +1,13 @@
 {
  "source_url": "https://rugby-kansai.or.jp/gameuniversity",
- "fetched_at": "2026-12-02T16:42:06+00:00",
+ "fetched_at": "2026-12-04T10:39:33+00:00",
  "import_version": 2,
  "coverage_note": "公式日程ページの掲載試合。入替戦は対象外。",
- "standings_kind": "reference",
+ "standings_kind": "official",
+ "standings_source_url": "https://rugby-kansai.or.jp/gameuniversity",
+ "standings_asof": "2026-12-04",
+ "standings_official_played": 28,
+ "standings_result_played": 28,
  "code": "kansai-b",
  "region": "関西",
  "gender": "男子",
@@ -11,5 +15,5 @@
  "league": "関西大学ラグビーBリーグ",
  "season_year": 2026,
  "source": "関西ラグビーフットボール協会",
- "source_updated_at": "2026-12-02"
+ "source_updated_at": "2026-12-04"
 }

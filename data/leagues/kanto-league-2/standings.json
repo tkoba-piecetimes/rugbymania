@@ -3,7 +3,7 @@
   {
    "team": "中央大",
    "slug": "chuo",
-   "points": 19,
+   "points": 39,
    "games": 7,
    "wins": 6,
    "draws": 1,
@@ -17,7 +17,7 @@
   {
    "team": "山梨学院大",
    "slug": "yamanashi-gakuin",
-   "points": 18,
+   "points": 34,
    "games": 7,
    "wins": 6,
    "draws": 0,
@@ -31,7 +31,7 @@
   {
    "team": "拓殖大",
    "slug": "takushoku",
-   "points": 16,
+   "points": 32,
    "games": 7,
    "wins": 5,
    "draws": 1,
@@ -45,7 +45,7 @@
   {
    "team": "大東文化大",
    "slug": "daitobunka",
-   "points": 12,
+   "points": 28,
    "games": 7,
    "wins": 4,
    "draws": 0,
@@ -59,7 +59,7 @@
   {
    "team": "國學院大",
    "slug": "kokugakuin",
-   "points": 9,
+   "points": 21,
    "games": 7,
    "wins": 3,
    "draws": 0,
@@ -73,7 +73,7 @@
   {
    "team": "白鷗大",
    "slug": "hakuou",
-   "points": 4,
+   "points": 16,
    "games": 7,
    "wins": 1,
    "draws": 1,
@@ -87,7 +87,7 @@
   {
    "team": "朝鮮大",
    "slug": "chousen",
-   "points": 4,
+   "points": 14,
    "games": 7,
    "wins": 1,
    "draws": 1,
@@ -101,7 +101,7 @@
   {
    "team": "国士館大",
    "slug": "kokushikan",
-   "points": 0,
+   "points": 7,
    "games": 7,
    "wins": 0,
    "draws": 0,

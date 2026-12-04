@@ -3,7 +3,7 @@
   {
    "team": "天理大学",
    "slug": "tenri",
-   "points": 18,
+   "points": 26,
    "games": 7,
    "wins": 6,
    "draws": 0,
@@ -17,7 +17,7 @@
   {
    "team": "京都産業大学",
    "slug": "kyoto-sangyo",
-   "points": 15,
+   "points": 24,
    "games": 7,
    "wins": 5,
    "draws": 0,
@@ -31,7 +31,7 @@
   {
    "team": "同志社大学",
    "slug": "doshisha",
-   "points": 15,
+   "points": 22,
    "games": 7,
    "wins": 5,
    "draws": 0,
@@ -45,7 +45,7 @@
   {
    "team": "近畿大学",
    "slug": "kindai",
-   "points": 15,
+   "points": 21,
    "games": 7,
    "wins": 5,
    "draws": 0,
@@ -59,7 +59,7 @@
   {
    "team": "立命館大学",
    "slug": "ritsumeikan",
-   "points": 9,
+   "points": 14,
    "games": 7,
    "wins": 3,
    "draws": 0,
@@ -73,7 +73,7 @@
   {
    "team": "関西大学",
    "slug": "kansai-u",
-   "points": 6,
+   "points": 11,
    "games": 7,
    "wins": 2,
    "draws": 0,
@@ -87,7 +87,7 @@
   {
    "team": "関西学院大学",
    "slug": "kwansei-gakuin",
-   "points": 3,
+   "points": 7,
    "games": 7,
    "wins": 1,
    "draws": 0,
@@ -101,7 +101,7 @@
   {
    "team": "摂南大学",
    "slug": "setsunan",
-   "points": 3,
+   "points": 4,
    "games": 7,
    "wins": 1,
    "draws": 0,
