@@ -393,9 +393,9 @@
   "home_slug": "keio",
   "away_slug": "tsukuba",
   "venue": "Ksスタ",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 12,
+  "away_score": 27,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2904/"
  },
