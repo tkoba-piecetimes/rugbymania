@@ -409,9 +409,9 @@
   "home_slug": "aoyamagakuin",
   "away_slug": "nittaidai",
   "venue": "大和なでしこ三機スタジアム",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 14,
+  "away_score": 17,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2904/"
  },
@@ -425,9 +425,9 @@
   "home_slug": "teikyo",
   "away_slug": "rikkyo",
   "venue": "大和なでしこ三機スタジアム",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 72,
+  "away_score": 12,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2904/"
  },
@@ -441,9 +441,9 @@
   "home_slug": "waseda",
   "away_slug": "meiji",
   "venue": "MUFG国立",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 18,
+  "away_score": 31,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2904/"
  }

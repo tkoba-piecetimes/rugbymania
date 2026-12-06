@@ -393,9 +393,9 @@
   "home_slug": "gakushuin",
   "away_slug": "jouchi",
   "venue": "学習院大G",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 33,
+  "away_score": 31,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2907/"
  },

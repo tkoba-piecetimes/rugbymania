@@ -60,15 +60,15 @@
    "team": "上智大",
    "slug": "jouchi",
    "points": 15,
-   "games": 6,
+   "games": 7,
    "wins": 2,
    "draws": 0,
-   "losses": 4,
-   "gf": 102,
-   "ga": 265,
+   "losses": 5,
+   "gf": 133,
+   "ga": 298,
    "rank": 5,
-   "goal_diff": "-163",
-   "goals_for": 102
+   "goal_diff": "-165",
+   "goals_for": 133
   },
   {
    "team": "成城大",
@@ -102,15 +102,15 @@
    "team": "学習院大",
    "slug": "gakushuin",
    "points": 12,
-   "games": 6,
-   "wins": 1,
+   "games": 7,
+   "wins": 2,
    "draws": 0,
    "losses": 5,
-   "gf": 108,
-   "ga": 228,
+   "gf": 141,
+   "ga": 259,
    "rank": 8,
-   "goal_diff": "-120",
-   "goals_for": 108
+   "goal_diff": "-118",
+   "goals_for": 141
   }
  ]
 }
