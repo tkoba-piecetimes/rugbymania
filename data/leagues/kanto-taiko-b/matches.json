@@ -409,9 +409,9 @@
   "home_slug": "seijo",
   "away_slug": "hitotsubashi",
   "venue": "一橋大G",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 24,
+  "away_score": 22,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2907/"
  },
@@ -425,9 +425,9 @@
   "home_slug": "toukyou",
   "away_slug": "seikei",
   "venue": "成蹊大G",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 19,
+  "away_score": 59,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2907/"
  },
@@ -441,9 +441,9 @@
   "home_slug": "musashi",
   "away_slug": "meijigakuin",
   "venue": "セナリオHフィールド三郷",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 43,
+  "away_score": 38,
   "note": "",
   "source_url": "https://www.rugby.or.jp/univ/result/2907/"
  }

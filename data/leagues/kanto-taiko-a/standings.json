@@ -3,7 +3,7 @@
   {
    "team": "明治大",
    "slug": "meiji",
-   "points": 36,
+   "points": 41,
    "games": 7,
    "wins": 7,
    "draws": 0,
@@ -15,32 +15,32 @@
    "goals_for": 370
   },
   {
-   "team": "早稲田大",
-   "slug": "waseda",
-   "points": 32,
-   "games": 7,
-   "wins": 5,
-   "draws": 0,
-   "losses": 2,
-   "gf": 318,
-   "ga": 62,
-   "rank": 2,
-   "goal_diff": "+256",
-   "goals_for": 318
-  },
-  {
    "team": "帝京大",
    "slug": "teikyo",
-   "points": 30,
+   "points": 36,
    "games": 7,
    "wins": 6,
    "draws": 0,
    "losses": 1,
    "gf": 364,
    "ga": 88,
-   "rank": 3,
+   "rank": 2,
    "goal_diff": "+276",
    "goals_for": 364
+  },
+  {
+   "team": "早稲田大",
+   "slug": "waseda",
+   "points": 33,
+   "games": 7,
+   "wins": 5,
+   "draws": 0,
+   "losses": 2,
+   "gf": 318,
+   "ga": 62,
+   "rank": 3,
+   "goal_diff": "+256",
+   "goals_for": 318
   },
   {
    "team": "筑波大",
@@ -73,7 +73,7 @@
   {
    "team": "青山学院大",
    "slug": "aoyamagakuin",
-   "points": 11,
+   "points": 13,
    "games": 7,
    "wins": 1,
    "draws": 0,
@@ -85,32 +85,32 @@
    "goals_for": 74
   },
   {
-   "team": "立教大",
-   "slug": "rikkyo",
-   "points": 10,
-   "games": 7,
-   "wins": 1,
-   "draws": 0,
-   "losses": 6,
-   "gf": 110,
-   "ga": 352,
-   "rank": 7,
-   "goal_diff": "-242",
-   "goals_for": 110
-  },
-  {
    "team": "日本体育大",
    "slug": "nittaidai",
-   "points": 7,
+   "points": 12,
    "games": 7,
    "wins": 1,
    "draws": 0,
    "losses": 6,
    "gf": 82,
    "ga": 405,
-   "rank": 8,
+   "rank": 7,
    "goal_diff": "-323",
    "goals_for": 82
+  },
+  {
+   "team": "立教大",
+   "slug": "rikkyo",
+   "points": 11,
+   "games": 7,
+   "wins": 1,
+   "draws": 0,
+   "losses": 6,
+   "gf": 110,
+   "ga": 352,
+   "rank": 8,
+   "goal_diff": "-242",
+   "goals_for": 110
   }
  ]
 }
