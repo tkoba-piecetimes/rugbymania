@@ -1,7 +1,7 @@
 {"version":1,"pages":{
-"":{"d":"2026-12-07","h":"95433315a08dfba9"},
+"":{"d":"2026-12-07","h":"f0b5365af8483993"},
 "archive/":{"d":"2026-12-06","h":"d4d825fe0ad004a5"},
-"articles/":{"d":"2026-12-07","h":"d681a20eb125ceb8"},
+"articles/":{"d":"2026-12-07","h":"49aa322b5f7cdb92"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-10-30","h":"577d043fbb452427"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-10-01","h":"a449f39510a709f8"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-11-04","h":"de7637ae8d771d98"},
@@ -97,6 +97,7 @@
 "articles/rugby-number8-movement-guide/":{"d":"2026-10-20","h":"8467abe0b054967c"},
 "articles/rugby-nutrition-bulk-up-guide/":{"d":"2026-09-21","h":"58d0b9fbd5a51c97"},
 "articles/rugby-ob-career-strengths/":{"d":"2026-08-20","h":"91fb10f6e3992f29"},
+"articles/rugby-ob-consultant-career/":{"d":"2026-12-07","h":"9290e8a3b85616ec"},
 "articles/rugby-ob-early-career-gap-guide/":{"d":"2026-10-12","h":"7ded533cae340e62"},
 "articles/rugby-ob-engineer-technical-career/":{"d":"2026-10-28","h":"b5009391f0fcc897"},
 "articles/rugby-ob-hr-recruiting-career/":{"d":"2026-11-30","h":"17a951b9d477aa71"},
@@ -163,6 +164,7 @@
 "articles/season-kansai-a-setsunan-2021/":{"d":"2021-11-28","h":"24ab2852debb1ae3"},
 "articles/season-kansai-a-setsunan-2022/":{"d":"2022-12-03","h":"88f70246ceb9975f"},
 "articles/season-kansai-a-tenri-2021/":{"d":"2021-12-04","h":"dada22875c5fd26b"},
+"articles/season-kansai-a-tenri-2022/":{"d":"2022-12-03","h":"a1f7951816a06ac8"},
 "articles/season-kansai-b-hanazono-2021/":{"d":"2021-11-28","h":"95c15675cfae4ca0"},
 "articles/season-kansai-b-hanazono-2022/":{"d":"2022-11-27","h":"37c1295e6cdc946d"},
 "articles/season-kansai-b-kobe-u-2021/":{"d":"2021-11-28","h":"d9d58ef5f5589de0"},
@@ -238,6 +240,7 @@
 "articles/season-kanto-taiko-a-aoyamagakuin-2021/":{"d":"2021-11-27","h":"6fad25a2898f5992"},
 "articles/season-kanto-taiko-a-aoyamagakuin-2023/":{"d":"2023-12-02","h":"ea93c4a005bd48b7"},
 "articles/season-kanto-taiko-a-keio-2021/":{"d":"2021-12-04","h":"73b5506676800d83"},
+"articles/season-kanto-taiko-a-keio-2022/":{"d":"2022-12-03","h":"1e6d0fefca376d50"},
 "articles/season-kanto-taiko-a-keio-2023/":{"d":"2023-12-02","h":"2095d11d242b960a"},
 "articles/season-kanto-taiko-a-meiji-2021/":{"d":"2021-12-05","h":"df3474a084c23972"},
 "articles/season-kanto-taiko-a-meiji-2023/":{"d":"2023-12-03","h":"cc7f6fe540cc3926"},
@@ -742,5 +745,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-04","h":"7e985b4fa8254901"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-07","h":"1e776242b937419e"}
+"university-championship-2026/":{"d":"2026-12-07","h":"76d2bcd3b5fa061d"}
 }}
