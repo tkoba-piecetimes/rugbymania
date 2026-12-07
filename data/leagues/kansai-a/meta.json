@@ -1,11 +1,11 @@
 {
  "source_url": "https://rugby-kansai.or.jp/gameuniversity",
- "fetched_at": "2026-12-07T12:24:02+00:00",
+ "fetched_at": "2026-12-07T21:17:54+00:00",
  "import_version": 2,
  "coverage_note": "公式日程ページの掲載試合。入替戦は対象外。",
  "standings_kind": "official",
  "standings_source_url": "https://rugby-kansai.or.jp/gameuniversity",
- "standings_asof": "2026-12-07",
+ "standings_asof": "2026-12-08",
  "standings_official_played": 28,
  "standings_result_played": 28,
  "code": "kansai-a",
