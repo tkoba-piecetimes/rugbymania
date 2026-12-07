@@ -8,6 +8,8 @@ cta: sponsor
 
 関西大学ラグビーBリーグ、10月25日に行われた試合の結果をまとめました（全4試合）。
 
+同じ月の第1週の試合は、[関西大学ラグビーBリーグ 10月4日の結果まとめ](https://rugbymania.jp/articles/review-kansai-b-20261004/)にあります。<!-- index-lane-link -->
+
 ## 試合結果
 
 | 日付 | 対戦 | スコア |

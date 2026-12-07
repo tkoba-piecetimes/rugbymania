@@ -201,6 +201,7 @@ cta: sponsor
 - [関西・九州の大学ラグビーの進路](https://rugbymania.jp/articles/kansai-kyushu-university-rugby-shinro-guide/)
 - [リーグごとの所属大学数の比較](https://rugbymania.jp/articles/university-rugby-league-team-count-comparison/)
 - [九州Aリーグ 10月24日の試合振り返り](https://rugbymania.jp/articles/review-kyushu-a-20261024/)
+- [九州学生リーグA 10月3日～4日の結果まとめ](https://rugbymania.jp/articles/review-kyushu-a-20261003/)：福岡大学が鹿児島大学に94-10で勝った週の結果<!-- index-lane-link -->
 - [福岡工業大学の2024年度シーズン](https://rugbymania.jp/articles/season-kyushu-a-fukuoka-it-2024/)
 
 ## この記事の更新について
