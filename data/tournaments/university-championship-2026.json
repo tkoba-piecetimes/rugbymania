@@ -7,7 +7,7 @@
  "year": 2026,
  "sport": "Rugby",
  "organizer": "日本ラグビーフットボール協会",
- "as_of": "2026-12-07T06:18:02+09:00",
+ "as_of": "2026-12-07T11:33:17+09:00",
  "sources": [
   {
    "label": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会（試合・結果）",
@@ -86,14 +86,15 @@
      "date": "2026-12-13",
      "time": "11:30",
      "venue": "ホンダヒート・グリーンスタジアム（栃木県）",
-     "home": null,
-     "home_label": "未定",
-     "away": null,
-     "away_label": "未定",
+     "home": "東洋大学",
+     "home_label": null,
+     "away": "筑波大学",
+     "away_label": null,
      "home_score": null,
      "away_score": null,
      "extra_time": false,
-     "pk": null
+     "pk": null,
+     "match_url": "https://www.rugby-japan.jp/match/31337"
     },
     {
      "no": 5,
@@ -119,14 +120,15 @@
      "date": "2026-12-13",
      "time": "14:00",
      "venue": "ホンダヒート・グリーンスタジアム（栃木県）",
-     "home": null,
-     "home_label": "未定",
-     "away": null,
-     "away_label": "未定",
+     "home": "早稲田大学",
+     "home_label": null,
+     "away": "流通経済大学",
+     "away_label": null,
      "home_score": null,
      "away_score": null,
      "extra_time": false,
-     "pk": null
+     "pk": null,
+     "match_url": "https://www.rugby-japan.jp/match/31338"
     },
     {
      "no": 6,
@@ -135,14 +137,15 @@
      "date": "2026-12-13",
      "time": "14:00",
      "venue": "東大阪市花園ラグビー場（大阪府）",
-     "home": null,
-     "home_label": "未定",
-     "away": null,
-     "away_label": "未定",
+     "home": "京都産業大学",
+     "home_label": null,
+     "away": "慶應義塾大学",
+     "away_label": null,
      "home_score": null,
      "away_score": null,
      "extra_time": false,
-     "pk": null
+     "pk": null,
+     "match_url": "https://www.rugby-japan.jp/match/31340"
     }
    ]
   },
@@ -305,7 +308,7 @@
    "region": "関東",
    "slot": "関東大学対抗戦Aグループ",
    "qualification": "関東大学対抗戦Aグループ",
-   "start_round": "準々決勝または3回戦",
+   "start_round": "3回戦",
    "pending": null
   },
   {
@@ -313,7 +316,7 @@
    "region": "関東",
    "slot": "関東大学対抗戦Aグループ",
    "qualification": "関東大学対抗戦Aグループ",
-   "start_round": "準々決勝または3回戦",
+   "start_round": "3回戦",
    "pending": null
   },
   {
@@ -321,7 +324,7 @@
    "region": "関東",
    "slot": "関東大学対抗戦Aグループ",
    "qualification": "関東大学対抗戦Aグループ",
-   "start_round": "準々決勝または3回戦",
+   "start_round": "3回戦",
    "pending": null
   },
   {
@@ -337,7 +340,7 @@
    "region": "関東",
    "slot": "関東大学リーグ戦1部",
    "qualification": "関東大学リーグ戦1部",
-   "start_round": "準々決勝または3回戦",
+   "start_round": "3回戦",
    "pending": null
   },
   {
@@ -345,7 +348,7 @@
    "region": "関東",
    "slot": "関東大学リーグ戦1部",
    "qualification": "関東大学リーグ戦1部",
-   "start_round": "準々決勝または3回戦",
+   "start_round": "3回戦",
    "pending": null
   },
   {
@@ -369,7 +372,7 @@
    "region": "関西",
    "slot": "関西大学Aリーグ",
    "qualification": "関西大学Aリーグ",
-   "start_round": "準々決勝または3回戦",
+   "start_round": "3回戦",
    "pending": null
   },
   {
@@ -398,6 +401,36 @@
   }
  ],
  "byes": [
+  {
+   "team": "早稲田大学",
+   "skips": "1回戦・2回戦",
+   "starts": "3回戦"
+  },
+  {
+   "team": "筑波大学",
+   "skips": "1回戦・2回戦",
+   "starts": "3回戦"
+  },
+  {
+   "team": "慶應義塾大学",
+   "skips": "1回戦・2回戦",
+   "starts": "3回戦"
+  },
+  {
+   "team": "東洋大学",
+   "skips": "1回戦・2回戦",
+   "starts": "3回戦"
+  },
+  {
+   "team": "流通経済大学",
+   "skips": "1回戦・2回戦",
+   "starts": "3回戦"
+  },
+  {
+   "team": "京都産業大学",
+   "skips": "1回戦・2回戦",
+   "starts": "3回戦"
+  },
   {
    "team": "同志社大学",
    "skips": "1回戦・2回戦",
