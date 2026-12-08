@@ -1,7 +1,7 @@
 {"version":1,"pages":{
-"":{"d":"2026-12-08","h":"fe22758482190d46"},
+"":{"d":"2026-12-08","h":"bb7540cad78b2509"},
 "archive/":{"d":"2026-12-06","h":"d4d825fe0ad004a5"},
-"articles/":{"d":"2026-12-08","h":"459e6add6b0022e6"},
+"articles/":{"d":"2026-12-08","h":"c9eb48f893f37276"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-10-30","h":"577d043fbb452427"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-10-01","h":"a449f39510a709f8"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-11-04","h":"de7637ae8d771d98"},
@@ -85,6 +85,7 @@
 "articles/rugby-internship-shukatsu-guide/":{"d":"2026-10-09","h":"81ca72f2b4ddf62b"},
 "articles/rugby-kicking-types-practice-guide/":{"d":"2026-10-27","h":"2c7da49402180fd8"},
 "articles/rugby-knock-on-throw-forward-difference-guide/":{"d":"2026-11-30","h":"4d282c95b88c748e"},
+"articles/rugby-lineout-rules-penalty-guide/":{"d":"2026-12-08","h":"c665f2871a20e75d"},
 "articles/rugby-lock-lineout-scrum-training-guide/":{"d":"2026-10-07","h":"23d5da4a34e57d4a"},
 "articles/rugby-low-back-pain-prevention-guide/":{"d":"2026-11-20","h":"54664a0bfbcb6126"},
 "articles/rugby-manager-daily-schedule/":{"d":"2026-09-21","h":"d1602b710c2a8086"},
@@ -250,12 +251,14 @@
 "articles/season-kanto-taiko-a-nittaidai-2021/":{"d":"2021-11-27","h":"51bd2ef801b35d6d"},
 "articles/season-kanto-taiko-a-nittaidai-2022/":{"d":"2022-12-04","h":"f17985da61b4e124"},
 "articles/season-kanto-taiko-a-rikkyo-2021/":{"d":"2021-11-27","h":"d241f5efc4ecffe3"},
+"articles/season-kanto-taiko-a-rikkyo-2022/":{"d":"2022-12-04","h":"804dcbc1b0c32086"},
 "articles/season-kanto-taiko-a-rikkyo-2023/":{"d":"2023-12-02","h":"fdc2d2ad93dc3ec3"},
 "articles/season-kanto-taiko-a-seikei-2023/":{"d":"2023-12-02","h":"6e4299262b4ed52c"},
 "articles/season-kanto-taiko-a-teikyo-2021/":{"d":"2021-12-04","h":"bb861552eced75b8"},
 "articles/season-kanto-taiko-a-teikyo-2022/":{"d":"2022-12-03","h":"62f4068ea9a6dcb2"},
 "articles/season-kanto-taiko-a-teikyo-2023/":{"d":"2023-12-02","h":"a2a170d7b2654bd7"},
 "articles/season-kanto-taiko-a-tsukuba-2021/":{"d":"2021-11-27","h":"1386d9aa48bcbe3c"},
+"articles/season-kanto-taiko-a-tsukuba-2022/":{"d":"2022-12-04","h":"f607dafa947fce43"},
 "articles/season-kanto-taiko-a-tsukuba-2023/":{"d":"2023-12-02","h":"1ddf0a289451e9be"},
 "articles/season-kanto-taiko-a-waseda-2021/":{"d":"2021-12-05","h":"2b3855243259a144"},
 "articles/season-kanto-taiko-a-waseda-2023/":{"d":"2023-12-03","h":"80dd2b0391522c1a"},
@@ -750,5 +753,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-04","h":"7e985b4fa8254901"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-08","h":"2d178d1d7f57646d"}
+"university-championship-2026/":{"d":"2026-12-08","h":"0a19f14185e66821"}
 }}
