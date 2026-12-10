@@ -1,7 +1,7 @@
 {"version":1,"pages":{
 "":{"d":"2026-12-10","h":"5cef8624d4fce8bf"},
 "archive/":{"d":"2026-12-06","h":"d4d825fe0ad004a5"},
-"articles/":{"d":"2026-12-10","h":"515c62245483300c"},
+"articles/":{"d":"2026-12-10","h":"636ebd467b5724a6"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-10-30","h":"577d043fbb452427"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-10-01","h":"a449f39510a709f8"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-11-04","h":"de7637ae8d771d98"},
@@ -96,7 +96,7 @@
 "articles/rugby-mouthguard-selection-guide/":{"d":"2026-09-11","h":"13b466c64a2451ba"},
 "articles/rugby-neck-strengthening-injury-prevention-guide/":{"d":"2026-11-17","h":"8fb3592818ae4b6f"},
 "articles/rugby-non-regular-shukatsu-appeal/":{"d":"2026-09-10","h":"0e7ba0448e7fc749"},
-"articles/rugby-number8-movement-guide/":{"d":"2026-10-20","h":"8467abe0b054967c"},
+"articles/rugby-number8-movement-guide/":{"d":"2026-12-10","h":"4d913cbe1fc2b31d"},
 "articles/rugby-nutrition-bulk-up-guide/":{"d":"2026-09-21","h":"58d0b9fbd5a51c97"},
 "articles/rugby-ob-career-strengths/":{"d":"2026-08-20","h":"91fb10f6e3992f29"},
 "articles/rugby-ob-consultant-career/":{"d":"2026-12-07","h":"9290e8a3b85616ec"},
@@ -192,8 +192,10 @@
 "articles/season-kansai-b-osaka-kokusai-2023/":{"d":"2023-11-26","h":"ee272910a4a26ac7"},
 "articles/season-kansai-b-osaka-kyoiku-2021/":{"d":"2021-11-28","h":"21fecdea13b40c05"},
 "articles/season-kansai-b-osaka-kyoiku-2022/":{"d":"2022-11-27","h":"b67537d70e9488d8"},
+"articles/season-kansai-b-osaka-kyoiku-2023/":{"d":"2023-11-26","h":"dc17724a1da09049"},
 "articles/season-kansai-b-osaka-sangyo-2021/":{"d":"2021-11-28","h":"fe13fa53b72879fb"},
 "articles/season-kansai-b-osaka-sangyo-2022/":{"d":"2022-11-27","h":"9fc2e719adb6ee3e"},
+"articles/season-kansai-b-osaka-sangyo-2023/":{"d":"2023-11-26","h":"bfc44878333b9bae"},
 "articles/season-kansai-b-osaka-taiiku-2021/":{"d":"2021-11-28","h":"d73e43d8a8293b9f"},
 "articles/season-kansai-b-osaka-taiiku-2022/":{"d":"2022-11-27","h":"087c66574b581dbe"},
 "articles/season-kansai-b-otemon-gakuin-2021/":{"d":"2021-11-28","h":"3db5a1a70d638bcf"},
@@ -763,5 +765,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-04","h":"7e985b4fa8254901"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-09","h":"b3ae0856c94342e0"}
+"university-championship-2026/":{"d":"2026-12-10","h":"05a389e243899213"}
 }}
