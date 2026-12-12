@@ -1,7 +1,7 @@
 {"version":1,"pages":{
 "":{"d":"2026-12-11","h":"b50336ea14f0678d"},
 "archive/":{"d":"2026-12-06","h":"d4d825fe0ad004a5"},
-"articles/":{"d":"2026-12-12","h":"604d32f2b034fa69"},
+"articles/":{"d":"2026-12-12","h":"f85e216a726cc217"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-10-30","h":"577d043fbb452427"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-10-01","h":"a449f39510a709f8"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-11-04","h":"de7637ae8d771d98"},
@@ -254,9 +254,11 @@
 "articles/season-kanto-league-2-chousen-2024/":{"d":"2024-11-24","h":"543a2d9f8053f505"},
 "articles/season-kanto-league-2-chuo-2022/":{"d":"2022-11-27","h":"32a76d580e351fa7"},
 "articles/season-kanto-league-2-chuo-2023/":{"d":"2023-11-26","h":"f39088b133edc434"},
+"articles/season-kanto-league-2-chuo-2024/":{"d":"2024-11-24","h":"192a3503392da5fb"},
 "articles/season-kanto-league-2-hakuou-2021/":{"d":"2021-11-28","h":"50a59fbea4844d4c"},
 "articles/season-kanto-league-2-hakuou-2022/":{"d":"2022-11-27","h":"827aea9940809c77"},
 "articles/season-kanto-league-2-hakuou-2023/":{"d":"2023-11-26","h":"7db555b58e519ed8"},
+"articles/season-kanto-league-2-hakuou-2024/":{"d":"2024-11-24","h":"f99df334a3abaf57"},
 "articles/season-kanto-league-2-kantogakuin-2023/":{"d":"2023-11-26","h":"9b81defc52c508f5"},
 "articles/season-kanto-league-2-kokugakuin-2021/":{"d":"2021-11-14","h":"4ddf9a38949de855"},
 "articles/season-kanto-league-2-kokugakuin-2022/":{"d":"2022-11-27","h":"6a8e80a9aeacbea1"},
@@ -788,5 +790,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-04","h":"7e985b4fa8254901"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-12","h":"f20259697f556e5f"}
+"university-championship-2026/":{"d":"2026-12-12","h":"765554e0b68583b0"}
 }}
