@@ -1,7 +1,7 @@
 {"version":1,"pages":{
 "":{"d":"2026-12-11","h":"b50336ea14f0678d"},
 "archive/":{"d":"2026-12-06","h":"d4d825fe0ad004a5"},
-"articles/":{"d":"2026-12-12","h":"6a7fb18f8c7573f2"},
+"articles/":{"d":"2026-12-12","h":"8080f5cf00ef49ac"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-10-30","h":"577d043fbb452427"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-10-01","h":"a449f39510a709f8"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-11-04","h":"de7637ae8d771d98"},
@@ -238,11 +238,13 @@
 "articles/season-kanto-league-1-ryutsu-keizai-2021/":{"d":"2021-11-28","h":"c2938bb825cbfe9a"},
 "articles/season-kanto-league-1-ryutsu-keizai-2022/":{"d":"2022-11-27","h":"2fd5ceabb37ccf17"},
 "articles/season-kanto-league-1-ryutsu-keizai-2023/":{"d":"2023-11-26","h":"124c49795dd2f1ec"},
+"articles/season-kanto-league-1-ryutsu-keizai-2024/":{"d":"2024-11-24","h":"288434097a5174e3"},
 "articles/season-kanto-league-1-senshu-2021/":{"d":"2021-11-28","h":"316da193f17a81b5"},
 "articles/season-kanto-league-1-takushoku-2023/":{"d":"2023-11-25","h":"e746bc81879c85db"},
 "articles/season-kanto-league-1-tokai-2021/":{"d":"2021-11-28","h":"c4c313bfc3f03a94"},
 "articles/season-kanto-league-1-tokai-2022/":{"d":"2022-11-27","h":"1e8cf2812cfdee70"},
 "articles/season-kanto-league-1-tokai-2023/":{"d":"2023-11-26","h":"cbdc176241784a42"},
+"articles/season-kanto-league-1-tokai-2024/":{"d":"2024-11-24","h":"ad3ffce029e894fc"},
 "articles/season-kanto-league-1-toyo-2022/":{"d":"2022-11-27","h":"fb51732c82c253c5"},
 "articles/season-kanto-league-1-toyo-2023/":{"d":"2023-11-26","h":"ec094e1829159f56"},
 "articles/season-kanto-league-2-chousen-2021/":{"d":"2021-11-28","h":"644aac70ba78fdab"},
@@ -784,5 +786,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-04","h":"7e985b4fa8254901"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-12","h":"ee542d2d18935400"}
+"university-championship-2026/":{"d":"2026-12-12","h":"92e910c53d07c9f8"}
 }}
