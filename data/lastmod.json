@@ -1,7 +1,7 @@
 {"version":1,"pages":{
 "":{"d":"2026-12-11","h":"b50336ea14f0678d"},
 "archive/":{"d":"2026-12-13","h":"5f39e447a3a0d73a"},
-"articles/":{"d":"2026-12-13","h":"78c7327a8860280c"},
+"articles/":{"d":"2026-12-13","h":"d04496eb3c7770ff"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-10-30","h":"577d043fbb452427"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-10-01","h":"a449f39510a709f8"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-11-04","h":"de7637ae8d771d98"},
@@ -163,9 +163,11 @@
 "articles/season-kansai-a-kansai-u-2021/":{"d":"2021-11-28","h":"61703eb0e563fc33"},
 "articles/season-kansai-a-kansai-u-2022/":{"d":"2022-12-03","h":"83ca57053a14845e"},
 "articles/season-kansai-a-kansai-u-2023/":{"d":"2023-12-02","h":"4ba6ec547546816e"},
+"articles/season-kansai-a-kansai-u-2024/":{"d":"2024-11-30","h":"7d50fc66539f10da"},
 "articles/season-kansai-a-kindai-2021/":{"d":"2021-11-28","h":"cd77fcdbc5f501cd"},
 "articles/season-kansai-a-kindai-2022/":{"d":"2022-12-03","h":"101d03a9e5b23e81"},
 "articles/season-kansai-a-kindai-2023/":{"d":"2023-12-02","h":"4582bbe447d48f2e"},
+"articles/season-kansai-a-kindai-2024/":{"d":"2024-11-30","h":"bd45e8e8e2d42c54"},
 "articles/season-kansai-a-kwansei-gakuin-2021/":{"d":"2021-12-04","h":"6a74b9e902dadd1a"},
 "articles/season-kansai-a-kwansei-gakuin-2022/":{"d":"2022-12-03","h":"80fe4dbd23b1bdd8"},
 "articles/season-kansai-a-kwansei-gakuin-2023/":{"d":"2023-12-02","h":"6de78360e9e34ee0"},
@@ -804,5 +806,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-04","h":"7e985b4fa8254901"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-13","h":"04583cc687198612"}
+"university-championship-2026/":{"d":"2026-12-13","h":"71ccf138a5f005fd"}
 }}
