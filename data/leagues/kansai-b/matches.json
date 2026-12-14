@@ -536,9 +536,9 @@
   "home_slug": "osaka-kokusai",
   "away_slug": "osaka-kyoiku",
   "venue": "関西外大",
-  "status": "scheduled",
-  "home_score": null,
-  "away_score": null,
+  "status": "played",
+  "home_score": 64,
+  "away_score": 12,
   "note": "",
   "stage": "入替",
   "source_url": "https://rugby-kansai.or.jp/gameuniversity"
