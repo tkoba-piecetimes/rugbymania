@@ -10,6 +10,8 @@ cta: sponsor
 
 シーズン序盤の動きは、[関西大学ラグビーBリーグ 10月4日の結果まとめ](https://rugbymania.jp/articles/review-kansai-b-20261004/)と見比べると追いやすくなります。<!-- index-lane-link -->
 
+この日に大阪経済大学と対戦した京都大学の過去の戦いぶりは、[2021年 関西大学ラグビーBリーグ 京都大学のシーズン記録](https://rugbymania.jp/articles/season-kansai-b-kyoto-u-2021/)で確認できます。<!-- index-lane-link -->
+
 ## 試合結果
 
 | 日付 | 対戦 | スコア |

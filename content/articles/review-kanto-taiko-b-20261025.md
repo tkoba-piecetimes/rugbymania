@@ -8,6 +8,8 @@ cta: sponsor
 
 関東大学対抗戦Bグループ、10月25日に行われた試合の結果をまとめました（全4試合）。
 
+2週間前の結果は、[関東大学対抗戦Bグループ 10月11日の結果まとめ](https://rugbymania.jp/articles/review-kanto-taiko-b-20261011/)で確認できます。<!-- index-lane-link -->
+
 ## 試合結果
 
 | 日付 | 対戦 | スコア |
