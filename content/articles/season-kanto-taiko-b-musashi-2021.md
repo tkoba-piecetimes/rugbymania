@@ -10,6 +10,8 @@ cta: sponsor
 
 9月26日に56-21で勝った一橋大側のシーズン全体は、[2021年関東大学対抗戦Bグループ 一橋大のシーズン記録](https://rugbymania.jp/articles/season-kanto-taiko-b-hitotsubashi-2021/)にまとめています。<!-- index-lane-link -->
 
+武蔵大が成城大と戦った2026年の試合は、[関東大学対抗戦Bグループ 10月11日の結果まとめ](https://rugbymania.jp/articles/review-kanto-taiko-b-20261011/)に載っています。<!-- index-lane-link -->
+
 ## シーズンの全試合結果
 
 | 日付 | 対戦 | スコア | 結果 |
