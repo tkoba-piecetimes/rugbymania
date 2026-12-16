@@ -110,7 +110,7 @@ cta: sponsor
 
 直近5年（2021〜2025年度）の対抗戦の早明戦は、明治大学3勝・早稲田大学2勝で、2024年度は3点差、2025年度は6点差の接戦でした（関東ラグビーフットボール協会の公式日程・結果ページより）。年度ごとのスコアや対抗戦の最終順位との関係は、[早明戦2026の日程・チケット発売日・直近5年の結果](https://rugbymania.jp/articles/waseda-meiji-soumeisen-schedule-guide/)の表にまとめています。順位がどのような基準で決まるのかは、[大学ラグビーの順位はどう決まる？勝ち点とボーナスポイントの仕組み](https://rugbymania.jp/articles/university-rugby-standings-bonus-point-guide/)で解説しています。
 
-両校の年度別の詳しい戦績は、[早稲田大のチームページ](https://rugbymania.jp/kanto-taiko-a/clubs/waseda/)と[明治大のチームページ](https://rugbymania.jp/kanto-taiko-a/clubs/meiji/)でも確認できます。
+両校の年度別の詳しい戦績は、[早稲田大のチームページ](https://rugbymania.jp/kanto-taiko-a/clubs/waseda/)と[明治大のチームページ](https://rugbymania.jp/kanto-taiko-a/clubs/meiji/)でも確認できます。明治の優勝回数や強さの背景は[明治大学ラグビー部の優勝回数と強さの理由](https://rugbymania.jp/articles/meiji-university-rugby-strength-reasons/)で整理しています。
 
 ## 日程変更や最新情報の追い方
 
