@@ -7,7 +7,7 @@
  "year": 2026,
  "sport": "Rugby",
  "organizer": "日本ラグビーフットボール協会",
- "as_of": "2026-12-17T10:47:41+09:00",
+ "as_of": "2026-12-17T21:27:30+09:00",
  "sources": [
   {
    "label": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会（試合・結果）",
@@ -237,15 +237,16 @@
      "group": null,
      "date": "2027-01-02",
      "time": "12:22",
-     "venue": "MUFGスタジアム（国立競技場・東京都）",
-     "home": null,
-     "home_label": "準々決勝の勝者",
-     "away": null,
-     "away_label": "準々決勝の勝者",
+     "venue": "国立競技場（東京都）",
+     "home": "準々決勝ヤンマーS第2試合勝者",
+     "home_label": null,
+     "away": "準々決勝熊谷第1試合勝者",
+     "away_label": null,
      "home_score": null,
      "away_score": null,
      "extra_time": false,
-     "pk": null
+     "pk": null,
+     "match_url": "https://www.rugby-japan.jp/match/31379"
     },
     {
      "no": 12,
@@ -253,15 +254,16 @@
      "group": null,
      "date": "2027-01-02",
      "time": "14:42",
-     "venue": "MUFGスタジアム（国立競技場・東京都）",
-     "home": null,
-     "home_label": "準々決勝の勝者",
-     "away": null,
-     "away_label": "準々決勝の勝者",
+     "venue": "国立競技場（東京都）",
+     "home": "準々決勝熊谷第2試合勝者",
+     "home_label": null,
+     "away": "準々決勝ヤンマーS第1試合勝者",
+     "away_label": null,
      "home_score": null,
      "away_score": null,
      "extra_time": false,
-     "pk": null
+     "pk": null,
+     "match_url": "https://www.rugby-japan.jp/match/31380"
     }
    ]
   },
@@ -277,15 +279,16 @@
      "group": null,
      "date": "2027-01-10",
      "time": "13:16",
-     "venue": "MUFGスタジアム（国立競技場・東京都）",
-     "home": null,
-     "home_label": "準決勝の勝者",
-     "away": null,
-     "away_label": "準決勝の勝者",
+     "venue": "国立競技場（東京都）",
+     "home": "準決勝勝者１",
+     "home_label": null,
+     "away": "準決勝勝者２",
+     "away_label": null,
      "home_score": null,
      "away_score": null,
      "extra_time": false,
-     "pk": null
+     "pk": null,
+     "match_url": "https://www.rugby-japan.jp/match/31381"
     }
    ]
   }
