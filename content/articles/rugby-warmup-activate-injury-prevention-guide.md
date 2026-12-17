@@ -22,7 +22,44 @@ cta: sponsor
 - シーズン中に使えるよう、複数のレベルが段階的に難しくなる設計です
 - 内容は、バランスやホッピングで動きの制御を高める運動、自重やパートナーを使った上半身・下半身の筋力と制御の運動、跳躍系（プライオメトリクス）の運動、着地やサイドステップの技術練習が中心です
 
-大学生は成人版（18歳以上）に当たります。高校までに別の準備運動を行ってきた選手でも、大学の部活では成人版が基準になると考えてよいでしょう。ただし、資料はワールドラグビーの公式ページからダウンロードする形で提供されており、本記事で紹介するのは概要です。具体的な種目名や回数、各レベルの進め方は、必ず[ワールドラグビー Passport の Activate ページ](https://passport.world.rugby/injury-prevention-and-risk-management/activate/)の資料で確認してください。
+大学生は成人版（18歳以上）に当たります。高校までに別の準備運動を行ってきた選手でも、大学の部活では成人版が基準になると考えてよいでしょう。ただし、資料はワールドラグビーの公式ページからダウンロードする形で提供されており、本記事で紹介するのは概要です。具体的な種目名や回数は、必ず[ワールドラグビー Passport の Activate ページ](https://passport.world.rugby/injury-prevention-and-risk-management/activate/)の資料で確認してください。
+
+### 成人版のパートA〜Dと時間配分
+
+ワールドラグビーのFAQ「How should Activate be used?」では、各パートの内容と目安の時間が次のように示されています。成人版は、選手とコーチが種目に慣れた段階で、通しで約25分とされています（ユース版は約20分）。
+
+| パート | 成人版の内容 | 目安の時間・種目数 |
+| --- | --- | --- |
+| A | 走りを使った準備と方向転換 | 2分・2種目 |
+| B | 可動域、筋力、静的なバランス | 9分・6種目 |
+| C | 筋力、動的なバランス、方向転換、プライオメトリクス | 9分・6種目 |
+| D | 首の筋力と、短い距離のスプリントによるコンディショニング | 5分・2種目 |
+
+どの版も、走りを使ったウォームアップ（パートA）から始まる構成です。また、同じFAQでは、Activateは練習の開始時だけでなく、練習の途中や試合前のウォームアップでも使えると説明されています。パートDに首の筋力の運動が含まれている点は、首まわりの強化を考えている部員にとって押さえておきたいところです。首のトレーニングの考え方は、[首の筋力強化と怪我予防の記事](https://rugbymania.jp/articles/rugby-neck-strengthening-injury-prevention-guide/)で整理しています。
+
+## レベルの進め方｜どこから始め、いつ上げるか
+
+段階的なプログラムなので、「どのレベルから始めるか」「いつ次のレベルに上げるか」で迷う場面が出てきます。ワールドラグビーのコーチ向けページ（Coaches Corner）には、次のような目安が書かれています。
+
+- **始めるのはレベル1から**: 導入に最も適した時期はプレシーズンの開始時とされています。シーズンの途中から始める場合でも、レベル1から始めて順に進めるよう案内されています
+- **1つのレベルは6〜8週間がひとつの目安**: 一般的なチームでは、同じレベルを6〜8週間使ったあたりで次へ進める準備ができる場合がある、とされています。チームの大半がそのレベルを身につけてから進級を考える、という順番です
+- **8週間を超えて同じレベルを続けてもよい**: まだ準備ができていないとコーチが判断した場合は、同じレベルを長く続けてかまわないとされています
+- **一部の選手だけ追いついていない場合**: チームの大半が準備できていれば次のレベルに進んでよいものの、追いついていない選手への対応を考える必要がある、とされています
+- **進み方はチームによって違う**: 選手の体力面の背景や練習歴、Activateを実施する頻度によって、進むペースは変わるとされています
+
+大学の部活に当てはめると、たとえば新チームの始動時期をプレシーズンと見立ててレベル1から始め、2か月ほどを区切りにコーチ・トレーナーと進級を相談する、という使い方が考えられます。新入部員が後から加わる場合は、その部員がチームのレベルについていけるかを、トレーナーと確認しておくと安心です。
+
+### 新しいレベルを始めるときの準備
+
+同じCoaches Cornerでは、新しいレベルを導入するときのポイントとして、次の5点が挙げられています。
+
+1. 進行役が事前に新しい種目に慣れておく（公式の動画や、ダウンロードできるキューカードを使う）
+2. 新しいレベルの最初の数回は、指導のポイントを伝え直すために時間を多めに取る
+3. 各パートがラグビーのどの場面につながるのか、取り組むと何がよいのかを選手に説明する
+4. 選手を1人選んで見本を見せ、全員に動きのポイントを伝える
+5. ペアや少人数で試させ、正しい動きの感覚をつかませる
+
+学生コーチやマネージャーが進行役を務める部では、1と2を「レベルを上げる週の前に準備しておくこと」として決めておくと、当日に説明が追いつかない事態を減らせます。
 
 ## 研究で報告されていること｜数字の読み方に注意する
 
@@ -48,7 +85,7 @@ cta: sponsor
 
 ### 例1｜練習前のウォームアップとして行う
 
-練習日（週3〜5日）の冒頭に、Activateの該当パートをウォームアップとして実施する形です。公式ページでは、Activateは約20分かかるプログラムとして紹介されている資料もあります。20分を毎回確保するのが難しい場合は、コーチやトレーナーと相談して、現在のレベルのパートを分けて実施する方法も考えられます。ただし、分けて行うと研究条件からは離れていくため、その点は理解したうえで運用してください。
+練習日（週3〜5日）の冒頭に、Activateの該当パートをウォームアップとして実施する形です。前述のとおり、成人版は種目に慣れた段階で通し約25分が目安とされています。25分を毎回確保するのが難しい場合は、コーチやトレーナーと相談して、現在のレベルのパートを分けて実施する方法も考えられます。ただし、分けて行うと研究条件からは離れていくため、その点は理解したうえで運用してください。
 
 ### 例2｜試合当日は「Match-Day」の版を使う
 
@@ -82,6 +119,8 @@ Activateは、怪我の予防を目的とした運動プログラムのひとつ
 
 - **頭部への衝撃**: 頭を打った可能性がある場合は、その日の練習・試合から外れ、段階的に復帰する手順が必要です。詳しくは[脳振盪の対応と段階的競技復帰ガイド](https://rugbymania.jp/articles/rugby-concussion-return-to-play-guide/)で整理しています
 - **指・靭帯の怪我**: 突き指や靭帯損傷の予防と対応は、[突き指・靭帯損傷の予防の記事](https://rugbymania.jp/articles/rugby-finger-sprain-ligament-injury-prevention/)にまとめています
+- **下肢の怪我**: Activateが主に狙う下肢の怪我は、部位ごとに記事を用意しています。[ハムストリングの肉離れ予防](https://rugbymania.jp/articles/rugby-hamstring-strain-prevention-guide/)、[足首の捻挫の予防と復帰](https://rugbymania.jp/articles/rugby-ankle-sprain-prevention-return-guide/)、[膝の前十字靭帯損傷の予防](https://rugbymania.jp/articles/rugby-acl-knee-injury-prevention-guide/)をあわせて確認してください
+- **寒い時期の練習**: 冬場の練習で気をつけたい点は、[冬の寒い日の練習と怪我予防の記事](https://rugbymania.jp/articles/rugby-winter-cold-practice-injury-prevention-guide/)にまとめています
 - **タックルの技術と安全**: 衝突の場面では、フォームと高さの基準が重要です。[タックル練習とコツ](https://rugbymania.jp/articles/rugby-tackle-practice-tips/)も参考にしてください
 - **道具**: マウスガードの選び方は[マウスガード選びのガイド](https://rugbymania.jp/articles/rugby-mouthguard-selection-guide/)で扱っています
 - **栄養・休養**: 体重を増やす食事や疲労の管理は、[増量の食事メニューの記事](https://rugbymania.jp/articles/rugby-nutrition-bulk-up-guide/)にまとめています
@@ -102,12 +141,36 @@ Activateは、怪我の予防を目的とした運動プログラムのひとつ
 - [ ] 週に何回実施できているかを、簡単に記録できる仕組みがあるか
 - [ ] 痛みや違和感がある部員は、無理をせず相談できる雰囲気があるか
 - [ ] 既存のウォームアップから種目を変えた場合、どこを変えたかを書き残したか
+- [ ] 次のレベルに上げる時期（6〜8週間が目安）を、カレンダーなどに書き込んだか
+
+## よくある質問
+
+### Activateは1回何分かかりますか
+
+ワールドラグビーのFAQでは、成人版は選手とコーチが種目に慣れた段階で約25分、ユース版は約20分とされています。導入直後や新しいレベルに上げた直後は、説明に時間がかかるため、これより長くなる場合があります。
+
+### どのレベルから始めればよいですか
+
+公式のコーチ向けページでは、シーズンの途中から導入する場合も含めて、レベル1から始めるよう案内されています。経験のある選手が多い部でも、まずはレベル1で動きの質を確認してから進めるのが、公式の案内に沿った進め方です。
+
+### 週に何回やればよいですか
+
+研究紹介ページでは、週3回以上実施したチームで怪我の減少が報告されており、最大の効果を得るには「少なくとも週3回」が望ましいとされています。週1回程度の実施では、研究の条件とは異なる点を理解しておきましょう。
+
+### いつものウォームアップの代わりになりますか
+
+Activateは、走りを使った準備（パートA）から始まる構成で、練習の開始時や試合前のウォームアップとして使えるとされています。一方で、既存のメニューとどう組み合わせるかは、公式ページでは具体的に示されていません。置き換えるか追加するかは、練習時間や目的に合わせて、コーチ・トレーナーと決めてください。
+
+### 試合前にも使えますか
+
+成人版には試合当日用のMatch-Dayが用意されています。普段の練習で使っているレベルとは別に、試合前の流れとして使う形です。
 
 ## まとめ
 
 Activateは、ワールドラグビーが公開している、段階的な怪我予防の運動プログラムです。要点を振り返ります。
 
-- 年代別に4つの版があり、大学生は成人版（Match-Dayとレベル1〜7、各レベルはA〜Dの4パート）が基準になる
+- 年代別に4つの版があり、大学生は成人版（Match-Dayとレベル1〜7、各レベルはA〜Dの4パート、慣れた段階で約25分）が基準になる
+- 始めるのはレベル1から。1つのレベルは6〜8週間がひとつの目安で、準備ができていなければ長く続けてもよいとされている
 - 研究では、筋・靭帯の怪我や脳震盪のリスクが下がったと報告されている。ただし対象はコミュニティクラブや学校チームで、日本の大学ラグビー部と同じ結果になると断定はできない
 - 効果は、実施率が高いほど大きい傾向が示されており、研究では「少なくとも週3回」が目安とされている
 - 導入時は、周知、時間の確保、アレンジのしすぎ、レベルの更新がつまずきやすい
@@ -120,3 +183,6 @@ Activateは、ワールドラグビーが公開している、段階的な怪我
 - [Activate - a physical preparation resource proven to reduce injury risk in rugby｜World Rugby Passport](https://passport.world.rugby/injury-prevention-and-risk-management/activate/)
 - [What is Activate and why should I use it?｜World Rugby Passport](https://passport.world.rugby/injury-prevention-and-risk-management/activate-programme/frequently-asked-questions/what-is-activate-and-why-should-i-use-it)
 - [Activate の研究紹介（Attwood ほか、Hislop ほか、Barden ほか）｜World Rugby Passport](https://passport.world.rugby/injury-prevention-and-risk-management/activate/research/)
+- [How should Activate be used?｜World Rugby Passport](https://passport.world.rugby/injury-prevention-and-risk-management/activate-programme/frequently-asked-questions/how-should-activate-be-used)
+- [How will coaches know when to progress to higher levels of the programme?｜World Rugby Passport](https://passport.world.rugby/injury-prevention-and-risk-management/activate/coaches-corner/how-will-coaches-know-when-to-progress-to-higher-levels-of-the-programme/)
+- [How should coaches introduce Activate to their players?｜World Rugby Passport](https://passport.world.rugby/injury-prevention-and-risk-management/activate/coaches-corner/how-should-coaches-introduce-activate-to-their-players/)
