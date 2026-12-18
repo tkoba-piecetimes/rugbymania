@@ -1,7 +1,7 @@
 {"version":1,"pages":{
 "":{"d":"2026-12-17","h":"41a406c14e536908"},
 "archive/":{"d":"2026-12-15","h":"2cdc9bdf84508948"},
-"articles/":{"d":"2026-12-18","h":"15bd452e63a01d70"},
+"articles/":{"d":"2026-12-18","h":"6ae2839a24bed365"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-12-17","h":"ae7a43aa4296feb4"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-12-17","h":"1a7de7eb53866256"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-12-17","h":"58ea42940c3145df"},
@@ -406,11 +406,13 @@
 "articles/season-kyushu-b-kyuushuu-2024/":{"d":"2026-12-17","h":"3c40ff514eac6b01"},
 "articles/season-kyushu-b-kyuushuu-2025/":{"d":"2025-10-26","h":"3641a13fbc0f4492"},
 "articles/season-kyushu-b-miyazaki-2022/":{"d":"2026-12-17","h":"d276f52eabd31038"},
+"articles/season-kyushu-b-miyazaki-2025/":{"d":"2025-10-26","h":"66bcf78794ae74c1"},
 "articles/season-kyushu-b-okinawakokusai-2023/":{"d":"2026-12-17","h":"6979d76f92523740"},
 "articles/season-kyushu-b-ooita-2022/":{"d":"2026-12-17","h":"0a9365e5a2f7d2a0"},
 "articles/season-kyushu-b-ooita-2023/":{"d":"2026-12-17","h":"66731ab9f39f9761"},
 "articles/season-kyushu-b-ooita-2024/":{"d":"2026-12-17","h":"85a81280c6df0c65"},
 "articles/season-kyushu-b-ooita-2025/":{"d":"2025-10-25","h":"79e04f2dba05c9f6"},
+"articles/season-kyushu-b-ritsumeikanajiataiheiyou-2025/":{"d":"2025-10-26","h":"bed04daaf1b37c7f"},
 "articles/season-kyushu-b-shigakukan-2022/":{"d":"2026-12-17","h":"a88e861620620e7c"},
 "articles/season-kyushu-b-shigakukan-2023/":{"d":"2026-12-17","h":"386f70d9ae9a31a7"},
 "articles/season-kyushu-c-kyuushuukougyou-2023/":{"d":"2026-12-17","h":"b8eedf014b776124"},
@@ -852,5 +854,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-17","h":"87ce6a1abf4cac6e"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-18","h":"c2a5df41b187e31d"}
+"university-championship-2026/":{"d":"2026-12-18","h":"40ec41fd69aa7819"}
 }}
