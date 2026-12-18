@@ -1,7 +1,7 @@
 {"version":1,"pages":{
 "":{"d":"2026-12-18","h":"18efc5740d94dee4"},
 "archive/":{"d":"2026-12-15","h":"2cdc9bdf84508948"},
-"articles/":{"d":"2026-12-18","h":"72f40854d52ed8a9"},
+"articles/":{"d":"2026-12-19","h":"79804f51dac262e9"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-12-17","h":"ae7a43aa4296feb4"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-12-17","h":"1a7de7eb53866256"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-12-17","h":"58ea42940c3145df"},
@@ -424,9 +424,11 @@
 "articles/season-kyushu-c-kyuushuusangyou-2025/":{"d":"2025-11-15","h":"07f62a54a93a31f2"},
 "articles/season-kyushu-c-meiou-2022/":{"d":"2026-12-17","h":"a16a5b40c27c9a3d"},
 "articles/season-kyushu-c-nagasaki-2024/":{"d":"2026-12-17","h":"45737ce2e25d68d5"},
+"articles/season-kyushu-c-nagasaki-2025/":{"d":"2025-11-16","h":"b9fd6ad203498978"},
 "articles/season-kyushu-c-okinawakokusai-2022/":{"d":"2026-12-17","h":"2b1b3c7c1827c2fa"},
 "articles/season-kyushu-c-ritsumeikanajiataiheiyou-2024/":{"d":"2026-12-17","h":"c6f2910165c33e3c"},
 "articles/season-kyushu-c-saga-2024/":{"d":"2026-12-17","h":"1e858b36321b8e9a"},
+"articles/season-kyushu-c-shigakukan-2025/":{"d":"2025-11-15","h":"65c3c07ce536d6c8"},
 "articles/teikyo-university-rugby-strength-reasons/":{"d":"2026-12-17","h":"e7fcce21fa9605ba"},
 "articles/tenri-university-rugby-strength-reasons/":{"d":"2026-12-17","h":"741ab49585a8f565"},
 "articles/university-rugby-beginner-entry-guide/":{"d":"2026-12-17","h":"5be81fb303483313"},
@@ -858,5 +860,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-17","h":"87ce6a1abf4cac6e"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-18","h":"046a9f82a1b1b778"}
+"university-championship-2026/":{"d":"2026-12-19","h":"907bbed5f211b5d2"}
 }}
