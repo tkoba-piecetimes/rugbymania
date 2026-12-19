@@ -1,7 +1,7 @@
 {"version":1,"pages":{
 "":{"d":"2026-12-18","h":"18efc5740d94dee4"},
 "archive/":{"d":"2026-12-19","h":"a585aecc1580ef93"},
-"articles/":{"d":"2026-12-20","h":"f31023b763562bf3"},
+"articles/":{"d":"2026-12-20","h":"2332d4fa01802bb0"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-12-17","h":"ae7a43aa4296feb4"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-12-17","h":"1a7de7eb53866256"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-12-17","h":"58ea42940c3145df"},
@@ -318,6 +318,7 @@
 "articles/season-kanto-league-2-yamanashi-gakuin-2022/":{"d":"2026-12-17","h":"127377df5014fbd8"},
 "articles/season-kanto-league-2-yamanashi-gakuin-2023/":{"d":"2026-12-17","h":"45de91996194b4ff"},
 "articles/season-kanto-league-2-yamanashi-gakuin-2024/":{"d":"2026-12-17","h":"96a9091419f1c9d8"},
+"articles/season-kanto-league-2-yamanashi-gakuin-2025/":{"d":"2025-11-23","h":"95c146a507cae64a"},
 "articles/season-kanto-taiko-a-aoyamagakuin-2021/":{"d":"2026-12-17","h":"81580c2abdedf282"},
 "articles/season-kanto-taiko-a-aoyamagakuin-2022/":{"d":"2026-12-17","h":"afbaf3cbab57b725"},
 "articles/season-kanto-taiko-a-aoyamagakuin-2023/":{"d":"2026-12-17","h":"7baf5ddf4dd11fd2"},
@@ -437,6 +438,7 @@
 "articles/season-kyushu-c-saga-2024/":{"d":"2026-12-17","h":"1e858b36321b8e9a"},
 "articles/season-kyushu-c-saga-2025/":{"d":"2025-11-16","h":"b6a14e1f8af50ad1"},
 "articles/season-kyushu-c-shigakukan-2025/":{"d":"2025-11-15","h":"65c3c07ce536d6c8"},
+"articles/season-kyushu-d-kurume-2025/":{"d":"2025-11-23","h":"c32b67f88c78f4b9"},
 "articles/teikyo-university-rugby-strength-reasons/":{"d":"2026-12-17","h":"e7fcce21fa9605ba"},
 "articles/tenri-university-rugby-strength-reasons/":{"d":"2026-12-17","h":"741ab49585a8f565"},
 "articles/university-rugby-beginner-entry-guide/":{"d":"2026-12-17","h":"5be81fb303483313"},
@@ -868,5 +870,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-17","h":"87ce6a1abf4cac6e"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-20","h":"c9cbdfedb1997a1b"}
+"university-championship-2026/":{"d":"2026-12-20","h":"fb613bdd24dc4cf8"}
 }}
