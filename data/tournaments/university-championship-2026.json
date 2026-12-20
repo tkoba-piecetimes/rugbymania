@@ -7,7 +7,7 @@
  "year": 2026,
  "sport": "Rugby",
  "organizer": "日本ラグビーフットボール協会",
- "as_of": "2026-12-20T08:52:40+09:00",
+ "as_of": "2026-12-20T22:28:34+09:00",
  "sources": [
   {
    "label": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会（試合・結果）",
@@ -200,8 +200,8 @@
      "home_label": null,
      "away": "東海大学",
      "away_label": null,
-     "home_score": null,
-     "away_score": null,
+     "home_score": 24,
+     "away_score": 7,
      "extra_time": false,
      "pk": null,
      "match_url": "https://www.rugby-japan.jp/match/31377"
@@ -217,8 +217,8 @@
      "home_label": null,
      "away": "早稲田大学",
      "away_label": null,
-     "home_score": null,
-     "away_score": null,
+     "home_score": 0,
+     "away_score": 34,
      "extra_time": false,
      "pk": null,
      "match_url": "https://www.rugby-japan.jp/match/31378"
