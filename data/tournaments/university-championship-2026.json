@@ -7,7 +7,7 @@
  "year": 2026,
  "sport": "Rugby",
  "organizer": "日本ラグビーフットボール協会",
- "as_of": "2026-12-21T09:24:01+09:00",
+ "as_of": "2026-12-22T06:12:31+09:00",
  "sources": [
   {
    "label": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会（試合・結果）",
@@ -238,7 +238,7 @@
      "date": "2027-01-02",
      "time": "12:22",
      "venue": "国立競技場（東京都）",
-     "home": "準々決勝ヤンマーS第2試合勝者",
+     "home": "早稲田大学",
      "home_label": null,
      "away": "帝京大学",
      "away_label": null,
@@ -257,7 +257,7 @@
      "venue": "国立競技場（東京都）",
      "home": "明治大学",
      "home_label": null,
-     "away": "準々決勝ヤンマーS第1試合勝者",
+     "away": "京都産業大学",
      "away_label": null,
      "home_score": null,
      "away_score": null,
