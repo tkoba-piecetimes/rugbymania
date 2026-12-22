@@ -1,7 +1,7 @@
 {"version":1,"pages":{
-"":{"d":"2026-12-18","h":"18efc5740d94dee4"},
+"":{"d":"2026-12-22","h":"b211613ab0e530c0"},
 "archive/":{"d":"2026-12-19","h":"a585aecc1580ef93"},
-"articles/":{"d":"2026-12-22","h":"a880af7bd74a5e54"},
+"articles/":{"d":"2026-12-22","h":"756bbb16e7259fe9"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-12-17","h":"ae7a43aa4296feb4"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-12-17","h":"1a7de7eb53866256"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-12-17","h":"58ea42940c3145df"},
@@ -143,6 +143,7 @@
 "articles/rugby-senjutsu-yougo-50-guide/":{"d":"2026-12-17","h":"11378612a1130306"},
 "articles/rugby-shoulder-dislocation-prevention-guide/":{"d":"2026-12-17","h":"3199c5893c21c12e"},
 "articles/rugby-shukatsu-appeal/":{"d":"2026-12-17","h":"05d91b0be7dc144b"},
+"articles/rugby-shukatsu-es-writing-guide/":{"d":"2026-12-22","h":"b6e223956fb2b991"},
 "articles/rugby-shukatsu-group-discussion-guide/":{"d":"2026-12-17","h":"a808d1df1b1d5c40"},
 "articles/rugby-shukatsu-industry-selection-guide/":{"d":"2026-12-17","h":"ac57581451cc7f63"},
 "articles/rugby-shukatsu-interview-game-conflict-guide/":{"d":"2026-12-17","h":"5950696ef6840d2d"},
@@ -201,10 +202,12 @@
 "articles/season-kansai-a-setsunan-2022/":{"d":"2026-12-17","h":"9b651a1da2dbe441"},
 "articles/season-kansai-a-setsunan-2023/":{"d":"2026-12-17","h":"e27602e384c6bb67"},
 "articles/season-kansai-a-setsunan-2024/":{"d":"2026-12-17","h":"e55026fb4f6c641f"},
+"articles/season-kansai-a-setsunan-2025/":{"d":"2025-11-30","h":"a0da98e906d1a619"},
 "articles/season-kansai-a-tenri-2021/":{"d":"2026-12-17","h":"f6486faf17b0f79f"},
 "articles/season-kansai-a-tenri-2022/":{"d":"2026-12-17","h":"7addcdc28e73afde"},
 "articles/season-kansai-a-tenri-2023/":{"d":"2026-12-17","h":"a1c062c260703a53"},
 "articles/season-kansai-a-tenri-2024/":{"d":"2026-12-17","h":"8975ff2736cb67ab"},
+"articles/season-kansai-a-tenri-2025/":{"d":"2025-11-30","h":"2465e441a3939915"},
 "articles/season-kansai-b-hanazono-2021/":{"d":"2026-12-17","h":"13dfe57a875fcdfb"},
 "articles/season-kansai-b-hanazono-2022/":{"d":"2026-12-17","h":"6b26a13cdea2ac4a"},
 "articles/season-kansai-b-hanazono-2023/":{"d":"2026-12-17","h":"0fb94122b061a943"},
@@ -878,5 +881,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-17","h":"87ce6a1abf4cac6e"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-22","h":"0d0370120a017e27"}
+"university-championship-2026/":{"d":"2026-12-23","h":"8dd00dcc4b109f09"}
 }}
