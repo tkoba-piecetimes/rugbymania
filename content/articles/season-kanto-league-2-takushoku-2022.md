@@ -26,6 +26,8 @@ cta: sponsor
 - 戦績: 6勝0分0敗
 - 得失点差: +143
 
+2部の別の年の動きは、[2021年 関東大学リーグ戦2部 立正大のシーズン記録](https://rugbymania.jp/articles/season-kanto-league-2-rissho-2021/)でも確認できます。<!-- index-lane-link -->
+
 ## 出典
 
 - [関東ラグビーフットボール協会](https://www.rugby.or.jp/univ/result/2910/)

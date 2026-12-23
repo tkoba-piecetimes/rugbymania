@@ -27,6 +27,8 @@ cta: sponsor
 - 戦績: 0勝0分7敗
 - 得失点差: -386
 
+国士舘大の過去のシーズンは、[2021年 関東大学リーグ戦2部 国士舘大のシーズン記録](https://rugbymania.jp/articles/season-kanto-league-2-kokushikan-2021/)で振り返れます。<!-- index-lane-link -->
+
 ## 出典
 
 - [関東ラグビーフットボール協会](https://www.rugby.or.jp/univ/result/2910/)

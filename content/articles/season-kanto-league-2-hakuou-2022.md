@@ -27,6 +27,8 @@ cta: sponsor
 - 戦績: 2勝0分5敗
 - 得失点差: -68
 
+白鷗大の2022年より前のシーズンは、[2021年 関東大学リーグ戦2部 白鷗大のシーズン記録](https://rugbymania.jp/articles/season-kanto-league-2-hakuou-2021/)で確認できます。<!-- index-lane-link -->
+
 ## 出典
 
 - [関東ラグビーフットボール協会](https://www.rugby.or.jp/univ/result/2910/)

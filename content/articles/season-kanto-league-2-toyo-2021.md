@@ -29,6 +29,8 @@ cta: sponsor
 - 戦績: 6勝0分1敗
 - 得失点差: +198
 
+東洋大が11月14日に26-31で敗れた立正大の同じ年の全試合結果は、[2021年 関東大学リーグ戦2部 立正大のシーズン記録](https://rugbymania.jp/articles/season-kanto-league-2-rissho-2021/)にまとめています。<!-- index-lane-link -->
+
 ## 出典
 
 - [関東ラグビーフットボール協会](https://www.rugby.or.jp/univ/result/2910/)

@@ -10,6 +10,8 @@ cta: sponsor
 
 シーズン中盤の結果は、[関東大学リーグ戦2部 10月11日の結果まとめ](https://rugbymania.jp/articles/review-kanto-league-2-20261011/)と見比べると追いやすくなります。<!-- index-lane-link -->
 
+ここまでの流れをさかのぼるときは、[関東大学リーグ戦2部 10月25日の結果まとめ](https://rugbymania.jp/articles/review-kanto-league-2-20261025/)もあわせてご覧ください。<!-- index-lane-link -->
+
 ## 試合結果
 
 | 日付 | 対戦 | スコア |

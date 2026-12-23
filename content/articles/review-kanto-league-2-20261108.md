@@ -8,6 +8,8 @@ cta: sponsor
 
 関東大学リーグ戦2部、11月8日に行われた試合の結果をまとめました（全4試合）。
 
+2部の10月下旬の試合結果は、[関東大学リーグ戦2部 10月25日の結果まとめ](https://rugbymania.jp/articles/review-kanto-league-2-20261025/)で確認できます。<!-- index-lane-link -->
+
 ## 試合結果
 
 | 日付 | 対戦 | スコア |

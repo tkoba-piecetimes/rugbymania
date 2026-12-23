@@ -107,6 +107,8 @@ cta: none
 
 志望校選びのスケジュール全体は、[高校1年から逆算する志望校の決め方](https://rugbymania.jp/articles/university-rugby-school-selection-timeline-guide/)で紹介しています。
 
+強豪校の出身でなくても大学ラグビーを続けたい場合の進路の考え方は、[強豪校出身でなくても大学ラグビーは続けられる？レギュラー経験が少ない高校生の進路の考え方](https://rugbymania.jp/articles/university-rugby-non-powerhouse-high-school-shinro-guide/)も参考になります。<!-- index-lane-link -->
+
 ## まとめ
 
 - 関東の大学ラグビーは、対抗戦A・B、リーグ戦1部・2部・3部以下に分かれています
