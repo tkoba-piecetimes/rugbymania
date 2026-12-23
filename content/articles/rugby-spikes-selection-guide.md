@@ -44,11 +44,15 @@ cta: sponsor
 - **ウイング・フルバックなど、走る距離が長いポジション**: 軽さと足裏への負担の少なさを重視して、固定式やミックスソールも候補になる。
 - **スクラムハーフ・スタンドオフ・センターなど、状況に応じて動きの質が変わるポジション**: ステップやパスの安定性を重視して、グラウンドに合わせて選ぶ。
 
+スタッドの本数も目安の一つです。アシックスの英語版ガイド（[Buyers guide to rugby shoes](https://www.asics.com/za/en-za/rugby-advice/buyers-guide-to-rugby-shoes/)）では、FWはスクラムでの安定を得やすい8本スタッド、BKは安定を保ちながら左右に動きやすい6本スタッドを選ぶ傾向があると説明されています。本数はモデルごとに違うので、仕様表で確認してから比べると選びやすくなります。
+
 各ポジションの役割は[ラグビーのポジション一覧と役割](https://rugbymania.jp/articles/rugby-position-ichiran-yakuwari-guide/)で整理しています。自分のポジションがまだ決まっていない新入部員は、まず練習用に汎用性の高いタイプを選び、ポジションが固まってから買い替える方法もあります。体格からポジションを考えたい場合は[ラグビーのポジション適性と体格の目安](https://rugbymania.jp/articles/rugby-position-tekisei-taikaku-guide/)も参考になります。
 
 ## グラウンドの種類で選ぶ
 
 スパイクはグラウンドの路面との相性が大きく影響します。大手の比較記事でも、天然芝、人工芝、土のそれぞれに合うモデルがあり、人工芝専用に作られたモデルもあると説明されています。世界ラグビーの安全ガイダンス「Rugby Ready」でも、靴は良い状態で、競技面や状況に適したものを使うことが求められています（[World Rugby Passport](https://passport.world.rugby/injury-prevention-and-risk-management/rugby-ready/equipment-environment-and-emergency-plan/)）。
+
+前述のアシックスのガイドでは、ぬかるんだグラウンドでは長めのスタッドを付けられる靴、硬い地面では短めのスタッドや固定式、人工芝での練習には固定式が快適だと紹介されています。取り替え式なら、同じ靴でスタッドの長さを路面に合わせて替えられます（長さの上限は後述の21mmです）。
 
 ### 会場は試合ごとに変わる
 
@@ -60,6 +64,19 @@ cta: sponsor
 2. 遠征先の会場の路面は、大学や大会主催者、会場の公式案内で事前に確認できる場合がある。
 
 練習用と試合用で2足を使い分ける部員もいますが、費用の面から1足で済ませる人もいます。どちらが正しいということはなく、主戦場となるグラウンドの路面をまず優先して選ぶのが無難です。用具全体の費用感は[大学ラグビー部の用具・装備にかかる費用](https://rugbymania.jp/articles/university-rugby-equipment-cost-guide/)で整理しています。
+
+## アッパーの素材とカットも見ておく
+
+スタッドとあわせて、足を包むアッパー部分の素材と、足首まわりの形（カット）も比べておくと選びやすくなります。
+
+| 見る点 | 主な選択肢 | 一般的に言われる特徴 |
+| --- | --- | --- |
+| 素材 | 天然皮革 | 柔らかく、履くほど足になじみやすい。雨に弱く、こまめな手入れが必要 |
+| 素材 | 人工皮革（合成素材） | 雨や泥に強く、手入れの手間が少ない。伸びにくいため、最初から足に合うものを選ぶ |
+| カット | ローカット | 定番の形で、選べるモデルが多い |
+| カット | ハイカット | 足首まわりを固定しやすい。違和感を覚える人もいるため試し履きで確認する |
+
+素材とカットの特徴は[ランキングー！](https://rank-king.jp/article/26168)や、アシックスの英語版ガイド（[Rugby boots buying guide](https://www.asics.com/nz/en-nz/blog/article/asics-rugby-boots-buying-guide)）の説明をもとに整理しました。同じガイドでは、海外向けに作られた幅の狭い靴が多く、幅が狭すぎると不快感やケガのリスクにつながる場合があるとも書かれています。サイズの数字だけで決めず、足幅や甲の高さが合うかを試し履きで確かめるのが無難です。
 
 ## サッカー用スパイクで代用できるか
 
@@ -115,6 +132,9 @@ cta: sponsor
 
 - [ラグビースパイクのおすすめ人気ランキング｜マイベスト](https://my-best.com/6363)
 - [ラグビースパイクの選び方・おすすめ｜サキドリ](https://sakidori.co/article/2804107)
+- [ラグビースパイクのおすすめ｜ランキングー！](https://rank-king.jp/article/26168)
+- [Buyers guide to rugby shoes｜ASICS](https://www.asics.com/za/en-za/rugby-advice/buyers-guide-to-rugby-shoes/)
+- [Rugby boots buying guide｜ASICS](https://www.asics.com/nz/en-nz/blog/article/asics-rugby-boots-buying-guide)
 - [CLUB HOUSE（ラグビー用語解説）｜サントリーサンゴリアス](https://www.suntory.co.jp/culture-sports/sungoliath/clubhouse/2013/jiten_067.html)
 - [Stud and outsole specification｜World Rugby](https://www.world.rugby/the-game/facilities-equipment/equipment/specifications/outsoles)
 - [Equipment, environment and emergency plan｜World Rugby Passport](https://passport.world.rugby/injury-prevention-and-risk-management/rugby-ready/equipment-environment-and-emergency-plan/)
