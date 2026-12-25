@@ -1,7 +1,7 @@
 {"version":1,"pages":{
 "":{"d":"2026-12-25","h":"f3ebdc213ed1d3df"},
 "archive/":{"d":"2026-12-19","h":"a585aecc1580ef93"},
-"articles/":{"d":"2026-12-25","h":"62348c86e9ae54df"},
+"articles/":{"d":"2026-12-26","h":"ada67ed8723986a2"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-12-17","h":"ae7a43aa4296feb4"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-12-17","h":"1a7de7eb53866256"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-12-17","h":"58ea42940c3145df"},
@@ -392,10 +392,12 @@
 "articles/season-kanto-taiko-b-gakushuin-2022/":{"d":"2026-12-17","h":"1653b6a90e96ccee"},
 "articles/season-kanto-taiko-b-gakushuin-2023/":{"d":"2026-12-17","h":"53408392e190a8ec"},
 "articles/season-kanto-taiko-b-gakushuin-2024/":{"d":"2026-12-17","h":"c59ea03fa2b47f87"},
+"articles/season-kanto-taiko-b-gakushuin-2025/":{"d":"2025-11-30","h":"5c8fef1f88c2951a"},
 "articles/season-kanto-taiko-b-hitotsubashi-2021/":{"d":"2026-12-17","h":"7c08f8d883989c8d"},
 "articles/season-kanto-taiko-b-hitotsubashi-2022/":{"d":"2026-12-17","h":"a3e049e5afaba436"},
 "articles/season-kanto-taiko-b-hitotsubashi-2023/":{"d":"2026-12-17","h":"6d424ccfbaa0bd7f"},
 "articles/season-kanto-taiko-b-hitotsubashi-2024/":{"d":"2026-12-17","h":"389e92a10180d480"},
+"articles/season-kanto-taiko-b-hitotsubashi-2025/":{"d":"2025-11-30","h":"03ee320900371754"},
 "articles/season-kanto-taiko-b-jouchi-2021/":{"d":"2026-12-17","h":"8f9f66df57084179"},
 "articles/season-kanto-taiko-b-jouchi-2022/":{"d":"2026-12-17","h":"cb7fb2b823224c40"},
 "articles/season-kanto-taiko-b-jouchi-2023/":{"d":"2026-12-17","h":"bda92221fabca783"},
@@ -907,5 +909,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-17","h":"87ce6a1abf4cac6e"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-25","h":"010b98ed59a71143"}
+"university-championship-2026/":{"d":"2026-12-26","h":"4f51513847fb523d"}
 }}
