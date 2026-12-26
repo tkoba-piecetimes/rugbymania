@@ -1,7 +1,7 @@
 {"version":1,"pages":{
 "":{"d":"2026-12-25","h":"f3ebdc213ed1d3df"},
 "archive/":{"d":"2026-12-19","h":"a585aecc1580ef93"},
-"articles/":{"d":"2026-12-26","h":"52b0c41c217d3e13"},
+"articles/":{"d":"2026-12-26","h":"2248def73bb48cb4"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-12-17","h":"ae7a43aa4296feb4"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-12-17","h":"1a7de7eb53866256"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-12-17","h":"58ea42940c3145df"},
@@ -412,11 +412,13 @@
 "articles/season-kanto-taiko-b-musashi-2022/":{"d":"2026-12-17","h":"25377d2349fbbe71"},
 "articles/season-kanto-taiko-b-musashi-2023/":{"d":"2026-12-17","h":"69cc04e3e45fb2a5"},
 "articles/season-kanto-taiko-b-musashi-2024/":{"d":"2026-12-17","h":"6dfd66e55238c414"},
+"articles/season-kanto-taiko-b-musashi-2025/":{"d":"2025-11-30","h":"8f0102ea3ed5c20f"},
 "articles/season-kanto-taiko-b-nittaidai-2023/":{"d":"2026-12-17","h":"7de10c5fe9704839"},
 "articles/season-kanto-taiko-b-seijo-2021/":{"d":"2026-12-17","h":"6c12db345a7a09b2"},
 "articles/season-kanto-taiko-b-seijo-2022/":{"d":"2026-12-17","h":"3ac11cd555c53145"},
 "articles/season-kanto-taiko-b-seijo-2023/":{"d":"2026-12-17","h":"c2515dc3648893c2"},
 "articles/season-kanto-taiko-b-seijo-2024/":{"d":"2026-12-17","h":"806608860764bf93"},
+"articles/season-kanto-taiko-b-seijo-2025/":{"d":"2025-11-30","h":"8036ed88dd5ca7e4"},
 "articles/season-kanto-taiko-b-seikei-2021/":{"d":"2026-12-17","h":"3778bc29eba45f44"},
 "articles/season-kanto-taiko-b-seikei-2022/":{"d":"2026-12-17","h":"f3678b90c00338cd"},
 "articles/season-kanto-taiko-b-seikei-2024/":{"d":"2026-12-17","h":"4a60493db4194ff1"},
@@ -911,5 +913,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-17","h":"87ce6a1abf4cac6e"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-26","h":"79760f9acd087f60"}
+"university-championship-2026/":{"d":"2026-12-26","h":"e1d51bb53ebad543"}
 }}
