@@ -1,10 +1,10 @@
 {"version":1,"pages":{
-"":{"d":"2026-12-25","h":"f3ebdc213ed1d3df"},
+"":{"d":"2026-12-28","h":"81dfa604648e78b1"},
 "archive/":{"d":"2026-12-19","h":"a585aecc1580ef93"},
-"articles/":{"d":"2026-12-26","h":"3890b22a0ea1eff3"},
+"articles/":{"d":"2026-12-28","h":"3ee9913e71e0cd4f"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-12-17","h":"ae7a43aa4296feb4"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2026-12-17","h":"1a7de7eb53866256"},
-"articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-12-17","h":"58ea42940c3145df"},
+"articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2026-12-28","h":"e7f8c2d9b8d83f38"},
 "articles/kanto-taiko-a-universities-guide/":{"d":"2026-12-17","h":"8c953e659f7e33c3"},
 "articles/kanto-university-rugby-champions-history-2021-2025/":{"d":"2026-12-17","h":"f2611fd7d7697cb4"},
 "articles/kanto-university-rugby-irekaesen-guide/":{"d":"2026-12-17","h":"efe899c4badbbc4e"},
@@ -167,6 +167,7 @@
 "articles/rugby-support-play-guide/":{"d":"2026-12-17","h":"ec06f532bc80b411"},
 "articles/rugby-tackle-practice-tips/":{"d":"2026-12-17","h":"79064b54862142ef"},
 "articles/rugby-thigh-contusion-momokan-guide/":{"d":"2026-12-25","h":"bd826676d2beea12"},
+"articles/rugby-touch-quick-throw-rules-guide/":{"d":"2026-12-28","h":"c392d0c26a95bc8d"},
 "articles/rugby-university-scholarship-jasso-guide/":{"d":"2026-12-17","h":"88c049452948744d"},
 "articles/rugby-video-review-method-guide/":{"d":"2026-12-17","h":"704fce299bb1af64"},
 "articles/rugby-warmup-activate-injury-prevention-guide/":{"d":"2026-12-17","h":"f22fde50b3769672"},
@@ -513,6 +514,7 @@
 "articles/university-rugby-first-watch-guide/":{"d":"2026-12-17","h":"aad8f9d7bcad22cf"},
 "articles/university-rugby-four-year-schedule-guide/":{"d":"2026-12-17","h":"f2c1ff6f5f5d3546"},
 "articles/university-rugby-fuzoku-keiretsu-naibu-shingaku-guide/":{"d":"2026-12-17","h":"bc96d56d003f2334"},
+"articles/university-rugby-goods-sales-fundraising-guide/":{"d":"2026-12-28","h":"94ab03586c161f33"},
 "articles/university-rugby-head-coach-tenure-2026/":{"d":"2026-12-17","h":"74edaf911410c837"},
 "articles/university-rugby-junior-championship-shiai-shutsujo-guide/":{"d":"2026-12-17","h":"b6dad6cd60f92b78"},
 "articles/university-rugby-league-format-guide/":{"d":"2026-12-17","h":"27c998c2fadbd291"},
@@ -537,7 +539,7 @@
 "articles/university-rugby-sponsor-guide/":{"d":"2026-12-17","h":"710f41156ec1b939"},
 "articles/university-rugby-sponsor-proposal-guide/":{"d":"2026-12-17","h":"31f6aaedd3d0539e"},
 "articles/university-rugby-sponsor-report-thanks-guide/":{"d":"2026-12-17","h":"1bc45f53d2053bd1"},
-"articles/university-rugby-spring-tournament-results-2026/":{"d":"2026-12-17","h":"ff63d4a4c67820a9"},
+"articles/university-rugby-spring-tournament-results-2026/":{"d":"2026-12-28","h":"4655c22b78e1f534"},
 "articles/university-rugby-standings-bonus-point-guide/":{"d":"2026-12-17","h":"94112656d3d8d9a8"},
 "articles/university-rugby-strong-universities-ranking/":{"d":"2026-12-17","h":"ce69b4f25742e200"},
 "articles/university-rugby-student-analyst-career/":{"d":"2026-12-17","h":"4f54a6153bdb3db8"},
@@ -921,5 +923,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-17","h":"87ce6a1abf4cac6e"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2026-12-28","h":"2d8d3db958dce9b8"}
+"university-championship-2026/":{"d":"2026-12-28","h":"075c93b64d653c35"}
 }}
