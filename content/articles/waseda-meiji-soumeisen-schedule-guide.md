@@ -115,6 +115,8 @@ cta: sponsor
 
 ### 両校の今季の歩みをチェックする
 
+- 同じ対抗戦の伝統の一戦：[早慶戦の日程・チケット・直近5年の結果](https://rugbymania.jp/articles/waseda-keio-sokeisen-schedule-guide/)
+- 両校の位置づけを地区別に見る：[大学ラグビー強豪大学ランキング](https://rugbymania.jp/articles/university-rugby-strong-universities-ranking/)
 - [早稲田大学のチームページ](https://rugbymania.jp/kanto-taiko-a/clubs/waseda/)
 - [明治大学のチームページ](https://rugbymania.jp/kanto-taiko-a/clubs/meiji/)
 - [対抗戦Aの記録室](https://rugbymania.jp/kanto-taiko-a/records/)
