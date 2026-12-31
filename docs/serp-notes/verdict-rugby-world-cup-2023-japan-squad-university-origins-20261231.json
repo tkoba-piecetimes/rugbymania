@@ -1,0 +1,17 @@
+{
+  "slug": "rugby-world-cup-2023-japan-squad-university-origins",
+  "id": "cmy6ovz11007rjs0871yhp7c5",
+  "date": "2026-12-31",
+  "factors": [
+    {"factor": "検索意図の一致", "layer": "article", "finding": "上位は大学別の人数集計・メンバー一覧型。自記事も集計型で一致。上位は選手名を列挙するが、個人記述をしない方針のため追加しない", "action": "変更なし"},
+    {"factor": "タイトル・スニペット(CTR)", "layer": "article", "finding": "CTR1.4%で同帯平均2.7%の約半分。タイトルの『早稲田6人』が上位のSPAIA・早稲田大学公式の5人と食い違い、『一覧』の語もない", "action": "titleを『出身大学一覧｜最多は帝京7人、11大学を人数順に集計』へ、descriptionで早稲田6人（SPAIAでは5人）を併記し結論を先出し"},
+    {"factor": "網羅性・情報量", "layer": "article", "finding": "前回2019年大会との比較がない", "action": "H2『2019年大会と並べると』を追加（自サイト集計の数値のみ・傾向として読めない旨を明記）"},
+    {"factor": "独自性(E-E-A-T)", "layer": "media", "finding": "出典比較とリーグ別集計は独自。JRFU公式の出身校一覧が一次ソースとして確認できていない", "action": "JRFU公式の大会メンバー発表資料の所在確認を媒体の一次情報収集に登録"},
+    {"factor": "構成・読みやすさ", "layer": "article", "finding": "結論先出し・表あり。問題なし", "action": "変更なし"},
+    {"factor": "内部リンク・トピック構造", "layer": "article", "finding": "2019年記事→本記事はあるが本記事→2019年記事がない", "action": "2019年記事への相互リンクを追加"},
+    {"factor": "ドメイン評価・被リンク", "layer": "media", "finding": "SPAIA・Number・大学公式・nippon.comが上位", "action": "記事単体では対応不可"},
+    {"factor": "技術・表示", "layer": "media", "finding": "記事側の問題は確認されず", "action": "表を含む記事のモバイル表示確認を媒体側で実施"},
+    {"factor": "CV", "layer": "media", "finding": "観戦・進路意図の読者でCV（協賛）との距離がある", "action": "観戦ガイドカテゴリのCTA選定を媒体側で見直し"}
+  ],
+  "summary": "主因はタイトル・スニペット（CTRが同帯平均の約半分、上位と食い違う人数をタイトルに出していた）。タイトル・descriptionを一覧型に改め、2019年大会記事との相互リンクを追加した。"
+}
