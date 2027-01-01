@@ -103,7 +103,7 @@ cta: sponsor
 
 1970年に創部され、チームスローガンは「ENJOY&TEAMWORK」、理念は「学生スポーツを通じた人間形成」です。大学日本一は13回で、2009年度から2017年度の9連覇を含みます（学校法人帝京大学の2026年9月7日発表）。専用グラウンドは東京都日野市百草にあり、人工芝ピッチ、約600名収容の屋根付きスタンド、ナイター設備を備えていると部公式に記されています。
 
-対抗戦の直近5シーズンは、すべての年度で5勝以上です。チームページは [帝京大学](https://rugbymania.jp/kanto-taiko-a/clubs/teikyo/) です。
+対抗戦の直近5シーズンは、すべての年度で5勝以上です。チームページは [帝京大学](https://rugbymania.jp/kanto-taiko-a/clubs/teikyo/) です。公開情報をもとにした強さの分析は、[帝京大学ラグビー部の強さの理由](https://rugbymania.jp/articles/teikyo-university-rugby-strength-reasons/)で読めます。<!-- index-lane-link -->
 
 出典: [帝京大学 発表（共同通信PRワイヤー）](https://kyodonewsprwire.jp/release/202609015083)、[帝京大学ラグビー部 グラウンド](https://www.teikyo-sports.jp/rugby/team/ground/)
 

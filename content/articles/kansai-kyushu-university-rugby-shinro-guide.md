@@ -59,7 +59,7 @@ Aリーグは全7節で実施され、下位のチームはBリーグ上位チ�
 
 2026年度のリーグAは、福岡工業大学・福岡大学・九州共立大学・日本文理大学・西南学院大学・鹿児島大学です。所属は毎年の順位決定戦の結果で入れ替わるため、志望校の最新の所属リーグは公式の日程・結果ページで確認しましょう。順位の決まり方と2026年度の状況は、[九州学生ラグビーの順位ガイド](https://rugbymania.jp/articles/kyushu-university-rugby-league-standings-guide/)で整理しています。
 
-九州の各大学の過去シーズンの戦績は、本メディアでも大学別に掲載しています。たとえば[2024年 九州学生リーグA 福岡大学のシーズン記録](https://rugbymania.jp/articles/season-kyushu-a-fukuoka-u-2024/)のように、リーグでの立ち位置を具体的に確認する材料になります。リーグBの強豪の動向は、[2024年 九州学生リーグB 九州大学のシーズン記録](https://rugbymania.jp/articles/season-kyushu-b-kyuushuu-2024/)で全試合結果を確認できます。リーグCの例としては、[2024年 九州学生リーグC 九州工業大学のシーズン記録](https://rugbymania.jp/articles/season-kyushu-c-kyuushuukougyou-2024/)があります。<!-- index-lane-link -->
+九州の各大学の過去シーズンの戦績は、本メディアでも大学別に掲載しています。たとえば[2024年 九州学生リーグA 福岡大学のシーズン記録](https://rugbymania.jp/articles/season-kyushu-a-fukuoka-u-2024/)のように、リーグでの立ち位置を具体的に確認する材料になります。リーグBの強豪の動向は、[2024年 九州学生リーグB 九州大学のシーズン記録](https://rugbymania.jp/articles/season-kyushu-b-kyuushuu-2024/)で全試合結果を確認できます。リーグCの例としては、[2024年 九州学生リーグC 九州工業大学のシーズン記録](https://rugbymania.jp/articles/season-kyushu-c-kyuushuukougyou-2024/)があります。リーグBの日ごとの結果は、[九州学生リーグB 10月17日～18日の結果まとめ](https://rugbymania.jp/articles/review-kyushu-b-20261017/)でも確認できます。<!-- index-lane-link -->
 
 ## 大学選手権に出るまでの道すじ（関西・九州）
 

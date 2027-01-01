@@ -10,6 +10,8 @@ cta: sponsor
 
 シーズン中盤の結果は、[関西大学ラグビーBリーグ 10月18日の結果まとめ](https://rugbymania.jp/articles/review-kansai-b-20261018/)と合わせて読むと流れがつかめます。<!-- index-lane-link -->
 
+リーグ戦の折り返し前後の様子は、[関西大学ラグビーBリーグ 10月25日の結果まとめ](https://rugbymania.jp/articles/review-kansai-b-20261025/)でも確認できます。<!-- index-lane-link -->
+
 ## 試合結果
 
 | 日付 | 対戦 | スコア |

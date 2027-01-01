@@ -26,6 +26,8 @@ cta: sponsor
 - 戦績: 5勝0分1敗
 - 得失点差: +281
 
+明治学院大の3年前のシーズンは、[2021年 関東大学対抗戦Bグループ 明治学院大のシーズン記録](https://rugbymania.jp/articles/season-kanto-taiko-b-meijigakuin-2021/)と比べて読めます。<!-- index-lane-link -->
+
 ## 出典
 
 - [関東ラグビーフットボール協会](https://www.rugby.or.jp/univ/result/2907/)

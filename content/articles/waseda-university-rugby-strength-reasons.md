@@ -95,7 +95,7 @@ ASICSの対談では、選手について「迷わせてもいけないし、考
 
 部紹介ページに記されている直近の大学日本一は、2019年度（第56回大会）です。2025年のスローガン「One Shot」について、早稲田ウィークリー（2025年11月17日）は、前年に対抗戦で優勝して選手権決勝に臨みながら日本一に届かなかったことから、「一つ一つのプレーにもっとこだわること、チームが団結して一つになって戦う」という意味を込めたと紹介しています（主将は野中健吾選手、副将は田中勇成選手）。
 
-最新の順位や試合結果は、[早稲田大学のチームページ](https://rugbymania.jp/kanto-taiko-a/clubs/waseda/)と[関東大学対抗戦Aグループの順位表](https://rugbymania.jp/kanto-taiko-a/standings/)で確認できます。
+最新の順位や試合結果は、[早稲田大学のチームページ](https://rugbymania.jp/kanto-taiko-a/clubs/waseda/)と[関東大学対抗戦Aグループの順位表](https://rugbymania.jp/kanto-taiko-a/standings/)で確認できます。表の2021年の6勝1敗を全試合のスコアで振り返るなら、[2021年 関東大学対抗戦Aグループ 早稲田大のシーズン記録](https://rugbymania.jp/articles/season-kanto-taiko-a-waseda-2021/)が参考になります。<!-- index-lane-link -->
 
 ## 早稲田大学を「見る」「選ぶ」ときのポイント
 

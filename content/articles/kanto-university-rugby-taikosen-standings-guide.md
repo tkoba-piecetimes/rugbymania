@@ -161,6 +161,8 @@ cta: sponsor
 
 数字は公式勝点です。2023年度までは勝点の配分が現在と異なるため、年度間の単純比較はできません。表から確認できる事実として、6年すべてで、明治大学・帝京大学・早稲田大学のうち少なくとも2校が上位3校に入っています。詳しくは[関東大学ラグビー優勝校の推移](https://rugbymania.jp/articles/kanto-university-rugby-champions-history-2021-2025/)をご覧ください。2021年度に1位だった帝京大学の全試合は[2021年 関東大学対抗戦Aグループ 帝京大のシーズン記録](https://rugbymania.jp/articles/season-kanto-taiko-a-teikyo-2021/)で確認できます。<!-- index-lane-link -->Bグループの過去の成績では、2021年に3勝4敗で5位だった[上智大のシーズン記録](https://rugbymania.jp/articles/season-kanto-taiko-b-jouchi-2021/)も参考になります。<!-- index-lane-link -->
 
+表で2021年度に勝点26の3位だった明治大学の全試合は、[2021年 関東大学対抗戦Aグループ 明治大のシーズン記録](https://rugbymania.jp/articles/season-kanto-taiko-a-meiji-2021/)で確認できます。<!-- index-lane-link -->
+
 ## よくある質問
 
 ### 2026年度の対抗戦Aで1位になったのは？

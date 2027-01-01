@@ -8,6 +8,8 @@ cta: sponsor
 
 九州学生リーグB、10月17日～18日に行われた試合の結果をまとめました（全3試合）。
 
+同じ週のリーグAの結果は、[九州学生リーグA 10月17日の結果まとめ](https://rugbymania.jp/articles/review-kyushu-a-20261017/)にまとめています。<!-- index-lane-link -->
+
 ## 試合結果
 
 | 日付 | 対戦 | スコア |

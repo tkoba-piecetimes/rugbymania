@@ -81,6 +81,8 @@ cta: sponsor
 
 出典：[2025年度 A・Bグループ入替戦](https://www.rugby.or.jp/univ/result/2834/)、[2024年度 A・Bグループ入替戦](https://www.rugby.or.jp/univ/result/2702/)
 
+表に2年続けて名前のあるBグループ2位の明治学院大が、入替戦の前にどんなシーズンを送ったかは、[2021年 関東大学対抗戦Bグループ 明治学院大のシーズン記録](https://rugbymania.jp/articles/season-kanto-taiko-b-meijigakuin-2021/)のように年度ごとの全試合結果で見返せます。<!-- index-lane-link -->
+
 ### 結果から読めること
 
 表のとおり、直近2年（2024年度・2025年度）の4試合は、いずれもAグループ側の大学が勝っています。この2年に限れば、Bグループの大学がAグループへ上がった入替戦はありませんでした。

@@ -27,6 +27,8 @@ cta: sponsor
 - 戦績: 5勝0分2敗
 - 得失点差: +222
 
+山梨学院大の4年前のシーズンは、[2021年 関東大学リーグ戦2部 山梨学院大のシーズン記録](https://rugbymania.jp/articles/season-kanto-league-2-yamanashi-gakuin-2021/)と比べて読めます。<!-- index-lane-link -->
+
 ## 出典
 
 - [関東ラグビーフットボール協会](https://www.rugby.or.jp/univ/result/2910/)

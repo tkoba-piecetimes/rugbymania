@@ -52,6 +52,8 @@ cta: sponsor
 
 これらは5年分の最終順位を並べた事実であり、各校の力関係や今後を評価するものではありません。特に2025年度は、1位の明治大学と2位の筑波大学の勝ち点差が1、3位の早稲田大学が筑波大学と同じ34、4位の帝京大学が33という接戦でした。5年間で1位と2位の勝ち点差を見ると、2021年度が4、2022年度が7、2023年度が4、2024年度が4、2025年度が1で、2025年度の差の小ささが際立ちます。
 
+2021年度に6勝1敗だった早稲田大の1年間の流れは[2021年 関東大学対抗戦Aグループ 早稲田大のシーズン記録](https://rugbymania.jp/articles/season-kanto-taiko-a-waseda-2021/)で確認できます。<!-- index-lane-link -->
+
 各校の年度ごとの成績は[関東大学対抗戦Aグループの順位表](https://rugbymania.jp/kanto-taiko-a/standings/)と、[早稲田大](https://rugbymania.jp/kanto-taiko-a/clubs/waseda/)・[明治大](https://rugbymania.jp/kanto-taiko-a/clubs/meiji/)・[帝京大](https://rugbymania.jp/kanto-taiko-a/clubs/teikyo/)の各チームページで確認できます。
 
 ## リーグ戦1部：東海大が5年で4回の1位、2024年度は大東文化大
