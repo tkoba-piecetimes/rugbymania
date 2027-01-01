@@ -1,7 +1,7 @@
 {"version":1,"pages":{
-"":{"d":"2027-01-01","h":"d2fc447989ac8ad7"},
+"":{"d":"2027-01-01","h":"205786eb39c9456a"},
 "archive/":{"d":"2026-12-19","h":"a585aecc1580ef93"},
-"articles/":{"d":"2027-01-01","h":"db06e6ae3afc1da0"},
+"articles/":{"d":"2027-01-01","h":"2f53da103e85f28c"},
 "articles/japan-national-team-university-origins-2026/":{"d":"2026-12-17","h":"ae7a43aa4296feb4"},
 "articles/kansai-kyushu-university-rugby-shinro-guide/":{"d":"2027-01-01","h":"c4cec5dc3fa7fd6f"},
 "articles/kansai-university-rugby-a-league-standings-guide/":{"d":"2027-01-01","h":"0c0898990db6ac9c"},
@@ -536,6 +536,7 @@
 "articles/university-rugby-ob-support-association-guide/":{"d":"2026-12-17","h":"ba8961af6fbcc322"},
 "articles/university-rugby-registration-insurance-cost-guide/":{"d":"2026-12-17","h":"5768f74cac649841"},
 "articles/university-rugby-school-selection-timeline-guide/":{"d":"2026-12-17","h":"2c26e1b2f0101ce8"},
+"articles/university-rugby-selection-multiple-schools-guide/":{"d":"2027-01-01","h":"542c7c561c47aa22"},
 "articles/university-rugby-selection-preparation-guide/":{"d":"2026-12-17","h":"69a1bfc3c0e88c22"},
 "articles/university-rugby-selection-setback-guide/":{"d":"2026-12-23","h":"e87dc748fb626c82"},
 "articles/university-rugby-shinkan-recruitment-guide/":{"d":"2026-12-17","h":"27defbabf56b57c3"},
@@ -931,5 +932,5 @@
 "kyushu-d/schedule/":{"d":"2026-12-04","h":"5c41ac29409f8c95"},
 "kyushu-d/standings/":{"d":"2026-12-17","h":"87ce6a1abf4cac6e"},
 "kyushu-d/teams/":{"d":"2026-12-04","h":"cfbaccbad569cb9c"},
-"university-championship-2026/":{"d":"2027-01-01","h":"46d4aa1249f81e20"}
+"university-championship-2026/":{"d":"2027-01-01","h":"74c9f3cb521084be"}
 }}
