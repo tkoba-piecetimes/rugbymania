@@ -1,9 +1,11 @@
 import json
+import os
 import sys
 import unittest
 from datetime import datetime
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "pipeline"))
@@ -348,6 +350,8 @@ class UnivChampionshipParser(unittest.TestCase):
             self.assertNotIn("/" + link["path"].replace("index.html", ""), held)
 
 
+# テストの中の失敗を、Actions の注意や要約に出さない
+@mock.patch.dict(os.environ, {"GITHUB_ACTIONS": "", "GITHUB_STEP_SUMMARY": ""})
 class FetchFailure(unittest.TestCase):
     def test_failure_keeps_previous_file(self):
         with TemporaryDirectory() as d:

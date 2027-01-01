@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """3地区（関東・関西・九州）の取得スクリプトで共有するヘルパー。"""
+import os
 import sys
 import time
 import urllib.error
@@ -20,6 +21,18 @@ def fetch(url: str, retries: int = 3) -> str:
                 raise
             print(f"[warn] fetch failed ({e}), retrying in {10 * (attempt + 1)}s...", file=sys.stderr)
             time.sleep(10 * (attempt + 1))
+
+
+def report_failure(title: str, message: str) -> None:
+    """取り込みの失敗を標準エラー・Actions の注意・ジョブの要約に出す。"""
+    msg = " ".join(message.split())
+    print(f"[warn] {msg}", file=sys.stderr)
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::error title={title}::" + msg.replace("%", "%25"))
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(f"### {title}\n\n{msg}\n")
 
 
 def match_date_iso(month: int, day: int, season_start_year: int) -> str | None:

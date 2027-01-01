@@ -8,7 +8,8 @@
 大会ページには、対戦が決まった試合から順に載る。決まっていない試合は、大会概要の日程表から
 日時と会場だけを出し、対戦は「未定」にする（校名を推測で入れない）。
 
-失敗したとき（接続できない・形式が変わった）は、既存のJSONを書き換えずに終了する。
+失敗したとき（接続できない・形式が変わった・決まった対戦や結果が前回より減った）は、
+既存のJSONを書き換えずに非0で終了する。
 ページには最後に取得できた内容と、その確認日時（as_of）が表示される。
 """
 import json
@@ -18,7 +19,7 @@ from datetime import datetime, timedelta, timezone
 from html import unescape
 from pathlib import Path
 
-from common import fetch
+from common import fetch, report_failure
 
 JST = timezone(timedelta(hours=9))
 TOURNAMENT_URL = "https://www.rugby-japan.jp/tournament/8959"
@@ -319,6 +320,19 @@ def finished(path):
         return False
 
 
+def check_not_regressed(path, data):
+    """前回より、対戦が決まった試合か結果のある試合が減っていれば ValueError。
+    大会ページの試合カードが読めなくなると、例外にならず全試合が「未定」になるため。"""
+    if not path.exists():
+        return
+    old = json.loads(path.read_text(encoding="utf-8"))
+    for label, key in (("対戦が決まった試合", "home"), ("結果のある試合", "home_score")):
+        before, after = (sum(1 for r in d.get("rounds", []) for m in r["knockout"] if m.get(key) not in (None, ""))
+                         for d in (old, data))
+        if after < before:
+            raise ValueError(f"{label}が{before}件から{after}件に減りました")
+
+
 def main(now=None):
     if finished(OUT):
         print("[univ-championship] 決勝まで終了済みのため取得を省略")
@@ -326,9 +340,10 @@ def main(now=None):
     now = now or datetime.now(JST)
     try:
         data = build(now)
+        check_not_regressed(OUT, data)
     except Exception as e:  # 取得・解析の失敗時は既存のJSONを残す
-        print(f"[warn] 大学選手権のデータ取得に失敗。前回の内容を残します: {e}", file=sys.stderr)
-        return
+        report_failure("大学選手権の取り込み失敗", f"大学選手権のデータ取得に失敗。前回の内容を残します: {e}")
+        return 1
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     decided = sum(1 for e in data["entrants"] if e["team"])
@@ -340,4 +355,4 @@ def main(now=None):
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
