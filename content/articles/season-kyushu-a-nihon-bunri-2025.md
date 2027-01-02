@@ -25,6 +25,8 @@ cta: sponsor
 - 戦績: 1勝0分4敗
 - 得失点差: -57
 
+10月4日に5-12で敗れた西南学院大学は、2022年のリーグAでは0勝4敗で6位でした。当時の全試合は[【2022年 九州学生リーグA】西南学院大学のシーズン記録](https://rugbymania.jp/articles/season-kyushu-a-seinan-gakuin-2022/)で振り返れます。<!-- index-lane-link -->
+
 ## 出典
 
 - [九州ラグビーフットボール協会](https://www.rugby-kyushu.jp/kyushuleague/2026-2027/kyushugakusei.html)

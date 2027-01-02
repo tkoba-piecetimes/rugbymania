@@ -27,6 +27,8 @@ cta: sponsor
 - 戦績: 4勝0分1敗
 - 得失点差: +152
 
+10月8日に47-17で下した鹿児島大学の同じシーズンの全試合は、[【2022年 九州学生リーグA】鹿児島大学のシーズン記録](https://rugbymania.jp/articles/season-kyushu-a-kagoshima-u-2022/)で確認できます。<!-- index-lane-link -->
+
 ## 出典
 
 - [九州ラグビーフットボール協会](https://www.rugby-kyushu.jp/kyushuleague/2026-2027/kyushugakusei.html)

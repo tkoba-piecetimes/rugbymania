@@ -27,6 +27,8 @@ cta: sponsor
 - 戦績: 1勝0分6敗
 - 得失点差: -151
 
+1年前の2021年に5勝2敗で3位となったシーズンとの違いは、[【2021年 関東大学対抗戦Bグループ】学習院大のシーズン記録](https://rugbymania.jp/articles/season-kanto-taiko-b-gakushuin-2021/)の全試合結果と見比べると分かります。<!-- index-lane-link -->
+
 ## 出典
 
 - [関東ラグビーフットボール協会](https://www.rugby.or.jp/univ/result/2907/)
