@@ -7,7 +7,7 @@
  "year": 2026,
  "sport": "Rugby",
  "organizer": "日本ラグビーフットボール協会",
- "as_of": "2027-01-02T10:58:55+09:00",
+ "as_of": "2027-01-02T16:24:09+09:00",
  "sources": [
   {
    "label": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会（試合・結果）",
@@ -232,7 +232,7 @@
    "groups": [],
    "knockout": [
     {
-     "no": 11,
+     "no": 12,
      "stage": null,
      "group": null,
      "date": "2027-01-02",
@@ -242,25 +242,25 @@
      "home_label": null,
      "away": "帝京大学",
      "away_label": null,
-     "home_score": null,
-     "away_score": null,
+     "home_score": 8,
+     "away_score": 31,
      "extra_time": false,
      "pk": null,
      "match_url": "https://www.rugby-japan.jp/match/31379"
     },
     {
-     "no": 12,
+     "no": 11,
      "stage": null,
      "group": null,
      "date": "2027-01-02",
-     "time": "14:42",
+     "time": "14:43",
      "venue": "MUFGスタジアム（国立競技場）（東京都）",
      "home": "明治大学",
      "home_label": null,
      "away": "京都産業大学",
      "away_label": null,
-     "home_score": null,
-     "away_score": null,
+     "home_score": 50,
+     "away_score": 10,
      "extra_time": false,
      "pk": null,
      "match_url": "https://www.rugby-japan.jp/match/31380"
